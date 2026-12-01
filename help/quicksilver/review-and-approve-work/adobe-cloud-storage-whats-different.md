@@ -6,7 +6,7 @@ description: Comprendi le principali differenze sugli oggetti di archiviazione c
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 120abd12533cfed2e5c7f8c2f849d34a26054dbb
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '1714'
 ht-degree: 0%
@@ -162,4 +162,4 @@ Per ulteriori informazioni, consulta le Domande frequenti sulla revisione e l&#3
 
 Gli scenari Workfront Fusion esistenti basati su prove legacy non funzionano automaticamente con i progetti di archiviazione cloud di Adobe. I moduli specifici della bozza, i webhook e gli endpoint API hanno equivalenti diretti in alcuni casi e cambiamenti significativi in altri. Gli scenari con ambito di progetti legacy continuano a funzionare come fanno attualmente.
 
-Per informazioni dettagliate sull&#39;impatto sui tipi di scenario comuni e su come classificare ogni scenario come Modifica, Ricostruisci o Ritira in base alle funzionalità, consulta [Aggiornare gli scenari di Workfront Fusion per la revisione e l&#39;approvazione unificate](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md).
+Per informazioni dettagliate sull&#39;impatto sui tipi di scenario comuni e su come classificare ogni scenario come Modifica, Ricostruisci o Ritira in base alle funzionalità, consulta [Aggiornare gli scenari di Workfront Fusion per la revisione e l&#39;approvazione unificate](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).

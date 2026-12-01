@@ -9,7 +9,7 @@ feature: System Setup and Administration, Work Management, Digital Content and D
 role: Admin
 recommendations: noDisplay, noCatalog
 exl-id: b4413742-c250-4110-9097-6d38842355a4
-source-git-commit: 2b5d95ed0a5c72062700bf026a18b8301e4be421
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '832'
 ht-degree: 0%
@@ -72,7 +72,7 @@ L’archiviazione cloud di Adobe applica regole di denominazione severe e Workfr
 
 ### Pianificare Workfront Fusion
 
-Gli scenari di Fusion basati su bozze esistenti continuano a funzionare sui progetti legacy, ma non sui progetti di archiviazione cloud Adobe. Prima di trasferire i team che dipendono da tali scenari nell’archiviazione cloud di Adobe, classifica ogni scenario come Modifica, Ricostruisci o Ritira. Per ulteriori informazioni, vedere [Aggiornare gli scenari di Workfront Fusion per la revisione e l&#39;approvazione unificate](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md).
+Gli scenari di Fusion basati su bozze esistenti continuano a funzionare sui progetti legacy, ma non sui progetti di archiviazione cloud Adobe. Prima di trasferire i team che dipendono da tali scenari nell’archiviazione cloud di Adobe, classifica ogni scenario come Modifica, Ricostruisci o Ritira. Per ulteriori informazioni, vedere [Aggiornare gli scenari di Workfront Fusion per la revisione e l&#39;approvazione unificate](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).
 
 ### Piano per la generazione di rapporti sulle modifiche
 
