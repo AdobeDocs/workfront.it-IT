@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: fa8f434c22cccb4d6a9bed2318f0553c6defb812
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '1766'
+source-wordcount: '1837'
 ht-degree: 12%
 ---
 
@@ -191,6 +191,16 @@ I miglioramenti in questa pagina sono disponibili nell’ambiente di anteprima. 
             <td><strong>Anteprima</strong></td>
             <td><strong>Rilascio rapido</strong></td>
             <td><strong>Trimestrale</strong></td>
+        </tr>
+            <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md">Valuta gli scenari di Workfront Fusion per l’archiviazione cloud Adobe e la revisione e l’approvazione unificate</a></p>
+                <p>Ora puoi utilizzare l’abilità di valutazione della migrazione di Fusion per individuare quali scenari Workfront Fusion richiedono aggiornamenti prima di passare a una versione di Workfront che supporti l’archiviazione cloud Adobe e la revisione e l’approvazione unificate. </p>
+                <p>Importante: l’abilità è uno strumento di migrazione e non modifica Workfront o i tuoi scenari.</p>
+            </td>
+            <td><p>N/D</p></td>
+            <td><p>N/D</p></td>
+            <td><p>N/D</p></td>
         </tr>
         <tr>
             <td>

@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
 workflow-type: tm+mt
 source-wordcount: '4376'
 ht-degree: 2%
@@ -362,7 +362,7 @@ L&#39;aggiunta di colonne a una visualizzazione è identica all&#39;aggiunta di 
      * Ultima modifica eseguita da
      * ID record
    * I campi formula e i campi di ricerca hanno gli aggregatori che corrispondono al loro formato di campo.
-   * Gli aggregatori mostrano i risultati quando si calcolano tutti i record caricati sullo schermo e non tutti i record disponibili.
+   * Gli aggregatori <!--column-level <span class="preview">or group-level</span>--> visualizzano i risultati del calcolo di tutti i record caricati sullo schermo e non di tutti i record disponibili.
 
 
 
