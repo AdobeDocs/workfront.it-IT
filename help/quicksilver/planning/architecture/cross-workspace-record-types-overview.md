@@ -26,14 +26,12 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '1948'
+source-wordcount: '1974'
 ht-degree: 0%
 ---
 # Panoramica del tipo di record in più aree di lavoro
-
-
 
 <span class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo il rilascio in anteprima, le stesse funzioni sono disponibili mensilmente nell’ambiente di produzione per i clienti che hanno abilitato i rilasci rapidi. </span>
 
@@ -128,6 +126,7 @@ Il tipo di record configurato come globale presenta le seguenti proprietà:
   * Rendi collegabile da altre aree di lavoro
   * Creare e gestire i moduli di richiesta
   * Creare e gestire le automazioni
+  * Creare e gestire le regole di business
 
 * I record seguenti vengono visualizzati nell&#39;area di lavoro principale di un tipo di record globale:
 
@@ -135,7 +134,7 @@ Il tipo di record configurato come globale presenta le seguenti proprietà:
   * Record aggiunti da tipi di record globali nelle aree di lavoro secondarie in cui sono stati aggiunti
 
     I record aggiunti da un&#39;area di lavoro secondaria vengono aggregati e visualizzati nell&#39;area di lavoro principale. Tutti i membri dell&#39;area di lavoro principale originale ottengono le autorizzazioni di visualizzazione e i record sono visibili solo dall&#39;area di lavoro principale, anche quando non dispongono delle autorizzazioni per l&#39;area di lavoro secondaria.
-* Esistono gli scenari seguenti per il tipo di autorizzazioni di cui si dispone per i record visualizzati nell&#39;area di lavoro principale, a seconda di dove sono stati aggiunti:
+* Esistono i seguenti scenari per il tipo di autorizzazioni di cui si dispone per i record visualizzati nell&#39;area di lavoro principale, a seconda di dove sono stati aggiunti:
 
   * Per i record creati nell&#39;area di lavoro principale si dispone delle stesse autorizzazioni disponibili per l&#39;area di lavoro e per il tipo di record globale originale.
   * Per i record creati in un&#39;area di lavoro secondaria si dispone delle stesse autorizzazioni di cui si dispone per l&#39;area di lavoro secondaria e per il tipo di record globale in tale spazio.
@@ -158,7 +157,9 @@ Il tipo di record configurato come globale presenta le seguenti proprietà:
 
   Le impostazioni dei campi creati nell&#39;area di lavoro originale sono di sola lettura nelle aree di lavoro secondarie per tutti i membri, indipendentemente dalle relative autorizzazioni nell&#39;area di lavoro secondaria.
 
-  I responsabili dell&#39;area di lavoro secondaria non possono modificare le impostazioni dei campi configurati nell&#39;area di lavoro originale. Solo i responsabili dell&#39;area di lavoro dell&#39;area di lavoro originale possono modificare le impostazioni dei campi nell&#39;area di lavoro originale.
+  I responsabili dell&#39;area di lavoro secondaria non possono modificare le impostazioni dei campi configurati nell&#39;area di lavoro originale. Solo i responsabili del workspace del workspace originale possono modificare le impostazioni dei campi nel workspace originale.
+
+  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
 
 ### Considerazioni sui tipi di record globali in un workspace secondario
 
@@ -170,7 +171,7 @@ Il tipo di record configurato come globale presenta le seguenti proprietà:
 
   * Eliminalo.
 
-    Se si elimina il tipo di record da un workspace secondario, questo viene rimosso solo dal workspace secondario. I record e i campi aggiunti a esso dal workspace secondario vengono eliminati anche dallo spazio secondario. I record aggiunti nello spazio secondario rimangono nel workspace principale. Il tipo di record non viene eliminato dall&#39;area di lavoro originale o da altre aree di lavoro secondarie in cui è stato aggiunto.
+    Se si elimina il tipo di record da un workspace secondario, questo viene rimosso solo dal workspace secondario. Anche i record aggiunti a esso dal workspace secondario vengono eliminati dallo spazio secondario. I record aggiunti nello spazio secondario rimangono nel workspace principale. Il tipo di record non viene eliminato dall&#39;area di lavoro originale o da altre aree di lavoro secondarie in cui è stato aggiunto.
 
     Per ulteriori informazioni, vedere [Elimina tipi di record](/help/quicksilver/planning/architecture/delete-record-types.md).
 
@@ -186,16 +187,30 @@ Il tipo di record configurato come globale presenta le seguenti proprietà:
 
     Per informazioni, vedere [Condividi visualizzazioni](/help/quicksilver/planning/access/share-views.md).
 
+  <div class="preview">
 
-<!--
-when they will be able to add fields to the secondary space, this bullet will need this extra information: 
-After adding fields to the global record type in the secondary workspace, shared views might not open for other users in workspaces. The fields exist only in the secondary workspace and they would not be visible in any other workspace. Only fields created in the primary workspace are visible in all secondary workspaces where there the record type is added.
--->
+  * Creare e gestire le regole di business
+
+    Le regole business aggiunte a un tipo di record nell&#39;area di lavoro secondaria si applicano solo ai record in questa area di lavoro.
+
+  </div>
+
+  <!--
+    move the second div below this bullet at release: 
+    * Add new fields
+
+        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
+
+        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
+        
+        Only fields created in the primary workspace are visible in other workspaces. 
+    -->
+
+
 
 <!--
 These two capabilities will come later - and edit some of the bullets below after these capabilities are released:
-* Add new fields
-    Fields added to a global record from a secondary workspace are visible only from the secondary workspace. 
+ 
 * Add request forms to it
 * Add automations to it
 -->
