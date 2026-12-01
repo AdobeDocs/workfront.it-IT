@@ -6,10 +6,10 @@ description: Informazioni sui flussi di lavoro di approvazione dei documenti esi
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 4f63b6c4f4c73bedba707aed6b02c9046f9b356c
+source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
 workflow-type: tm+mt
 source-wordcount: '396'
-ht-degree: 3%
+ht-degree: 4%
 ---
 # Passa dalle approvazioni di documenti legacy alle approvazioni unificate
 
@@ -41,7 +41,7 @@ Le approvazioni in volo create nelle approvazioni di documenti legacy continuano
 ## Prepararsi per lo spostamento
 
 * Condividi l&#39;articolo [Introduzione alla revisione e all&#39;approvazione unificate](/help/quicksilver/review-and-approve-work/get-started-with-unified-approvals.md) con gli utenti finali.
-* Esamina gli scenari di Workfront Fusion esistenti. Se utilizzi le approvazioni dei documenti legacy con la verifica, consulta [Aggiornare gli scenari di Workfront Fusion per la revisione e l&#39;approvazione unificate](/help/quicksilver/review-and-approve-work/tips-tricks-troubleshooting-approvals/fusion-remediation-for-unified-approvals.md) prima di inserire i team nell&#39;archiviazione cloud Adobe.
+* Esamina gli scenari di Workfront Fusion esistenti. Se utilizzi le approvazioni dei documenti legacy con la verifica, consulta [Aggiornare gli scenari di Workfront Fusion per la revisione e l&#39;approvazione unificate](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md) prima di inserire i team nell&#39;archiviazione cloud Adobe.
 * Imposta una dashboard di revisione e approvazione nei dashboard di Canvas per sostituire eventuali rapporti di approvazione legacy. Per ulteriori dettagli, vedere [Creare un dashboard di revisione e approvazione](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/create-review-and-approval-dashboard.md).
 
 

@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b449628309a82d7880612ea60dd5ee7de7f37e03
+source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
 workflow-type: tm+mt
 source-wordcount: '772'
 ht-degree: 5%
@@ -68,7 +68,7 @@ Per informazioni sull&#39;associazione delle approvazioni al lavoro in Workfront
   <tr> 
    <td role="rowheader">Licenza di Adobe Workfront</td> 
    <td>
-   <p></p>Contributo o superiore</p>
+   <p></p>Chiaro o superiore</p>
    <p>Revisione o successiva</p>
    </td> 
   </tr> 
