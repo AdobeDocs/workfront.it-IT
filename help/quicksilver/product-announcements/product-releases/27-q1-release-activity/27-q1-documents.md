@@ -4,9 +4,9 @@ description: Miglioramenti ai documenti del primo trimestre 2027
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 86dd87865046a4f2dc75e13feb370e338bbf4c92
+source-git-commit: a80733494dbf95ddb5a43b70dd02f2ea6a10038d
 workflow-type: tm+mt
-source-wordcount: '409'
+source-wordcount: '544'
 ht-degree: 2%
 ---
 
@@ -15,6 +15,21 @@ ht-degree: 2%
 Questa pagina descrive i miglioramenti apportati all’ambiente di anteprima con la versione del primo trimestre 2027. Tali miglioramenti saranno resi disponibili nell’ambiente di produzione come indicato.
 
 Per un elenco di tutte le modifiche disponibili al momento nel ciclo di rilascio del primo trimestre 2027, consulta [Panoramica sulla versione del primo trimestre 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-release-overview.md).
+
+## Valuta gli scenari di Workfront Fusion per l’archiviazione cloud Adobe e la revisione e l’approvazione unificate
+
+>[!NOTE]
+>
+>Si tratta di uno strumento di valutazione self-service della migrazione. Non viene rilasciata la funzionalità Workfront e non modifica Workfront o i tuoi scenari.
+
+
+Ora puoi utilizzare l’abilità di valutazione della migrazione di Fusion per individuare quali scenari Workfront Fusion richiedono aggiornamenti prima di passare a una versione di Workfront che supporti l’archiviazione cloud Adobe e la revisione e l’approvazione unificate.
+
+L’abilità viene eseguita in una piattaforma di intelligenza artificiale supportata, ad esempio Claude, ChatGPT o Copilot, e legge i tuoi scenari tramite il server MCP di Adobe Workfront Fusion. Per ogni scenario interessato, spiega cosa è necessario modificare e cosa fare dopo.
+
+Importante: l’abilità è uno strumento di migrazione e non modifica Workfront o i tuoi scenari.
+
+Per ulteriori informazioni, vedere [Aggiornare gli scenari di Workfront Fusion per la revisione e l&#39;approvazione unificate](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/fusion-remediation-for-unified-approvals.md).
 
 ## Nuove funzioni di Adobe Cloud Drive v1.2.0
 
