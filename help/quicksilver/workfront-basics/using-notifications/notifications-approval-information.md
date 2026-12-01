@@ -14,7 +14,7 @@ feature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9803bd48a48eee4fc1df34e902b443f0306a63e5
+source-git-commit: 'null'
 workflow-type: tm+mt
 source-wordcount: '704'
 ht-degree: 1%
@@ -25,7 +25,7 @@ Le notifiche seguenti ti avvisano delle attività di approvazione che si verific
 
 >[!NOTE]
 >
->Queste notifiche si applicano solo alle approvazioni di documenti legacy. Per le notifiche di approvazione unificate, vedere [Notifiche: approvazioni unificate](notifications-unified-approvals.md).
+>Queste notifiche si applicano solo alle approvazioni di documenti legacy. Per le notifiche di approvazione unificate, vedere [Notifiche: approvazioni unificate](/help/quicksilver/workfront-basics/using-notifications/notifications-unified-approvals.md).
 
 Vedi anche [Notifiche evento](../../workfront-basics/using-notifications/event-notifications.md).
 
