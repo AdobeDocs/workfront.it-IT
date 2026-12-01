@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f1a19ac5c3f8ca548a1bf203c34118c0bfb30550
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
-source-wordcount: '5676'
+source-wordcount: '5688'
 ht-degree: 2%
 ---
 <!--
@@ -246,6 +246,13 @@ Per informazioni, vedere [Importare campi da Workfront](/help/quicksilver/planni
 1. Fare clic sull&#39;area di lavoro per la quale si desidera creare i record.
 
    Viene aperto il workspace e vengono visualizzati i tipi di record.
+
+   >[!TIP]
+   >
+   >Impossibile creare campi per i tipi di record globali nelle aree di lavoro secondarie <!--in the Production environment-->.
+   >
+   ><!--<span class="preview">You can create fields for a global record type in the secondary workspace in the Preview environment.</span>-->
+
 
 1. Fare clic sulla scheda di un tipo di record.
 

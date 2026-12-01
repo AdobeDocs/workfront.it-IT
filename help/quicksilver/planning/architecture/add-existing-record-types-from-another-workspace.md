@@ -30,7 +30,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
 workflow-type: tm+mt
 source-wordcount: '781'
 ht-degree: 2%
@@ -186,6 +186,17 @@ Si verificano le seguenti situazioni:
   >
   >Non è possibile modificare l&#39;aspetto del nuovo tipo di record, le impostazioni aggiuntive o i campi originali. È possibile modificare il tipo di record e tutti i campi e le impostazioni originali solo dall&#39;area di lavoro originale.
   >
+
+  <!--
+      At release, change the note above with this:
+      >[!NOTE]
+      >
+      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
+      >
+      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
+      >
+      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
+      -->
 
 1. (Facoltativo) Passa il puntatore sull&#39;icona del tipo di record globale ![Icona del record globale nell&#39;area di lavoro secondaria](assets/global-icon-secondary-workspace.png) per visualizzare il nome dell&#39;area di lavoro originale da cui è stato aggiunto il tipo di record.
 1. (Facoltativo) Fai clic su, quindi trascina e rilascia il nuovo tipo di record aggiunto in una sezione all’interno dell’area di lavoro.
