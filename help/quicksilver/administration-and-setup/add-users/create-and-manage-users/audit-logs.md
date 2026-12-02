@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
 workflow-type: tm+mt
-source-wordcount: '1485'
+source-wordcount: '1537'
 ht-degree: 3%
 ---
 # Panoramica dei registri di controllo
@@ -282,20 +282,25 @@ Per ulteriori informazioni sulla configurazione dei ruoli, vedere [Creare e gest
 <!--Delete me October 2026-->
 
 <!--
-
-The system generates a Login Attempt audit log entry when a user does one of the following actions:
-
-* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
-* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
-* Logs in or logs out of the Workfront API
-
-Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
-
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
 -->
+
+Il sistema genera una voce del registro di controllo Tentativo di accesso quando un utente esegue una delle seguenti operazioni:
+
+* Effettua l’accesso, esce o non riesce dopo un tentativo di accesso in Workfront (in un browser e nell’app mobile).
+* Effettua l’accesso, si disconnette o non riesce dopo un tentativo di accesso nell’integrazione con Workfront (ad esempio, Workfront per Slack)
+* Accedi o esce dall’API Workfront
+
+I registri dei tentativi di accesso non vengono registrati quando un amministratore di Workfront utilizza la funzione Accedi come.
+
+<!--
+
+I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again (above) and I hid this note because they said this is inaccurate: 
 
 >[!NOTE]
 >
->Poiché tutte le organizzazioni sono state integrate in Adobe Admin Console, questa funzione non è più disponibile.Per ulteriori informazioni, rivolgersi all&#39;amministratore di rete o IT.
+>Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
+-->
 
 ### Priorità {#priority}
 
