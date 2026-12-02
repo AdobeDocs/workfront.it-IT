@@ -6,9 +6,9 @@ description: Comprendi le principali differenze sugli oggetti di archiviazione c
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: 090bfa3ad1685d5f760abd7ddb0763290a4e9304
+source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
 workflow-type: tm+mt
-source-wordcount: '1714'
+source-wordcount: '1744'
 ht-degree: 0%
 ---
 # Differenze nell’archiviazione cloud di Adobe
@@ -39,7 +39,7 @@ La più grande modifica giornaliera con l’archiviazione cloud di Adobe è rapp
 | [Autorizzazioni documento](#document-permissions) | I documenti ereditano le autorizzazioni dal progetto, dall&#39;attività o dal problema a cui sono collegati. | Impossibile condividere o impostare autorizzazioni per singoli documenti. Puoi gestire tutti gli accessi tramite l’oggetto modale Share in Workfront, che si propaga nelle cartelle di documenti generate dal sistema. |
 | [Mappatura autorizzazioni oggetto](#object-permissions-mapping) | Le autorizzazioni Gestisci e Contribuisci vengono mappate su Modifica e condividi in Frame.io. Visualizza le mappe solo per commenti. | Puoi gestire le autorizzazioni in Workfront. Sia gli utenti Manage che Contribute acquisiscono la funzionalità di condivisione esterna in Frame.io. |
 | [Visualizzatore recensioni e approvazioni](#review-and-approval-viewer) | Il visualizzatore Frame.io sostituisce il visualizzatore di bozze di Workfront. | È incluso per tutti gli utenti di Workfront, inclusi gli utenti esterni assegnati a una revisione o approvazione. Supporta markup, commenti con marca temporale, cronologia delle versioni, dispositivi mobili, formati 40+ e file fino a 500 GB. |
-| [Regole di denominazione degli oggetti](#object-naming-rules) | Si applicano rigide regole di denominazione: nomi univoci all’interno di un portfolio o progetto, nessun carattere speciale, nessun punto o spazio finale e un limite di 255 caratteri. | Workfront rinomina automaticamente gli oggetti in caso di conflitti. Controlla i modelli che generano nuovi nomi e strutture di progetto. |
+| [Regole di denominazione degli oggetti](#object-naming-rules) | Si applicano rigide regole di denominazione: nomi univoci all’interno di un portfolio o progetto, nessun carattere speciale, nessun punto o spazio finale e un limite di 255 caratteri. | Workfront rinomina automaticamente i caratteri non validi nei nomi di portfolio e progetto. Visualizza un errore per programmi, attività, problemi e richieste. Controlla i modelli che generano nuovi nomi e strutture di progetto. |
 | [Portabilità oggetto](#object-portability) | Nella maggior parte degli scenari, è possibile spostare, copiare e convertire oggetti solo tra modelli di memorizzazione simili. | Puoi convertire un oggetto legacy in Adobe Cloud Storage in tre casi specifici. I documenti e le cartelle di documenti non vengono spostati dall&#39;archivio legacy durante la conversione. |
 | [Funzionalità non disponibili](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, il visualizzatore documenti di Workfront, i documenti preferiti e i documenti di richiesta non fanno parte dell’esperienza. | Gli oggetti legacy mantengono queste funzionalità. Workfront Proof non riceverà un nuovo investimento e verrà ritirato in una versione futura. |
 | [Quota di archiviazione](#storage-quota) | Lo storage viene unito per i progetti Workfront precedenti e i progetti di storage cloud Adobe, a 60 GB per utente con licenza senza alcun limite rigido. | Gli amministratori di sistema possono visualizzare l’utilizzo dello storage nella pagina Informazioni cliente di Configurazione. |
@@ -111,7 +111,7 @@ Ai progetti di archiviazione cloud Adobe si applicano le seguenti regole:
 | Caratteri finali | Programmi, portfolio, progetti, modelli, attività, problemi e cartelle di documenti non possono avere nomi che terminano con un punto o uno spazio. |
 | Limite lunghezza nome | I nomi degli oggetti sono limitati a 255 caratteri. |
 
-Se un nome è in conflitto con queste regole, Workfront rinomina automaticamente l&#39;oggetto per risolvere il conflitto.
+Se si immettono caratteri non validi nel nome di un portfolio o di un progetto, Workfront rinomina automaticamente il nome. Se si immettono caratteri non validi nel nome di un programma, di un&#39;attività, di un problema o di una richiesta, in Workfront viene visualizzato un errore.
 
 >[!TIP]
 >
