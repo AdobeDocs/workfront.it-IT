@@ -27,23 +27,23 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '615'
-ht-degree: 6%
+source-wordcount: '543'
+ht-degree: 7%
 ---
-# Abilita trimestri e settimane personalizzati
+# Abilita trimestri personalizzati per progetti Workfront
 
 <!--Audited: 03/2026-->
 
+<!-- NEW NOTE IN DECEMBER 2026: LEAVE THIS JUST AS A WORKFRONT ARTICLE, TAKE PLANNING OUT! AND LINK THE PLANNING ARTICLE TO IT-->
+
 <!--remove Production and Preview references at release-->
 
-<!--
+<span class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo i rilasci mensili in Produzione, le stesse funzioni sono disponibili nell’ambiente di Produzione per i clienti che hanno abilitato i rilasci rapidi. </span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the monthly releases to Production, the same features are also available in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">Per informazioni sulle versioni rapide, vedere [Abilitare o disabilitare le versioni rapide per l&#39;organizzazione](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
 
 A scopo di reporting, è possibile creare trimestri personalizzati se i trimestri dell&#39;organizzazione si basano su criteri specifici diversi dalle date del calendario, ad esempio giorni lavorativi o di acquisto.
 
@@ -53,6 +53,11 @@ A seconda dei prodotti acquistati dalla società, è possibile configurare il se
 * I clienti che hanno acquistato [!DNL Workfront] e [!DNL Workfront Planning] possono configurare fino a 100 trimestri per il sistema [!DNL Workfront], disponibili anche in [!DNL Planning].
 
 * I clienti che hanno acquistato [!DNL Workfront] e [!DNL Workfront Planning] possono configurare settimane personalizzate per ogni trimestre personalizzato. Le settimane personalizzate sono visibili nelle visualizzazioni della timeline [!DNL Planning].
+
+>[!IMPORTANT]
+>
+>Questo articolo descrive come configurare i trimestri personalizzati quando la tua azienda ha acquistato un pacchetto Adobe Workfront, senza un pacchetto Planning. Per informazioni sull&#39;impostazione di trimestri personalizzati quando la società ha acquistato Workfront Planning, vedere [Configurare trimestri personalizzati per Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
+
 
 ## Requisiti di accesso
 
@@ -129,99 +134,32 @@ When we release fiscal weeks, replace the table above with this:
 
 -->
 
-
 ## Imposta trimestri personalizzati per il sistema [!DNL Workfront]
 
-<!--
-Setting up custom quarters differs depending on which environment you use. 
-
-### Set up custom quarters for your [!DNL Workfront] system in the Production environment
-
 {{step-1-to-setup}}
 
-1. Click **[!UICONTROL Custom Quarters]**.
+1. Nell&#39;ambiente di produzione, fare clic su **[!UICONTROL Trimestri personalizzati]**.
 
-1. Select **[!UICONTROL Enable Custom Quarters]**.
+1. <span class="preview">(Condizionale) Nell&#39;ambiente di anteprima, fare clic su **[!UICONTROL Date ed eventi]**</span>
 
-1. Type a name for the custom quarter, such as "Fiscal Q1 2021."
-1. Select start and end dates for the custom quarter.
+   <span class="preview">La pagina **Trimestri personalizzati** viene aperta nella sezione **Date ed eventi**.</span>
 
-   ![Custom quarters](assets/custom-quarters-nwe.png)
+1. Select **[!UICONTROL Abilita Trimestri Personalizzati]**.
 
-1. (Optional) Click **[!UICONTROL Add Custom Quarter]** to add additional custom quarters to the system.
+1. Digita un nome per il trimestre personalizzato, ad esempio &quot;Fiscal Q1 2021&quot;.
+1. Date di inizio e fine del trimestre personalizzato in Select.
 
-      >[!IMPORTANT]
-      >
-      > If your company purchased [!DNL Workfront Planning], you cannot save your custom quarters if there are gaps or overlaps between the quarters. 
-      >![Custom quarters with overlap warning](assets/custom-quarters-with-overlap-warning.png)
-      >Gaps and overlaps between the quarters are allowed for [!DNL Workfront] only customers. 
-
-1. (Optional and conditional) If your company purchased only [!DNL Workfront], without [!DNL Workfront Planning], create a reporting element that refers to the fiscal quarters.
-
-   **Example:** Create a filter for a [!UICONTROL project] list and include the Planned Completion Date of a project referencing the custom quarters.
-
-   ![Project filter with custom quarters](assets/example-of-project-filter-with-custom-quarters.png)
-
-   The references to "This Quarter", "Next Quarter", and "Last Quarter" are replaced with new references to the custom quarters.
-
-   For information about reporting elements, see [Reporting elements: filters, views, and groupings](../../../reports-and-dashboards/reports/reporting-elements/reporting-elements-filters-views-groupings.md).
-
-   For information about creating filters, see [Create or edit filters in [!DNL Adobe Workfront]](../../../reports-and-dashboards/reports/reporting-elements/create-filters.md).
-1. (Optional and conditional) If your company purchased Workfront Planning and you have access to [!DNL Workfront Planning], go to a record type page and open a timeline view. The view displays the new custom quarters. 
-For information, see [Manage the timeline view](/help/quicksilver/planning/views/manage-the-timeline-view.md). 
-
-<div class="preview">
-
-### Set up custom quarters for your [!DNL Workfront] system in the Preview environment
-
--->
-
->[!NOTE]
->
->Se l&#39;organizzazione ha acquistato un pacchetto Planning in aggiunta a un pacchetto Flusso di lavoro o se ha acquistato Workfront Planning come pacchetto standalone, è possibile configurare le settimane personalizzate, oltre ai trimestri personalizzati.
-> 
->Le settimane personalizzate non sono disponibili per i rapporti e gli elenchi di Workfront.
-
-{{step-1-to-setup}}
-
-1. Fai clic su **[!UICONTROL Trimestri personalizzati]**.
-
-1. Selezionare **[!UICONTROL Abilita trimestri personalizzati]**.
-
-1. Digita un nome per il trimestre personalizzato. Ad esempio, &quot;Fiscal Q1 2021&quot;.
-1. Seleziona le date di inizio e fine per il trimestre personalizzato.
-
-1. (Facoltativo) Seleziona l&#39;opzione **Avvia una nuova sequenza settimanale personalizzata**.
-
-   Se selezionata, questa opzione imposta l&#39;inizio del trimestre personalizzato come inizio della prima settimana personalizzata del trimestre nella visualizzazione della sequenza temporale di Planning.
-1. (Facoltativo) Nell&#39;area **Formato etichetta settimana personalizzato**, scegliere il **Formato** per le etichette settimana personalizzate. Scegli una tra le opzioni seguenti:
-
-   * **W1, W2, W3 ...** . Questo è il formato predefinito.
-   * **FW1, FW2, FW3 ...**
-   * **Settimana1, Settimana 2, Settimana 3, ...**
-   * **Personalizzato**
-
-1. (Condizionale) Se hai selezionato **Personalizzato** per il campo **Formato**, digita una **Etichetta personalizzata** per identificare le settimane personalizzate.
-
-   Le settimane personalizzate vengono visualizzate nelle visualizzazioni timeline di Planning.
-
-   >[!TIP]
-   >
-   >Quando aggiungi un’etichetta personalizzata, puoi digitare fino a 100 caratteri.
-   >
-   >È possibile indicare il nome della prima settimana e le settimane successive utilizzeranno la stessa etichetta seguita da un numero sequenziale.
-   >
-   >Ad esempio, una **etichetta personalizzata** di &quot;Settimana fiscale&quot; aggiungerà le etichette &quot;Settimana fiscale 1, Settimana fiscale 2, Settimana fiscale 3 ...&quot; al resto delle settimane nella sequenza.
+   ![Trimestri personalizzati](assets/custom-quarters-nwe.png)
 
 1. (Facoltativo) Fai clic su **[!UICONTROL Aggiungi trimestre personalizzato]** per aggiungere altri trimestri personalizzati al sistema.
 
    >[!IMPORTANT]
    >
    > Se la tua azienda ha acquistato [!DNL Workfront Planning], non puoi salvare i trimestri personalizzati se ci sono spazi o sovrapposizioni tra i trimestri.
-   >![Trimestri personalizzati con avviso di sovrapposizione](assets/custom-quarters-with-overlap-warning-red-outline.png)
+   >![Trimestri personalizzati con avviso di sovrapposizione](assets/custom-quarters-with-overlap-warning.png)
    >Gli spazi vuoti e le sovrapposizioni tra i trimestri sono consentiti solo per i clienti [!DNL Workfront].
 
-1. (Facoltativo e condizionale) Per visualizzare i trimestri personalizzati in Workfront, crea un elemento di reporting che faccia riferimento ai trimestri personalizzati.
+1. (Facoltativo e condizionale) Se la società ha acquistato solo [!DNL Workfront], senza [!DNL Workfront Planning], crea un elemento di reporting che si riferisce ai trimestri fiscali.
 
    **Esempio:** Crea un filtro per un elenco di [!UICONTROL progetti] e includi la data di completamento pianificata di un progetto che fa riferimento ai trimestri personalizzati.
 
@@ -232,8 +170,9 @@ For information, see [Manage the timeline view](/help/quicksilver/planning/views
    Per informazioni sugli elementi di reporting, vedere [Elementi di reporting: filtri, visualizzazioni e raggruppamenti](../../../reports-and-dashboards/reports/reporting-elements/reporting-elements-filters-views-groupings.md).
 
    Per informazioni sulla creazione di filtri, vedere [Creare o modificare filtri in [!DNL Adobe Workfront]](../../../reports-and-dashboards/reports/reporting-elements/create-filters.md).
-1. (Facoltativo e condizionale) Per visualizzare i trimestri e le settimane personalizzati in Workfront Planning, passare a una pagina del tipo di record e aprire una visualizzazione della sequenza temporale. Nella visualizzazione vengono visualizzati i nuovi trimestri e settimane personalizzati.
+1. (Facoltativo e condizionale) Se la società ha acquistato Workfront Planning e si dispone dell&#39;accesso a [!DNL Workfront Planning], passare a una pagina del tipo di record e aprire una visualizzazione della sequenza temporale. Nella visualizzazione vengono visualizzati i nuovi trimestri personalizzati.
+Per informazioni, consulta [Gestire la vista timeline](/help/quicksilver/planning/views/manage-the-timeline-view.md).
 
-   Per informazioni, consulta [Gestire la vista timeline](/help/quicksilver/planning/views/manage-the-timeline-view.md).
+
 
 

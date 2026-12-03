@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5111'
+source-wordcount: '5209'
 ht-degree: 2%
 ---
 # Gestire la vista timeline
@@ -239,7 +239,7 @@ Per gestire una vista timeline:
 
    * Fate clic sulle icone sinistra e destra nell&#39;angolo superiore sinistro oppure utilizzate lo scorrimento orizzontale per spostarvi avanti e indietro nella timeline. L’aggiornamento della pagina mantiene l’intervallo di tempo selezionato.
    * Fai clic su **Oggi** nell&#39;angolo superiore destro per centrare la timeline fino alla data odierna.
-   * Per aggiornare gli incrementi di tempo e aggiornare la vista, selezionate una delle seguenti opzioni dal menu a discesa intervallo di tempo:
+   * Select una delle seguenti opzioni del menu a discesa intervallo di tempo per aggiornare gli incrementi di tempo e la visualizzazione:
 
      * **Anno**: visualizza trimestri e mesi con indicazione dell&#39;anno.
      * **Trimestre**: visualizza mesi e settimane con indicazione del trimestre.
@@ -332,13 +332,13 @@ Quando si lavora con i filtri nella vista timeline, considera quanto segue:
 Per aggiungere un filtro a una vista timeline:
 
 1. Creare una visualizzazione timeline per una pagina del tipo di record, come descritto nell&#39;articolo [Gestire le visualizzazioni record](/help/quicksilver/planning/views/manage-record-views.md).
-1. Seleziona una visualizzazione timeline, quindi fai clic su **Filtri** nell&#39;angolo superiore sinistro della tabella.
+1. Select è una visualizzazione timeline, quindi fai clic su **Filtri** nell&#39;angolo superiore sinistro della tabella.
 1. <span class>(Condizionale)Se hai aggiunto una struttura di suddivisione alla visualizzazione timeline, espandi il tipo di record nel primo elenco a discesa nella casella del filtro. Si tratta del tipo di record di cui si sta visualizzando la vista timeline. </span>
 1. Fai clic su **Aggiungi condizione** e aggiungi le seguenti informazioni:
 
-   * **Selezionare un campo** per cercare un campo e selezionarlo dall&#39;elenco.
+   * **Select un campo** per cercare un campo e selezionarlo dall&#39;elenco.
 
-   * **Selezionare un&#39;opzione** (o un modificatore di filtro) per definire il tipo di condizione che il campo deve soddisfare.
+   * **Select un&#39;opzione** (o un modificatore di filtro) per definire il tipo di condizione che il campo deve soddisfare.
 
      Nella tabella seguente vengono visualizzati i modificatori disponibili per ogni tipo di campo.
 
@@ -468,7 +468,7 @@ Per aggiungere un raggruppamento nella vista timeline:
 1. (Facoltativo) Fai clic su **Aggiungi condizione** per aggiungere fino a tre campi in base ai quali eseguire il raggruppamento.
 1. (Facoltativo e condizionale) A seconda del tipo di campo selezionato per il raggruppamento, selezionare una delle seguenti opzioni di ordinamento per ordinare i raggruppamenti in ordine crescente o decrescente:
 
-   * **A -> Z** o **Z -> A** per campi Select, campi Text, campi Paragraph, record o oggetti connessi, campi People
+   * **A -> Z** o **Z -> A** per campi Select, campi Testo, campi Paragrafo, record o oggetti connessi, campi Persone
    * **0 -> 9** o **9 -> 0** per i campi Numero, Valuta o Percentuale.
    * **meno recente -> più recente** o **più recente -> meno recente** per i campi Data
 
@@ -549,7 +549,7 @@ Per aggiungere un ordinamento nella vista timeline:
 
    ![Ordina nella sequenza temporale con ordinamento di raggruppamento](assets/sort-in-timeline.png)
 1. Dal menu a discesa, selezionare **Ordina record**, quindi fare clic su un campo elencato nell&#39;elenco **Inizia con un campo suggerito** oppure fare clic su **Scegli un campo diverso**, quindi cercare il campo e fare clic su di esso quando viene visualizzato nell&#39;elenco.
-1. Selezionare la direzione in cui applicare l&#39;ordinamento dei record (alfabetico, discendente inverso, ecc.).
+1. Select la direzione in cui applicare l&#39;ordinamento dei record (alfabetico, discendente inverso, ecc.).
 
    Ad esempio, l’ordinamento di un campo di testo potrebbe essere A -> Z o Z -> A.
 
@@ -565,7 +565,7 @@ Per aggiungere un ordinamento nella vista timeline:
    >[!TIP]
    >
    >Se non sono stati applicati raggruppamenti alla visualizzazione della sequenza temporale, l&#39;opzione **Ordina raggruppamenti** non è disponibile.
-1. (Facoltativo) Seleziona la direzione in cui desideri applicare l’ordinamento del raggruppamento (alfabetico, discendente inverso, ecc.). La direzione di applicazione di un ordinamento dipende dal formato del campo selezionato.
+1. (Facoltativo) Select la direzione in cui si desidera applicare l’ordinamento del raggruppamento (alfabetico, discendente inverso, ecc.). La direzione di applicazione di un ordinamento dipende dal formato del campo selezionato.
 1. (Condizionale) Fare clic su **Reimposta tutto** per reimpostare la direzione di ordinamento, se è stata modificata dall&#39;impostazione predefinita.
 1. Per riordinare l&#39;ordinamento dei campi, fare clic su **Raggruppamento** nella barra degli strumenti e riordinare i raggruppamenti. L’ordinamento dei campi cambia anche.
 1. (Facoltativo) Per rimuovere l’ordinamento dei raggruppamenti, rimuoveteli dalla vista timeline.
@@ -678,6 +678,22 @@ Aggiornate le impostazioni della vista timeline per indicare cosa e come vengono
 
 1. (Facoltativo) Se utilizzi l&#39;opzione **Raggruppamento**, ripeti i passaggi a partire dal passaggio 4 per ogni record connesso visualizzato nella timeline.
 
+1. <span class="preview">Fare clic su **Vacanze ed eventi**. Se l&#39;amministratore di Workfront ha aggiunto al sistema calendari festività ed eventi, selezionare quelli che si desidera visualizzare nella sequenza temporale.</span>
+
+1. <span class="preview">Scegliere una delle opzioni seguenti:</span>
+
+   * <span class="preview">Select **Eventi personalizzati** per visualizzare gli eventi</span>
+   * <span class="preview">Select un calendario in **Vacanze** per visualizzare le festività del paese</span>
+
+   <span class="preview">Entrambe le opzioni sono selezionate per impostazione predefinita, se disponibili.</span>
+
+1. <span class="preview">(Condizionale e facoltativo) Se si è un amministratore di sistema, fare clic su una delle opzioni seguenti per accedere all&#39;area Configurazione e configurare eventi o calendari festivi:</span>
+
+   * <span class="preview">**Modifica calendari eventi**</span>
+   * <span class="preview">**Modifica calendari festivi**</span>
+
+   Per informazioni, vedere [Configurare i trimestri personalizzati per Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
+
 1. Fai clic su **Salva**.
 
    I record vengono visualizzati nella vista timeline con le specifiche selezionate.
@@ -715,13 +731,13 @@ Per informazioni, vedere [Tipi di record di connessione](/help/quicksilver/plann
 
 1. Creare una visualizzazione timeline per un tipo di record, come descritto nell&#39;articolo [Gestire le visualizzazioni record](/help/quicksilver/planning/views/manage-record-views.md).
 1. Dalle modalità **Standard** o **Compatta**, fai clic su **Suddivisione** nell&#39;angolo superiore destro della visualizzazione della sequenza temporale.
-1. Espandere la casella **Selezionare un tipo di record collegato** e selezionare un tipo di record connesso. <!--add a new screen shot - submitted a bug to remove the "the"-->
+1. Espandere la casella **Select un tipo di record collegato** e selezionare un tipo di record connesso. <!--add a new screen shot - submitted a bug to remove the "the"-->
 
    ![Selettore e pulsante di suddivisione nella visualizzazione della sequenza temporale](assets/breakdown-picker-and-button-on-timeline.png)
 
    >[!TIP]
    >
-   >    Se non si dispone di record connessi o se i record connessi non dispongono di almeno due campi data, la casella **Seleziona un tipo di record collegato** non è disponibile.
+   >    Se non si dispone di record connessi o se i record connessi non dispongono di almeno due campi data, la casella **Select un tipo di record collegato** non è disponibile.
 
 1. Scegli una **Data inizio** e un **Campo data fine**.
 
@@ -746,7 +762,7 @@ Per informazioni, vedere [Tipi di record di connessione](/help/quicksilver/plann
 
    >[!TIP]
    >
-   >Seleziona **Non mostrare più** in **Passa alla visualizzazione Standard?** prima di cambiare visualizzazione.
+   >Select **Non mostrare più** in **Passare alla visualizzazione Standard?** prima di cambiare visualizzazione.
    >
    >Questa preferenza viene memorizzata solo per il browser corrente. Se si modificano browser o computer, sarà necessario selezionare nuovamente questa preferenza.
    >

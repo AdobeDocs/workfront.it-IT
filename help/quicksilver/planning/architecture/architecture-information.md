@@ -21,10 +21,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '243'
-ht-degree: 41%
+source-wordcount: '250'
+ht-degree: 40%
 ---
 # Architettura: indice degli articoli
 
@@ -58,10 +58,11 @@ Gli articoli nelle sezioni seguenti descrivono come configurare le aree di lavor
 * [Configurare l’area Impostazioni di un tipo di record](/help/quicksilver/planning/architecture/configure-record-type-settings.md)
 * [Panoramica della gerarchia e delle breadcrumb](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md)
 * [Creare gerarchie di aree di lavoro](/help/quicksilver/planning/architecture/create-workspace-hierarchies.md)
+* [Gestire le connessioni dipendenti](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
+* [Configurare le regole business di tipo record](/help/quicksilver/planning/architecture/configure-business-rules.md)
 
 <div class="preview">
 
-* [Gestire le connessioni dipendenti](/help/quicksilver/planning/architecture/manage-dependent-connections.md)
-* [Configurare le regole business di tipo record](/help/quicksilver/planning/architecture/configure-business-rules.md)
+* [Configurare trimestri personalizzati per Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md)
 
 </div>

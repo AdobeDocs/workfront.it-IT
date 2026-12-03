@@ -30,12 +30,15 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 8f0db359aea86d62fb75277fbad89deb80a8bea8
 workflow-type: tm+mt
-source-wordcount: '2612'
+source-wordcount: '2675'
 ht-degree: 4%
 ---
 # Modificare i profili utente in blocco
+
+<div class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti.</div>
+
 
 È possibile modificare gli account utente in blocco. Quando si modificano gli utenti in blocco, solo i campi selezionati in modo specifico vengono aggiornati con le stesse informazioni per tutti gli utenti selezionati. Tutti gli altri campi non selezionati rimangono invariati per ogni singolo utente, anche se sono diversi per ogni utente.
 
@@ -80,7 +83,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 {{step-1-to-users}}
 
-1. Seleziona più di un utente, quindi fai clic sull&#39;icona **Modifica** ![Modifica icona](assets/edit-icon.png).
+1. Select più utenti, quindi fare clic sull&#39;icona **Modifica** ![Modifica](assets/edit-icon.png).
 
 1. Nella casella **Modifica utente**, modifica le informazioni in una delle sezioni e fai clic su **Salva** in qualsiasi momento.
 
@@ -98,7 +101,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 ### Notifiche
 
-Seleziona le notifiche e-mail da abilitare per gli utenti.
+Select le notifiche e-mail che devono essere abilitate per gli utenti.
 
 Puoi selezionare le notifiche istantanee e giornaliere di riepilogo. Tutte le notifiche di riepilogo giornaliere vengono inviate qualche volta dopo la stessa ora per tutti gli utenti selezionati.
 
@@ -108,7 +111,7 @@ Per ulteriori informazioni, vedere [Configurare le notifiche degli eventi per tu
 
 * **Utente attivo**: abilitare questa opzione per indicare che gli utenti sono attivi. Gli utenti attivi utilizzano una licenza di Workfront. La disattivazione del campo disattiva gli utenti e impedisce loro di accedere a Workfront.
 
-* **Livello di accesso**: selezionare il livello di accesso da assegnare a questi utenti. Tutti gli utenti selezionati avranno lo stesso livello di accesso.
+* **Livello di accesso**: Select il livello di accesso da assegnare a questi utenti. Tutti gli utenti selezionati avranno lo stesso livello di accesso.
 
   Quando si assegna un livello di accesso agli utenti, è possibile assegnare un livello uguale o inferiore al proprio livello di accesso. Ad esempio, se il livello di accesso è Standard, non è possibile assegnare il livello di accesso Amministratore.
 
@@ -141,7 +144,7 @@ Per ulteriori informazioni, vedere [Configurare le notifiche degli eventi per tu
 * **Società**: la società degli utenti. Gli utenti possono essere associati a una sola azienda. È necessario creare un&#39;azienda prima di associarla a un utente. Nell&#39;elenco vengono visualizzate solo le società attive. Per informazioni sulla creazione di società, vedere [Creare e modificare società](/help/quicksilver/administration-and-setup/set-up-workfront/organizational-setup/create-and-edit-companies.md).
 * **Team predefinito**: specificare il team predefinito per gli utenti. Gli utenti possono avere un solo team principale.
 * **Altri team**: gli utenti possono appartenere a più team.
-* **Gruppo predefinito corrente**: selezionare un gruppo appropriato per assegnare gli utenti. In questo modo gli utenti possono accedere agli oggetti condivisi con il gruppo. È inoltre possibile condividere i modelli di layout con un gruppo predefinito.
+* **Gruppo predefinito corrente**: Select è un gruppo appropriato per assegnare gli utenti. In questo modo gli utenti possono accedere agli oggetti condivisi con il gruppo. È inoltre possibile condividere i modelli di layout con un gruppo predefinito.
 
   Questo è un campo obbligatorio. Ogni utente deve essere associato a un gruppo predefinito. Se non ne selezioni uno, il Gruppo predefinito viene assegnato come Gruppo predefinito.
 
@@ -194,6 +197,8 @@ Per ulteriori informazioni, vedere [Configurare le notifiche degli eventi per tu
 
   Per ulteriori informazioni sulla configurazione degli utenti con accesso amministrativo, vedere [Concedere l&#39;accesso agli utenti](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-other-users.md).
 
+  <div class="preview">Se gli utenti dispongono di ruoli definiti per data, le date vengono mantenute quando si modificano gli utenti in blocco. Per definire i ruoli per data, modifica il profilo dell’utente. Per ulteriori informazioni, vedere <a href="/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md">Modificare il profilo di un utente</a>.</div>
+
 * (Condizionale) Se hai selezionato uno o più **Altri ruoli**, per ogni ruolo viene visualizzato il campo **Percentuale di disponibilità FTE**. Specifica la percentuale di tempo delle pianificazioni degli utenti allocata a ogni mansione. Il valore predefinito per la percentuale di disponibilità FTE per gli altri ruoli è 0%.
 
   Se Altri ruoli hanno una disponibilità FTE pari a 0%, non vengono visualizzati nella Programmazione delle risorse, a meno che gli utenti non siano assegnati ad attività in questi ruoli.
@@ -222,8 +227,8 @@ Per ulteriori informazioni, vedere [Configurare le notifiche degli eventi per tu
   * In qualità di amministratore di gruppo, puoi visualizzare i profili delle schede orario a livello di sistema, nonché quelli associati ai gruppi gestiti.
   * In qualità di utente con una licenza Standard o Plan e con accesso in modifica agli utenti, puoi visualizzare solo i profili delle schede orario a livello di sistema. Per ulteriori informazioni sui profili delle schede orario a livello di gruppo, vedere [Creare, modificare e assegnare profili delle schede orario](/help/quicksilver/timesheets/create-and-manage-timesheets/create-timesheet-profiles.md).
 
-* **Tipo di Ora Predefinito**: Selezionare il tipo di Ora predefinito per gli utenti. Questo è il tipo di ora utilizzato per impostazione predefinita quando gli utenti registrano l’ora.
-* **Tipi di ore disponibili**: selezionare i tipi di ore che devono essere disponibili per gli utenti. Questi tipi di ore sono visibili ovunque in Workfront, dove gli utenti possono registrare l’ora. Gli utenti possono visualizzare solo i tipi di ore abilitati a livello di progetto e di utente. Per ulteriori informazioni sui tipi di ore disponibili per gli utenti, vedere [Definire i tipi di ore e la disponibilità](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
+* **Tipo di Ora Predefinito**: Select è il tipo di Ora predefinito per gli utenti. Questo è il tipo di ora utilizzato per impostazione predefinita quando gli utenti registrano l’ora.
+* **Tipi di lavoro disponibili**: Select i tipi di lavoro che devono essere disponibili per gli utenti. Questi tipi di ore sono visibili ovunque in Workfront, dove gli utenti possono registrare l’ora. Gli utenti possono visualizzare solo i tipi di ore abilitati a livello di progetto e di utente. Per ulteriori informazioni sui tipi di ore disponibili per gli utenti, vedere [Definire i tipi di ore e la disponibilità](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
 * **FTE**: questo è l&#39;equivalente a tempo pieno degli utenti. Workfront utilizza questo numero per calcolare la disponibilità degli utenti in base alla pianificazione predefinita solo quando le preferenze di gestione delle risorse a livello di sistema sono impostate su Pianificazione predefinita.
 
   L’FTE indica la quantità di tempo che gli utenti possono trascorrere al lavoro. Sono inclusi i costi comuni e il tempo dedicato al lavoro del progetto. Ad esempio, nell’FTE è incluso anche il tempo trascorso nelle riunioni o nella formazione.
@@ -279,6 +284,7 @@ Per informazioni sulla creazione di moduli personalizzati, vedere [Creare un mod
 Digita il commento da inviare agli utenti e alla sezione Aggiornamenti dei loro profili utente.
 
 <!--
+
    <table style="table-layout:auto"> 
     <col> 
     <col> 
@@ -423,5 +429,6 @@ Digita il commento da inviare agli utenti e alla sezione Aggiornamenti dei loro 
      </tr> 
     </tbody> 
    </table>
+
 -->
 

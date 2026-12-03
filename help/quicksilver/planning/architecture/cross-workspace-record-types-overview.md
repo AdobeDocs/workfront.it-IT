@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '1974'
+source-wordcount: '2078'
 ht-degree: 0%
 ---
 # Panoramica del tipo di record in più aree di lavoro
@@ -153,13 +153,15 @@ Il tipo di record configurato come globale presenta le seguenti proprietà:
 
 * I campi creati per un tipo di record globale dall&#39;area di lavoro originale sono visibili da tutte le aree di lavoro in cui viene aggiunto il tipo di record.
 
+  È possibile aggiungere fino a 500 campi a un tipo di record nell&#39;area di lavoro principale.
+
   È possibile modificare le impostazioni dei campi solo dall&#39;area di lavoro originale.
 
   Le impostazioni dei campi creati nell&#39;area di lavoro originale sono di sola lettura nelle aree di lavoro secondarie per tutti i membri, indipendentemente dalle relative autorizzazioni nell&#39;area di lavoro secondaria.
 
   I responsabili dell&#39;area di lavoro secondaria non possono modificare le impostazioni dei campi configurati nell&#39;area di lavoro originale. Solo i responsabili del workspace del workspace originale possono modificare le impostazioni dei campi nel workspace originale.
 
-  <!--<span class="preview">Fields created for the global record types in their secondary workspaces are not visible in the primary workspace.</span>-->
+  <span class="preview">I campi creati per i tipi di record globali nelle aree di lavoro secondarie non sono visibili nell&#39;area di lavoro principale.</span>
 
 ### Considerazioni sui tipi di record globali in un workspace secondario
 
@@ -193,18 +195,17 @@ Il tipo di record configurato come globale presenta le seguenti proprietà:
 
     Le regole business aggiunte a un tipo di record nell&#39;area di lavoro secondaria si applicano solo ai record in questa area di lavoro.
 
+  * Aggiungi nuovi campi
+
+    I campi sono presenti solo nell&#39;area di lavoro secondaria e non sono visibili in altre aree di lavoro.
+
+    È possibile aggiungere fino a 100 campi locali a un tipo di record nell&#39;area di lavoro secondaria.
+
+    Una vista condivisa dall&#39;area di lavoro secondaria non sarà accessibile in nessun&#39;altra area di lavoro se contiene campi creati in tali aree di lavoro.
+
+    Solo i campi creati nell&#39;area di lavoro principale sono visibili in altre aree di lavoro.
+
   </div>
-
-  <!--
-    move the second div below this bullet at release: 
-    * Add new fields
-
-        The fields exist only in the secondary workspace and they are not visible in any other workspace. 
-
-        A view shared from the secondary workspace will not be accessible in any other workspace if it contains fields created in those workspaces. 
-        
-        Only fields created in the primary workspace are visible in other workspaces. 
-    -->
 
 
 

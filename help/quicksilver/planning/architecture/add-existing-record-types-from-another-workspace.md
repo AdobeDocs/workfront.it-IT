@@ -30,20 +30,20 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '781'
+source-wordcount: '891'
 ht-degree: 2%
 ---
 # Aggiungere tipi di record esistenti da un’altra area di lavoro
 
 {{planning-important-intro}}
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo il rilascio in anteprima, le stesse funzioni sono disponibili mensilmente nell’ambiente di produzione per i clienti che hanno abilitato i rilasci rapidi. </span>
+
+<span class="preview">Per informazioni sulle versioni rapide, vedere [Abilitare o disabilitare le versioni rapide per l&#39;organizzazione](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 In qualità di responsabile dell&#39;area di lavoro, è possibile aggiungere un tipo di record esistente in un&#39;altra area di lavoro a un&#39;area di lavoro gestita in Adobe Workfront Planning.
 
@@ -167,36 +167,31 @@ And
 1. Fai clic su **Continue** (Continua).
 1. (Condizionale) Nella casella **Scegli il tipo di record**, fai clic sulla scheda del tipo di record che desideri aggiungere da un&#39;area di lavoro esistente, quindi fai clic su **Aggiungi**.
 
-Se si utilizza l&#39;ambiente di anteprima, è possibile fare clic per selezionare più tipi di record, quindi fare clic su **Aggiungi**. Tutti i tipi di record globali di tutte le aree di lavoro in cui sono disponibili vengono visualizzati nell&#39;elenco.
+   Fare clic per selezionare più tipi di record, quindi fare clic su **Aggiungi**. Tutti i tipi di record globali di tutte le aree di lavoro in cui sono disponibili vengono visualizzati nell&#39;elenco.
 
-Il tipo di record viene aggiunto all&#39;area di lavoro secondaria selezionata e l&#39;icona **tipo di record globale** ![icona Record globale nell&#39;area di lavoro secondaria](assets/global-icon-secondary-workspace.png) viene visualizzata nella scheda del tipo di record.
-L&#39;icona del tipo di record globale include una freccia quando viene visualizzata su un tipo di record nell&#39;area di lavoro secondaria, per indicare che il tipo di record è stato aggiunto da un tipo di record esistente.
+   Il tipo di record viene aggiunto all&#39;area di lavoro secondaria selezionata e l&#39;icona **tipo di record globale** ![icona Record globale nell&#39;area di lavoro secondaria](assets/global-icon-secondary-workspace.png) viene visualizzata nella scheda del tipo di record.
 
-Si verificano le seguenti situazioni:
+   >[!TIP]
+   >
+   >L&#39;icona del tipo di record globale include una freccia quando viene visualizzata su un tipo di record nell&#39;area di lavoro secondaria, per indicare che il tipo di record è stato aggiunto da un tipo di record esistente.
 
-* Vengono aggiunte anche le seguenti informazioni dal tipo di record globale esistente:
 
-  * Tutti i campi originali
-  * Tutte le connessioni record
-* Non è possibile visualizzare i record aggiunti dall&#39;area di lavoro originale del tipo di record dall&#39;area di lavoro secondaria.
-* È possibile visualizzare i record aggiunti dall&#39;area di lavoro originale del tipo di record in tale area di lavoro, solo nell&#39;area di lavoro originale, se si dispone almeno delle autorizzazioni di visualizzazione per tale area di lavoro.
-* Il campo **Workspace** di sola lettura è stato aggiunto alla nuova visualizzazione della tabella del tipo di record. Nel campo viene visualizzata l&#39;area di lavoro in cui è stato creato ogni record.
+   Si verificano le seguenti situazioni:
 
-  >[!NOTE]
-  >
-  >Non è possibile modificare l&#39;aspetto del nuovo tipo di record, le impostazioni aggiuntive o i campi originali. È possibile modificare il tipo di record e tutti i campi e le impostazioni originali solo dall&#39;area di lavoro originale.
-  >
+   * Vengono aggiunte anche le seguenti informazioni dal tipo di record globale esistente:
 
-  <!--
-      At release, change the note above with this:
-      >[!NOTE]
-      >
-      >In the Production environment, you cannot edit the new record type's appearance, additional settings, or original fields. You can edit the record type and all its original fields and settings only from the original workspace.
-      >
-      ><span class="preview">In the Preview environment you cannot edit the new record type's appearance, additional settings, or original fields, but you can add more fields to it. </span>
-      >
-      >For information, see [Cross-workspace record type overview](/help/quicksilver/planning/architecture/cross-workspace-record-types-overview.md).
-      -->
+     * Tutti i campi originali
+     * Tutte le connessioni record
+   * Non è possibile visualizzare i record aggiunti dall&#39;area di lavoro originale del tipo di record dall&#39;area di lavoro secondaria.
+   * È possibile visualizzare i record aggiunti dall&#39;area di lavoro originale del tipo di record in tale area di lavoro, solo nell&#39;area di lavoro originale, se si dispone almeno delle autorizzazioni di visualizzazione per tale area di lavoro.
+   * Il campo **Workspace** di sola lettura viene aggiunto al tipo di record globale in entrambe le aree di lavoro nella vista tabella. Nel campo viene visualizzata l&#39;area di lavoro in cui è stato creato ogni record.
+
+     >[!NOTE]
+     >
+     >Nell’ambiente di produzione non è possibile modificare l’aspetto del tipo di record importato, le impostazioni aggiuntive o i campi originali. È possibile modificare il tipo di record e tutti i campi e le impostazioni originali solo dall&#39;area di lavoro originale.
+     >
+     ><span class="preview">Nell&#39;ambiente di anteprima non è possibile modificare l&#39;aspetto del nuovo tipo di record, impostazioni aggiuntive o campi originali, ma è possibile aggiungervi altri campi. I nuovi campi sono locali per l’area di lavoro secondaria. </span>
+     >      
 
 1. (Facoltativo) Passa il puntatore sull&#39;icona del tipo di record globale ![Icona del record globale nell&#39;area di lavoro secondaria](assets/global-icon-secondary-workspace.png) per visualizzare il nome dell&#39;area di lavoro originale da cui è stato aggiunto il tipo di record.
 1. (Facoltativo) Fai clic su, quindi trascina e rilascia il nuovo tipo di record aggiunto in una sezione all’interno dell’area di lavoro.
@@ -209,13 +204,16 @@ Si verificano le seguenti situazioni:
 
    Per ulteriori informazioni, vedere la sezione &quot;Eliminare tipi di record globali&quot; nell&#39;articolo [Eliminare tipi di record](/help/quicksilver/planning/architecture/delete-record-types.md).
 
+1. <span class="preview">Nella visualizzazione per tabella, fare clic sull&#39;icona **+** nell&#39;angolo superiore destro per aggiungere nuovi campi. </span>
+
+   <span class="preview">È possibile aggiungere fino a 100 campi a un&#39;area di lavoro secondaria. I campi locali sono visibili solo dal proprio workspace. </span>
+
+   <span class="preview">Per informazioni, vedere [Creare i campi](/help/quicksilver/planning/fields/create-fields.md).</span>
+
 <!--
-This will be released later with another epic: 
-1. In the table view, click the **+** icon in the upper-right corner to add new fields. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md).
-1. (Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the new record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.
+1. <span class="preview">(Optional) Click the **More** menu ![More menu](assets/more-menu.png) in the imported record type's card, or to the right of the record type's name on its page, then click **Share** to share it with other users in the same workspace, or adjust their permissions to the record type.</span>
 -->
 
-&lt;!—verificare con Lilit se è possibile aggiungere automazioni o richiedere moduli agli RT globali secondari??—aggiungere un passaggio con collegamenti a tali articoli se/quando sì—>
 
 
 

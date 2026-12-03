@@ -13,12 +13,17 @@ product_v2:
 feature_v2:
   - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
     internal-label: Work management
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '3627'
+source-wordcount: '3766'
 ht-degree: 0%
 ---
 # Panoramica sulla gerarchia dei ricavi e dei costi
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti.</div>
+
 
 {{ultimate-package}}
 
@@ -49,6 +54,21 @@ Per i calcoli dei ricavi effettivi, le tariffe di fatturazione si basano sulla d
 >[!NOTE]
 >
 >Le assegnazioni di attività non sono definite con date di validità. Al contrario, le assegnazioni richiamano le tariffe applicabili dal sistema, da una scheda tariffa, da un profilo utente o da una sostituzione a livello di assegnazione. Le date effettive garantiscono che venga applicato il tasso corretto in base alla tempistica del lavoro, ma non definiscono direttamente le assegnazioni.
+
+<!-- becky check me: Added the next section to explain date effective job roles on users. Confirm: (1) the hierarchy steps below that use the user's primary job role now use the role that is valid on the date of the hours (actual) or across the planned dates (planned, averaged when the roles change); (2) a rate set on the user's profile still comes first; (3) the Exceptions section above says only the Primary role is used. Confirm that this is still true for dated roles. -->
+
+<div class="preview">
+
+### Data di validità dei ruoli per gli utenti
+
+Se un utente dispone di mansioni con data di validità, il tasso di mansioni nelle gerarchie in questo articolo è il tasso della mansione dell’utente valido alla data del lavoro:
+
+* Per i costi e i ricavi effettivi, Workfront utilizza la mansione dell’utente alla data di registrazione delle ore.
+* Per i costi e i ricavi pianificati, Workfront utilizza i ruoli dell&#39;utente nelle date pianificate. Se i ruoli dell’utente cambiano durante tale periodo, viene calcolata la media dei tassi.
+
+Una tariffa impostata direttamente sul profilo dell’utente ha sempre la priorità su una tariffa per ruolo. Per informazioni sulla definizione delle mansioni in base alla data, vedere [Modificare il profilo di un utente](/help/quicksilver/administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+
+</div>
 
 ## Panoramica del ruolo per la fatturazione
 
