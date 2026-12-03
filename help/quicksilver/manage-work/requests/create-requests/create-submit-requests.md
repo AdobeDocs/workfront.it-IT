@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4ee702aeded88e330ec456a0e6b5cf1813bfb64e
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2873'
+source-wordcount: '2953'
 ht-degree: 3%
 ---
 # Creare e inviare richieste
@@ -51,6 +51,10 @@ ht-degree: 3%
 <p>(NOTE: Linked to the UI - do not change/ remove; THIS IS NOW SPLIT IN THREE ARTICLES>> MAKE SURE THE TRANSITION TO THE OTHER TWO IS CLEAR SINCE THIS IS LINKED TO UI)</p>
 <p>(NOTE: this article is linked from Submitting Workfront Requests from Salesforce) </p>
 -->
+
+<span class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo il rilascio in anteprima, le stesse funzioni sono disponibili mensilmente nell’ambiente di produzione per i clienti che hanno abilitato i rilasci rapidi. </span>
+
+<span class="preview">Per informazioni sulle versioni rapide, vedere [Abilitare o disabilitare le versioni rapide per l&#39;organizzazione](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
 Il lavoro pianificato è rappresentato in Adobe Workfront dai progetti e dalle attività. Tuttavia, puoi lavorare in un ambiente in cui è possibile inserire lavoro non pianificato, sotto forma di richieste, in qualsiasi momento. Workfront fornisce un flusso di lavoro per questo tipo di ambiente tramite l’utilizzo di Code di richieste.
 
@@ -158,7 +162,7 @@ Per creare una richiesta nell’app web Workfront:
 
 {{step1-to-requests}}
 
-1. (Facoltativo e condizionale) Seleziona l&#39;impostazione **Passa alla nuova esperienza** in alto a destra dello schermo.
+1. (Facoltativo e condizionale) Select l&#39;impostazione **Passa alla nuova esperienza** in alto a destra dello schermo.
 
 1. (Condizionale) Se utilizzi l&#39;esperienza di richiesta legacy, fai clic su **Nuova richiesta** nell&#39;angolo superiore destro della pagina.
 
@@ -169,13 +173,17 @@ Per creare una richiesta nell’app web Workfront:
 
    Viene visualizzata la casella **Nuova richiesta**.
 
-1. (Condizionale) Se hai scelto la nuova esperienza, seleziona uno dei percorsi o moduli della coda di richieste di Workfront oppure fai clic sulla barra di ricerca.
+1. (Condizionale) Se hai scelto la nuova esperienza, effettua una delle seguenti operazioni:
 
-   Quando si fa clic sulla barra di ricerca, viene visualizzato un menu a discesa che mostra le code e i moduli utilizzati più di recente. Selezionane uno dall’elenco oppure inizia a digitare e seleziona la coda o il modulo quando viene visualizzato.
+   * Select uno dei percorsi o moduli della coda di richieste Workfront
+   * Fai clic sulla casella di conversazione nella parte superiore della pagina
+   * <span class="preview">Nell&#39;ambiente di anteprima, fare clic su **Richiesta** nella casella di conversazione.</span>
 
-   >[!TIP]
-   >
-   >L&#39;elenco include sia le code di richieste di Workfront che i moduli di richiesta di Workfront Planning
+     Quando si fa clic sulla casella di conversazione, viene visualizzato un elenco a discesa che mostra le code e i moduli utilizzati più di recente. Select one dall&#39;elenco oppure iniziare a digitare e selezionare la coda o il modulo quando viene visualizzato.
+
+     >[!TIP]
+     >
+     >L&#39;elenco include sia le code di richieste di Workfront che i moduli di richiesta di Workfront Planning.
 
 1. (Condizionale) Se hai scelto la nuova esperienza, seleziona i gruppi di argomenti e gli argomenti della coda e continua ad aggiornare il modulo.
 
@@ -234,7 +242,7 @@ Per creare una richiesta nell’app web Workfront:
 
 1. Nel modulo **Nuova richiesta** eseguire una delle operazioni seguenti:
 
-   * (Facoltativo) Seleziona una bozza disponibile dal messaggio di notifica visualizzato nel campo Tipo di richiesta.
+   * (Facoltativo) Select una bozza disponibile dal messaggio di notifica visualizzato nel campo Tipo di richiesta.
 
      Questa area viene visualizzata solo se prima sono state salvate delle bozze senza inviarle.
 

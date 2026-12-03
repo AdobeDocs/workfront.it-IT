@@ -30,18 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3191'
+source-wordcount: '3314'
 ht-degree: 1%
 ---
 # Modificare i record
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo il rilascio in anteprima, le stesse funzioni sono disponibili mensilmente nell’ambiente di produzione per i clienti che hanno abilitato i rilasci rapidi. </span>
+
+<span class="preview">Per informazioni sulle versioni rapide, vedere [Abilitare o disabilitare le versioni rapide per l&#39;organizzazione](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -191,13 +191,17 @@ Old:
   * [Modificare un record nella vista calendario di un tipo di record](#edit-a-record-in-the-calendar-view-of-a-record-type)
   * [Modificare un record nella visualizzazione timeline di un tipo di record](#edit-a-record-in-the-timeline-view-of-a-record-type)
 
-<!--
 <div class="preview">
 
-* Single-line text and number fields can be set to have unique values. Any duplicate values are highlighted with a warning. For information, see [Create fields](/help/quicksilver/planning/fields/create-fields.md). 
+* I campi di testo e numerici a riga singola possono essere impostati per avere valori univoci. Eventuali valori duplicati vengono evidenziati con un’avvertenza e non vengono salvati.
+
+  I valori vuoti vengono ignorati.
+
+  I duplicati non vengono evidenziati nella pagina Dettagli del record.
+
+  Per informazioni, vedere [Creare i campi](/help/quicksilver/planning/fields/create-fields.md).
 
 </div>
--->
 
 ## Modificare i record
 
@@ -249,8 +253,6 @@ Per informazioni, vedere [Creare record](/help/quicksilver/planning/records/crea
 
 1. Fare clic all&#39;interno della riga di un record per iniziare a modificare le informazioni sul record in linea.
 
-   ![Modifica campo paragrafo record con visualizzazione tabella di formattazione](assets/edit-record-paragraph-field-with-formatting-table-view.png)
-
    >[!TIP]
    >
    >  Non è possibile modificare le informazioni per i campi seguenti, in quanto sono di sola lettura e Workfront li aggiorna automaticamente:
@@ -267,13 +269,11 @@ Per informazioni, vedere [Creare record](/help/quicksilver/planning/records/crea
    * Aggiungere un elenco puntato
    * Aggiungere un elenco numerato
 
-   <!--update screen shot at release of new rich test box and move it below the next step-->
-
    ![Barra degli strumenti RTF nel campo paragrafo](assets/rich-text-toolbar-on-paragraph-field.png)
 
-   <!--
-    1. <span class="preview">(Optional) Click the **Expand** icon ![Expand icon](assets/expand-icon.png) in the upper-right corner of the rich-text editing box to enlarge it, add your changes, then click **Save**.</span>
-    -->
+
+1. <span class="preview">(Facoltativo) Fai clic sull&#39;icona **Espandi editor** ![Espandi icona](assets/expand-icon.png) nell&#39;angolo superiore destro della casella di modifica Rich Text per ingrandirla, aggiungi le modifiche, quindi fai clic su **Salva**.</span>
+
 
 1. (Facoltativo) Fare doppio clic su un campo record connesso per aggiungere record o oggetti connessi a un altro record. Per ulteriori informazioni, vedere [Connetti record](/help/quicksilver/planning/records/connect-records.md).
 1. Premi **Invio** sulla tastiera o fai clic all&#39;esterno di una riga per salvare le modifiche. Le modifiche vengono salvate automaticamente. Un indicatore **Salvato** viene visualizzato brevemente nell&#39;angolo superiore destro della visualizzazione tabella per indicare che le modifiche sono state salvate.

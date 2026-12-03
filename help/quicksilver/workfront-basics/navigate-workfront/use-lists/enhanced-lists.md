@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d8cb4b6666f9b113ebe1b085e0045fd1090f6b8d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3716'
+source-wordcount: '4290'
 ht-degree: 1%
 ---
 # Utilizzare gli elenchi avanzati
@@ -188,7 +188,7 @@ Nell&#39;elenco:
 
 È possibile utilizzare la barra delle azioni di un elenco avanzato per modificare gli elementi dell&#39;elenco. Non tutte le barre delle azioni includono le stesse opzioni. Inoltre, alcuni elenchi potrebbero non consentirti di selezionare elementi e la barra delle azioni non è disponibile.
 
-1. Selezionare la casella di controllo accanto a un elemento in un elenco avanzato.
+1. Select la casella di controllo accanto a un elemento in un elenco avanzato.
 
    La barra delle azioni viene visualizzata nella parte inferiore dello schermo.
 
@@ -366,7 +366,7 @@ Nel menu a discesa **Visualizzazioni**, è possibile che le visualizzazioni sian
 
 Quando si condivide una visualizzazione, vengono inclusi tutti gli elementi della visualizzazione (colonne, filtri e raggruppamenti).
 
-Puoi anche creare sezioni personalizzate. Per informazioni, vedere la sezione [Creare sezioni personalizzate per le visualizzazioni](#create-custom-sections-for-views) in questo articolo.
+<span class="preview">Puoi anche creare sezioni personalizzate. Per informazioni, vedere la sezione [Creare sezioni personalizzate per le visualizzazioni](#create-custom-sections-for-views) in questo articolo.</span>
 
 Per condividere una visualizzazione:
 
@@ -389,15 +389,19 @@ Per condividere una visualizzazione:
 
 ### Copiare una visualizzazione
 
+A seconda dell&#39;ambiente utilizzato per copiare una vista, effettuare una delle seguenti operazioni, descritte nelle due sezioni successive.
+
+#### Copiare una vista nell’ambiente di produzione
+
 >[!NOTE]
 >
 >Non tutti gli elenchi avanzati dispongono di tutti gli elementi descritti in questa sezione.
 
 Quando una visualizzazione viene condivisa con l&#39;utente e non si dispone dell&#39;autorizzazione per modificarla, è possibile copiarla e salvarla con un nuovo nome. È necessario apportare modifiche alla vista prima di poterla copiare.
 
-1. Nel menu a discesa Visualizzazioni, passa il puntatore del mouse sulla visualizzazione in **Visualizzazioni condivise** che hai modificato le impostazioni di e che desideri copiare, fai clic sul menu **Altro** ![Altro menu](assets/more-icon.png) e fai clic su **Copia con preferenze**.
+1. Nel menu a discesa Visualizzazioni, passa il puntatore del mouse sulla visualizzazione in **Visualizzazioni condivise** di cui hai modificato le impostazioni e che desideri copiare, fai clic sul menu **Altro** ![Altro menu](assets/more-icon.png) e fai clic su **Copia con preferenze**.
 
-   Viene creata automaticamente una nuova vista. Il nome della visualizzazione copiata segue il seguente pattern: `Original view name (copy)`e viene visualizzato nella sezione **Visualizzazioni personali** delle visualizzazioni.
+   Viene creata automaticamente una nuova vista. Il nome della visualizzazione copiata segue il pattern `Original view name (copy)` e viene visualizzato nella sezione **Visualizzazioni personali** delle visualizzazioni.
 
    L&#39;utente è il proprietario di questa visualizzazione e può rinominarla, modificarla, condividerla o eliminarla. Se il proprietario della visualizzazione originale rimuove l&#39;accesso condiviso a tale visualizzazione, sarà comunque possibile accedere alla visualizzazione creata copiando l&#39;originale condiviso.
 
@@ -405,14 +409,53 @@ Quando una visualizzazione viene condivisa con l&#39;utente e non si dispone del
    >
    >L&#39;opzione **Copia con preferenze** è disponibile solo se sono state apportate modifiche a una visualizzazione condivisa con l&#39;utente.
 
+<div class="preview">
+
+#### Copiare una vista nell’ambiente di anteprima
+
+>[!NOTE]
+>
+>Non tutti gli elenchi avanzati dispongono di tutti gli elementi descritti in questa sezione.
+
+Esistono due modi per copiare una vista:
+
+* Copiare una vista con le impostazioni originali. Questa opzione di copia è disponibile per le visualizzazioni gestite dall&#39;utente, nella sezione **Visualizzazioni personali**, nonché per le visualizzazioni che non si dispone dell&#39;autorizzazione per la modifica, ad esempio le visualizzazioni di sistema e le visualizzazioni condivise con l&#39;utente.
+
+  Questa opzione consente di rimuovere tutte le impostazioni modificate nella vista e di copiare le impostazioni originali.
+
+* Copiare una vista modificata. Questa opzione di copia è disponibile per le viste che non si dispone dell&#39;autorizzazione per la modifica, ad esempio le viste di sistema e le viste condivise con l&#39;utente.
+
+  Questa opzione consente di copiare tutte le modifiche apportate alle impostazioni di visualizzazione.
+
+Per copiare una vista con le impostazioni originali:
+
+1. Nel menu a discesa Visualizzazioni, passa il puntatore del mouse sulla visualizzazione in **Visualizzazioni di sistema**, **Visualizzazioni condivise** o **Visualizzazioni personali** da copiare, fai clic sul menu **Altro** ![Altro menu](assets/more-icon.png) e fai clic su **Copia**.
+
+   Viene creata automaticamente una nuova vista. Il nome della visualizzazione copiata segue il pattern `Original view name (copy)` e viene visualizzato nella sezione **Visualizzazioni personali** delle visualizzazioni.
+
+   L&#39;utente è il proprietario di questa visualizzazione e può rinominarla, modificarla, condividerla o eliminarla. Se la visualizzazione originale è stata condivisa con l&#39;utente e il relativo proprietario rimuove l&#39;accesso condiviso a tale visualizzazione, è comunque possibile accedere alla visualizzazione creata copiando l&#39;originale.
+
+   >[!NOTE]
+   >
+   >L&#39;opzione **Copia** è disponibile in tutte le visualizzazioni.
+
+Per copiare una vista con le modifiche apportate:
+
+1. Nel menu a discesa Visualizzazioni, passa il puntatore del mouse sulla visualizzazione in **Visualizzazioni di sistema** o **Visualizzazioni condivise** di cui hai modificato le impostazioni e che desideri copiare, fai clic sul menu **Altro** ![Altro](assets/more-icon.png) e fai clic su **Copia con modifiche**.
+
+   Viene creata automaticamente una nuova vista. Il nome della visualizzazione copiata segue il pattern `Original view name (copy)` e viene visualizzato nella sezione **Visualizzazioni personali** delle visualizzazioni.
+
+   L&#39;utente è il proprietario di questa visualizzazione e può rinominarla, modificarla, condividerla o eliminarla. Se il proprietario della visualizzazione originale rimuove l&#39;accesso condiviso a tale visualizzazione, sarà comunque possibile accedere alla visualizzazione creata copiando l&#39;originale.
+
+   >[!NOTE]
+   >
+   >L&#39;opzione **Copia con modifiche personali** è disponibile solo quando sono state apportate modifiche a una visualizzazione di sistema o a una visualizzazione condivisa con l&#39;utente.
+
+</div>
+
 <!--
-At release, replace "Copy a view" section above with this:
-
+Old info - replaced - Dec 3, 2026: 
 ### Copy a view
-
-Depending on which environment you use to copy a view, do one of the following actions, described in the next two sections. 
-
-#### Copy a view in the Production environment
 
 >[!NOTE]
 >
@@ -420,61 +463,17 @@ Depending on which environment you use to copy a view, do one of the following a
 
 When a view is shared with you to which you do not have permission to edit, you can copy the view and save it with a new name. You must first make changes to the view before you can copy it.
 
-1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences**.
+1. In the Views dropdown, hover over the view in **Shared Views** that you modified the settings of and which want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with preferences** .
 
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
+   A new view is created automatically. The name of the copied view follows the following pattern: `Original view name (copy)`and it displays in the **My Views** section of views.
    
    You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the shared original.
 
    >[!NOTE]
    >
-   >The **Copy with preferences** option is only available when you have made changes to a view that was shared with you.
-
-<div class="preview">
-
-#### Copy a view in the Preview environment
-
->[!NOTE]
->
->Not all enhanced lists have all the elements described in this section.
-
-There are two ways to copy a view:
-
-* Copy a view with its original settings. This copy option is available for views that you manage, in the **My Views** section, as well as views that you do not have permission to edit, such as system views and views that were shared with you.
-
-   This option removes any settings that you changed in the view and copies the original settings.
-
-* Copy a view that you have modified. This copy option is available for views that you do not have permission to edit, such as system views and views that were shared with you.
-
-   This option copies all modifications that you have made to the view settings.
-
-To copy a view with its original settings:
-
-1. In the Views dropdown, hover over the view in **System Views**, **Shared Views**, or **My Views** that you want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy**.
-
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
-   
-   You are the owner of this view, and you can rename, edit, share, or delete it. If the original view was shared with you and its owner removes your shared access to that view, you still have access to the view that you created by copying the original.
-
-   >[!NOTE]
-   >
-   >The **Copy** option is available on all views.
-
-To copy a view with your modifications:
-
-1. In the Views dropdown, hover over the view in **System Views** or **Shared Views** that you modified the settings of and want to copy, click the **More** menu ![More menu](assets/more-icon.png), and click **Copy with my changes**.
-
-   A new view is created automatically. The name of the copied view follows the pattern `Original view name (copy)`, and it displays in the **My Views** section of views.
-   
-   You are the owner of this view, and you can rename, edit, share, or delete it. If the owner of the original view removes your shared access to that view, you still have access to the view that you created by copying the original.
-
-   >[!NOTE]
-   >
-   >The **Copy with my changes** option is only available when you have made changes to a system view or a view that was shared with you.
-
-</div>
-
+   >The **Copy with preferences**  option is only available when you have made changes to a view that was shared with you.
 -->
+
 
 ### Reimpostare una visualizzazione
 
@@ -550,8 +549,8 @@ I filtri consentono di ridurre la quantità di informazioni visualizzate nell’
 
 1. Fai clic su **Filtro** sopra l&#39;elenco.
 1. Nella casella Filtro fare clic su **Aggiungi condizione**.
-1. Seleziona un campo in base al quale filtrare.
-1. Seleziona un modificatore di filtro, ad esempio &quot;Is any of&quot; (È uno di), &quot;Is none of&quot; (È prima), &quot;Is before&quot; (È prima) o &quot;Is after&quot; (È dopo). Le opzioni del modificatore variano a seconda del tipo di campo in base al quale si sta filtrando.
+1. Select un campo in base al quale filtrare.
+1. Select è un modificatore di filtro, ad esempio &quot;Is any of&quot; (È uno di), &quot;Is none of&quot; (Non è nessuno di), &quot;Is before&quot; (È prima) o &quot;Is after&quot; (È dopo). Le opzioni del modificatore variano a seconda del tipo di campo in base al quale si sta filtrando.
 
    <!--
 
@@ -689,34 +688,32 @@ Per ordinare le singole colonne:
    * XLSX
 1. Individua un percorso in cui salvare il file, quindi salvalo.
 
-<!--
-
 <div class="preview">
 
-## Create custom sections for views
+## Creare sezioni personalizzate per le viste
 
 >[!NOTE]
 >
->Not all enhanced lists have all the elements described in this section.
+>Non tutti gli elenchi avanzati dispongono di tutti gli elementi descritti in questa sezione.
 
-In addition to the default sections that list views are organized by, you can add custom sections.
+Oltre alle sezioni predefinite organizzate per, è possibile aggiungere sezioni personalizzate.
 
-1. (Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-icon.png) > **Move to section** > choose a section to move the view to another section
+1. (Facoltativo) Da una visualizzazione creata o condivisa con te, passa il puntatore del mouse sul nome della visualizzazione, quindi fai clic sul menu **Altro** ![Altro menu](assets/more-icon.png) > **Sposta nella sezione** > scegli una sezione per spostare la visualizzazione in un&#39;altra sezione
 
-   Or
+   Oppure
 
-   Click **New section** to create a section.
+   Fai clic su **Nuova sezione** per creare una sezione.
 
-   The **New section** box opens.
-1. (Conditional) In the **New section** box, add a name for the section, then click **Create**.
+   Viene visualizzata la casella **Nuova sezione**.
+1. (Condizionale) Nella casella **Nuova sezione**, aggiungi un nome per la sezione, quindi fai clic su **Crea**.
 
 
-   The view you selected is placed under the new section. You can move views between sections any time.
-   Sections you create are visible only to you. Other users can create their own sections.
+   La vista selezionata viene inserita nella nuova sezione. Potete spostare le viste da una sezione all&#39;altra in qualsiasi momento.
+   Le sezioni create sono visibili solo a voi. Altri utenti possono creare le proprie sezioni.
 
-1. (Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-icon.png), then click **Rename** to rename a section.
+1. (Facoltativo) Passa il puntatore del mouse sul nome di una sezione, fai clic sul menu **Altro** ![Altro menu](assets/more-icon.png), quindi fai clic su **Rinomina** per rinominare una sezione.
 
 </div>
--->
+
 
 

@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '466'
+source-wordcount: '470'
 ht-degree: 6%
 ---
 # Esportare record dalla vista tabella
@@ -172,10 +172,10 @@ Quando esportate la vista tabella, tenete presente quanto segue:
 
 Per esportare informazioni dalla vista tabella o da un tipo di record:
 
-1. Passare a una pagina del tipo di record e fare clic su una scheda della vista tabella.
+1. Passare a una pagina del tipo di record e fare clic su una vista tabella nel menu a discesa Vista.
 1. Esegui una delle operazioni seguenti:
 
-   * Passa il puntatore del mouse sul nome della scheda di visualizzazione della tabella, quindi fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) a destra del nome della visualizzazione, quindi fai clic su **Esporta**.
+   * Passa il puntatore del mouse sul nome della visualizzazione della tabella, quindi fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) a destra del nome della visualizzazione, quindi fai clic su **Esporta**.
 
    ![Altro menu in una visualizzazione](assets/view-more-menu-with-duplicate-option.png)
 
@@ -183,7 +183,7 @@ Per esportare informazioni dalla vista tabella o da un tipo di record:
 
    ![Pulsante Condividi con tipo di record e opzioni di condivisione della visualizzazione](assets/share-button-with-record-type-and-view-sharing-options.png)
 
-1. Selezionare uno dei formati seguenti:
+1. Select uno dei seguenti formati:
 
    * **Excel**
    * **CSV**

@@ -30,21 +30,21 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1009'
-ht-degree: 3%
+source-wordcount: '1272'
+ht-degree: 2%
 ---
 # Panoramica sull’accesso a Pianificazione di Adobe Workfront
 
 <!--do not use the snippet for IMPORTANT , as it links to this article-->
 
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo il rilascio in anteprima, le stesse funzioni sono disponibili mensilmente nell’ambiente di produzione per i clienti che hanno abilitato i rilasci rapidi. </span>
+
+<span class="preview">Per informazioni sulle versioni rapide, vedere [Abilitare o disabilitare le versioni rapide per l&#39;organizzazione](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 >[!IMPORTANT]
 >
@@ -128,11 +128,17 @@ Per utilizzare Workfront Planning, è necessario disporre dei seguenti diritti d
    <tr>
    <td role="rowheader"><p>Modello layout</p></td>
    <td> 
-   <p>Per impostazione predefinita, gli utenti e gli amministratori di Planning Standard dispongono delle aree Planning abilitate.</p>
-   <p> Agli utenti con una licenza Workflow Light o Planning Contributor deve essere assegnato un modello di layout che includa l'opzione Planning nelle seguenti aree:</p>
-   <ul><li>Menu principale</li>
-   <li>Pannello a sinistra di progetti, portfolio e programmi</li>
-   </ul>   
+   <p>Nell’ambiente di produzione:</p>
+   <ul><li>Gli utenti e gli amministratori di Workflow Standard hanno le aree Planning abilitate per impostazione predefinita</li>
+   <li><p> Agli utenti con una licenza Workflow Light o Contributor deve essere assegnato un modello di layout che includa l’opzione Planning nel menu principale e nel pannello sinistro di progetti, portfolio e programmi</li></ul>
+
+<div class="preview">
+
+<p>Nell’ambiente di anteprima:</p>
+   <ul><li>Per gli utenti e gli amministratori di Planning Standard le aree Planning sono abilitate per impostazione predefinita</li>
+   <li><p> Agli utenti con una licenza Planning Light o Collaboratore deve essere assegnato un modello di layout che includa l'opzione Planning nel menu principale e nel pannello sinistro di progetti, portfolio e programmi</li></ul>
+
+</div>
    </td>
   </tr>
  </tbody>
@@ -209,19 +215,43 @@ Per informazioni su come i tipi di licenza influiscono sui livelli di autorizzaz
 
 <!--First, contact your account manager to obtain access to the current Workfront Planning program.-->
 
-Per impostazione predefinita, le aree Pianificazione sono attivate dagli utenti standard e dagli amministratori di sistema nelle seguenti aree:
+Esistono i seguenti scenari:
 
-* Menu principale
-* Pannello a sinistra di progetti, portfolio o programmi
+* Nell’ambiente di produzione:
 
-Se si dispone di un&#39;altra licenza Workfront e si desidera contribuire al lavoro di Workfront Planning, è necessario che l&#39;amministratore di sistema aggiunga le aree Pianificazione.
+  * Per gli utenti con una licenza Workflow Standard o System Administrator, le aree Planning sono abilitate per impostazione predefinita nelle seguenti aree:
 
-L&#39;amministratore può aggiungere l&#39;opzione Pianificazione alle seguenti aree modificando e assegnando l&#39;utente a un modello di layout:
+    * Menu principale
+    * Pannello a sinistra di progetti, portfolio o programmi
 
-* Menu principale
-* Pagina di destinazione
-* Pannello a sinistra per progetti, portfolio e programmi
-* Pin
+  * Per tutti gli altri utenti di Workflow con licenza, l&#39;amministratore di Workfront può aggiungere l&#39;opzione Planning alle seguenti aree modificando e assegnando l&#39;utente a un modello di layout:
+
+    * Menu principale
+    * Pagina di destinazione
+    * Pannello a sinistra per progetti, portfolio e programmi
+    * Pin
+
+<div class="preview">
+
+* Nell&#39;ambiente di anteprima, la licenza del flusso di lavoro non determina l&#39;accesso a Planning. In base alla licenza di Planning e ai modelli di layout assegnati, è possibile che i seguenti utenti dispongano dell&#39;accesso a Planning:
+
+  * L&#39;accesso di tutti gli utenti a Planning è determinato dal modello di layout assegnato. Se le aree Planning sono incluse nel modello di layout assegnato, l&#39;utente potrà accedere a Planning, indipendentemente dalla licenza Planning.
+  * Se agli utenti non è assegnato un modello di layout, Workfront determina chi può accedere alle aree Planning in base alla licenza Planning:
+
+    * Per gli utenti con una licenza Planning Standard o Amministratore di sistema, le aree Planning sono abilitate per impostazione predefinita nelle seguenti aree:
+
+      * Menu principale
+      * Pannello a sinistra di progetti, portfolio o programmi
+
+    * Per impostazione predefinita, tutti gli altri utenti con licenza Planning non dispongono dell&#39;accesso Planning. Devono essere assegnati a un modello di layout che include l’accesso alle seguenti aree:
+
+      * Menu principale
+      * Pagina di destinazione
+      * Pannello a sinistra per progetti, portfolio e programmi
+      * Pin
+
+
+</div>
 
 Per aggiungere o rimuovere aree di Workfront Planning dagli utenti dell&#39;istanza di Workfront:
 
