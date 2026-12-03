@@ -30,9 +30,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4867969d04ee8f7317558ee0d31a1c707bdf57c0
+source-git-commit: a4641e0761e653ccc6925b4511336386dfadad64
 workflow-type: tm+mt
-source-wordcount: '2792'
+source-wordcount: '2841'
 ht-degree: 9%
 ---
 # Aggiungere campi calcolati a un modulo
@@ -64,6 +64,8 @@ Un campo personalizzato calcolato può contenere:
 >[!NOTE]
 >
 >Le modifiche apportate a un campo diretto attivano automaticamente un aggiornamento del valore del campo calcolato. I campi diretti sono campi disponibili in Esplora API di Workfront o campi personalizzati in un modulo personalizzato allegato a un oggetto. Le modifiche apportate a un riferimento o a una formula richiedono il ricalcolo manuale dei valori dei campi.
+
+<span class="preview">Per riutilizzare un&#39;espressione in più moduli personalizzati, è possibile fare riferimento a una costante della formula nel calcolo. Per ulteriori informazioni, vedere [Creare e utilizzare costanti formula](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
 ## Requisiti di accesso
 
@@ -106,8 +108,8 @@ Quando si utilizza un campo personalizzato calcolato esistente, il calcolo non v
 >Le modifiche nelle espressioni calcolate possono causare l’obsolescenza del valore del campo sugli oggetti. Per essere certi di visualizzare sempre il calcolo aggiornato in questi campi, effettuare una delle seguenti operazioni:
 >
 >* Dopo aver salvato un oggetto in cui hai modificato i dati in un modulo personalizzato allegato, fai clic sull&#39;icona **Altro** ![Altro](assets/more-icon.png) nella pagina principale dell&#39;oggetto, quindi **Ricalcola espressioni personalizzate**.
->* Selezionare l&#39;opzione **Ricalcola espressioni personalizzate** quando si modificano oggetti in blocco.
->* Selezionare l&#39;opzione Aggiorna calcoli precedenti durante la modifica di un campo personalizzato calcolato in un modulo personalizzato.
+>* Select l&#39;opzione **Ricalcola espressioni personalizzate** quando si modificano oggetti in blocco.
+>* Select l’opzione Aggiorna calcoli precedenti durante la modifica di un campo personalizzato calcolato in un modulo personalizzato.
 
 Per riutilizzare un campo personalizzato calcolato esistente:
 
@@ -189,7 +191,7 @@ Per riutilizzare un campo personalizzato calcolato esistente:
      </tr>
      <tr>
       <td>Contrassegna come preferito</td>
-      <td><span class="preview">Selezionare questa opzione per visualizzare il campo come campo consigliato durante la creazione di filtri, visualizzazioni e raggruppamenti in elenchi e report e nella parte superiore della raccolta campi nel progettista di moduli.</span></td>
+      <td><span class="preview">Select questa opzione consente di visualizzare il campo come campo consigliato durante la creazione di filtri, visualizzazioni e raggruppamenti in elenchi e report e nella parte superiore della raccolta campi nel progettista di moduli.</span></td>
      </tr>
      <tr>
       <td>Attivo</td>
@@ -331,6 +333,8 @@ Per riutilizzare un campo personalizzato calcolato esistente:
       Espandere il nome di un oggetto in **Campi** per visualizzare tutti i campi disponibili per l&#39;oggetto. L&#39;elenco è limitato a 200 elementi. Se conosci il nome del campo, puoi cercarlo.
 
       È inoltre possibile iniziare a digitare un&#39;espressione o un campo nella casella di testo grande, quindi selezionarlo quando viene visualizzato. Ogni elemento viene visualizzato con una &quot;F&quot; per il campo o una &quot;E&quot; per l’espressione.
+
+      <span class="preview">Per inserire un&#39;espressione riutilizzabile, selezionare una costante di formula nella sezione **Costanti di formula**. Per ulteriori informazioni, vedere [Creare e utilizzare costanti formula](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/formula-constants.md).</span>
 
       Se si digita una parentesi aperta, la parentesi chiusa viene aggiunta automaticamente.
 
