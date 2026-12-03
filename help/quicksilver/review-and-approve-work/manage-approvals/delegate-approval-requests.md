@@ -36,12 +36,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2a09adb1557b0bf92603358516dc4d4143974cfb
+source-git-commit: b2851ec8394a87b9ea4c73950c170bcb73aeb2e1
 workflow-type: tm+mt
-source-wordcount: '1203'
-ht-degree: 3%
+source-wordcount: '1499'
+ht-degree: 2%
 ---
 # Delegare la richiesta di approvazione
+
+{{highlighted-preview}}
 
 Puoi delegare temporaneamente il lavoro che ti è stato assegnato mentre sei fuori sede. Puoi delegare le assegnazioni di attività e problemi, oppure puoi delegare le richieste di approvazione. Questo articolo descrive come delegare le richieste di approvazione. Per informazioni sulla delega delle assegnazioni di attività e problemi, vedere [Delegare attività e problemi](../../manage-work/delegate-work/how-to-delegate-work.md).
 
@@ -50,8 +52,9 @@ Puoi delegare i seguenti tipi di approvazione, indipendentemente da come ti è s
 * Approvazioni progetto
 * Approvazioni attività
 * Approvazioni problemi
+* <span class="preview">Approvazioni documenti</span>
 
-Non puoi delegare le approvazioni di schede orario, documenti o bozze.
+Non puoi delegare le approvazioni di schede orario, documenti o bozze. <span class="preview">Nell&#39;ambiente di anteprima è ora possibile delegare le approvazioni dei documenti. </span>
 
 >[!NOTE]
 >
@@ -99,7 +102,7 @@ Durante il periodo di approvazione designato, l’utente a cui deleghi una richi
 
   >[!NOTE]
   >
-  > L’amministratore Adobe Workfront può impedire agli utenti di accedere a determinati tipi di oggetti. Quando un utente non ha accesso a un tipo di oggetto e all’utente viene delegata un’approvazione di tale tipo, l’utente non ha accesso alla visualizzazione dell’oggetto. Tuttavia, l&#39;utente può ancora approvare o rifiutare le richieste di approvazione dalla **Home** pagina, come descritto in [Approvazione del lavoro](../../review-and-approve-work/manage-approvals/approving-work.md).\
+  >L’amministratore Adobe Workfront può impedire agli utenti di accedere a determinati tipi di oggetti. Quando un utente non ha accesso a un tipo di oggetto e all’utente viene delegata un’approvazione di tale tipo, l’utente non ha accesso alla visualizzazione dell’oggetto. Tuttavia, l&#39;utente può ancora approvare o rifiutare le richieste di approvazione dalla **Home** pagina, come descritto in [Approvazione del lavoro](../../review-and-approve-work/manage-approvals/approving-work.md).\
   >Ad esempio, l&#39;utente A appartiene al gruppo A. L&#39;amministratore di Workfront ha limitato i diritti di accesso del Gruppo A in modo che gli utenti di questo gruppo non possano visualizzare le attività all&#39;interno di Workfront. Se una richiesta di approvazione di un’attività è delegata all’Utente A, quest’ultimo non può visualizzare l’attività a cui è associata l’approvazione. Tuttavia, l’utente A può approvare o rifiutare la richiesta di approvazione dalla home page.
 
   Per informazioni su come l&#39;amministratore di Workfront può limitare l&#39;accesso ai tipi di oggetto all&#39;interno del programma di installazione, vedere [Creare o modificare livelli di accesso personalizzati](../../administration-and-setup/add-users/configure-and-grant-access/create-modify-access-levels.md). 
@@ -110,6 +113,35 @@ Dopo l&#39;interruzione o l&#39;annullamento della delega di approvazione, l&#39
 * Continua ad avere accesso in visualizzazione agli elementi di lavoro\
   Gli utenti a cui è stato concesso l’accesso di visualizzazione agli oggetti tramite una delega di approvazione conservano tale accesso anche dopo l’interruzione o il richiamo della delega di approvazione. Per rimuovere l’accesso in visualizzazione a qualsiasi oggetto a cui l’utente aveva accesso durante il periodo di delega delle approvazioni, devi passare all’oggetto e rimuovere i diritti di accesso direttamente dall’oggetto.
 
+<div class="preview">
+
+## Comprendere l’accesso degli utenti per le approvazioni di documenti delegati in Anteprima
+
+Durante il periodo di delega, l&#39;utente delegato può eseguire le operazioni seguenti per le approvazioni dei documenti:
+
+* Prendere decisioni sulle richieste di approvazione e revisione dei documenti esistenti assegnate all&#39;utente, incluse le richieste su cui è già stata presa una decisione.
+* Prendere decisioni sull&#39;approvazione di nuovi documenti e rivedere le richieste ricevute durante il periodo di delega.
+* Visualizza i documenti in attesa della tua approvazione.
+* Consente di intervenire dal widget Approvazioni personali, dalla pagina dei dettagli del documento o dal pannello di riepilogo.
+
+Possono intraprendere solo le azioni disponibili per il tuo ruolo:
+
+* Se si è un approvatore, è possibile selezionare Approva, Approve with changes (Approva con modifiche) o Needs work (Deve funzionare).
+* Se sei un revisore, puoi selezionare Completa revisione. Non possono prendere decisioni di approvazione sul documento.
+
+Le decisioni prese dall&#39;utente vengono conteggiate come decisioni, in modo che le approvazioni dei documenti continuino a muoversi mentre l&#39;utente è fuori sede. Quando ritorni, puoi rivedere le loro decisioni e modificarle o revocarle, se necessario.
+
+Nel flusso di lavoro di approvazione, nelle decisioni delegate vengono visualizzati entrambi i nomi, in modo da poter vedere chi ha preso ogni decisione per conto dell’utente.
+
+Dopo l&#39;interruzione della delega, l&#39;utente a cui è stata delegata non potrà più prendere o modificare decisioni sulle approvazioni dei documenti, incluse le revisioni già aperte. Mantengono l’accesso in visualizzazione ai documenti a cui hanno ricevuto accesso tramite la delega. Per rimuovere questo accesso, rimuoverlo da ogni documento.
+
+>[!IMPORTANT]
+>
+>Questo non si applica alle approvazioni di bozze. Non è possibile delegare le approvazioni delle bozze e gli utenti a cui sono delegate le approvazioni dei documenti non hanno accesso alle approvazioni delle bozze.
+
+
+</div>
+
 ## Delega le tue approvazioni a un altro utente {#delegate-your-approvals-to-another-user}
 
 Puoi delegare i seguenti tipi di approvazione, indipendentemente da come ti è stata assegnata l’approvazione (sia che sia assegnata direttamente a te, a un team di cui sei membro o al tuo ruolo lavorativo):
@@ -117,16 +149,18 @@ Puoi delegare i seguenti tipi di approvazione, indipendentemente da come ti è s
 * Approvazioni progetto
 * Approvazioni attività
 * Approvazioni problemi
+* <span class="preview">Approvazioni documenti</span>
 
-Non puoi delegare le approvazioni di schede orario, documenti o bozze.
+Non puoi delegare le approvazioni di schede orario, documenti o bozze. <span class="preview">Nell&#39;ambiente di anteprima è ora possibile delegare le approvazioni dei documenti.</span>
 
 Quando deleghi le approvazioni, tieni presente quanto segue:
 
 * Quando deleghi le approvazioni, tutte le tue approvazioni vengono delegate. Non è possibile delegare singole richieste di approvazione.
 * È possibile delegare le approvazioni a un solo utente; non è possibile delegare le approvazioni a più utenti contemporaneamente.\
-  Tutte le approvazioni per tutti i progetti, le attività e i problemi vengono delegate all&#39;utente designato.
+  Tutte le approvazioni per tutti i progetti, attività, problemi e <span class="preview">documenti</span> sono delegate all&#39;utente designato.
 * Un massimo di 5 utenti può delegare le approvazioni allo stesso utente contemporaneamente. In altre parole, un singolo utente non può essere designato come approvatore temporaneo per più di 5 utenti contemporaneamente.
-* L’attività relativa alle approvazioni viene visualizzata nella scheda Aggiornamenti. È necessario che l&#39;opzione Mostra aggiornamenti di sistema sia abilitata. Sia l’utente che delega l’approvazione sia l’utente a cui vengono delegate le approvazioni ricevono una notifica e-mail relativa all’attività di approvazione.
+* L’attività relativa alle approvazioni viene visualizzata nella scheda Aggiornamenti > Attività di sistema. Sia l’utente che delega l’approvazione sia l’utente a cui vengono delegate le approvazioni ricevono una notifica e-mail relativa all’attività di approvazione.
+
 
 ### Delega le approvazioni dall’area Home
 
@@ -198,10 +232,11 @@ Nel widget Approvazioni personali è possibile visualizzare solo i seguenti tipi
 * Approvazioni progetto
 * Approvazioni attività
 * Approvazioni problemi
+* <span class="preview">Approvazioni documenti</span>
 
 Per visualizzare le approvazioni delegate:
 
 1. Fai clic sull&#39;icona **[!UICONTROL Main Menu]** ![Main Menu](assets/main-menu-icon.png) nell&#39;angolo superiore destro, quindi fai clic su **[!UICONTROL Home]**.
 1. (Condizionale) Fai clic su **Personalizza** per aggiungere il widget **Le mie approvazioni**.
 1. Nel widget **Le mie approvazioni**, fai clic sul menu a discesa **Filtra**, quindi fai clic su **Approvazioni delegate**.\
-   Tutte le approvazioni delegate all&#39;utente vengono visualizzate nell&#39;elenco.
+   Tutte le approvazioni delegate all&#39;utente vengono visualizzate nell&#39;elenco. <span class="preview">Le approvazioni di documenti delegati mostrano il nome dell&#39;utente che le ha delegate all&#39;utente.</span>

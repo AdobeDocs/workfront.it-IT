@@ -25,12 +25,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d2f7cb46001ac260801ef28a0d0e936249cc1cfa
+source-git-commit: 6160084b5c3bafd50c86fe70b40bc02b184b0553
 workflow-type: tm+mt
-source-wordcount: '938'
-ht-degree: 5%
+source-wordcount: '1085'
+ht-degree: 4%
 ---
 # Impostare i tassi di cambio
+
+{{preview-fast-release-general}}
 
 <!--
 <p data-mc-conditions="QuicksilverOrClassic.Draft mode">*** DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH THE CONTEXT SENSITIVE HELP LINKS. **</p>
@@ -96,7 +98,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 1. Fai clic su **Aggiungi** per aggiungere la nuova valuta e il relativo tasso di cambio.
 1. (Facoltativo) Per modificare la valuta di base (predefinita), effettuare una delle seguenti operazioni:
 
-   * Selezionare la casella di controllo accanto al nome della valuta e selezionare **Rendi predefinito** nella barra delle azioni nella parte inferiore dello schermo.
+   * Select la casella di controllo accanto al nome della valuta e seleziona **Imposta come predefinito** nella barra delle azioni nella parte inferiore dello schermo.
    * Passa il puntatore del mouse sul nome della valuta e fai clic sul menu **Altro** visualizzato. Quindi, selezionare **Rendi predefinito**.
 
      La nuova valuta predefinita viene aggiornata con l&#39;icona ![icona valuta predefinita](assets/default-icon.png).
@@ -105,7 +107,13 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
      >
      >La valuta predefinita viene sempre visualizzata per prima nell&#39;elenco, indipendentemente dall&#39;ordinamento dell&#39;elenco.
 
-1. (Facoltativo) Per eliminare una valuta, seleziona la casella di controllo accanto al nome della valuta e seleziona **Elimina** nella barra delle azioni nella parte inferiore della schermata. Impossibile eliminare la valuta predefinita.
+1. <span class="preview">(Facoltativo) Per disattivare una valuta da utilizzare nei tassi di cambio, selezionare la casella di controllo accanto al nome della valuta, selezionare **Disattiva** nella barra delle azioni nella parte inferiore dello schermo e fare clic su **Disattiva** nella casella di conferma. Impossibile disattivare la valuta predefinita.</span>
+
+   <span class="preview">La disattivazione di una valuta invece di eliminarla ti consente di riattivarla in un secondo momento. Le valute disattivate non vengono visualizzate negli elenchi e non è possibile impostare una valuta disattivata come valuta predefinita in un progetto. Se un progetto è impostato con la valuta e il tasso di cambio prima della disattivazione, la valuta rimane nel progetto.</span>
+
+   <span class="preview">Una valuta disattivata mostra la casella **Attivo** deselezionata. Per riattivare la valuta, seleziona la casella di controllo accanto al nome della valuta, seleziona **Attiva** nella barra delle azioni nella parte inferiore dello schermo, quindi fai clic su **Attiva** nella casella di conferma.</span>
+
+1. (Facoltativo) Per eliminare una valuta, seleziona la casella di controllo accanto al nome della valuta, seleziona **Elimina** nella barra delle azioni nella parte inferiore dello schermo, quindi fai clic su **Elimina** nella casella di conferma. Impossibile eliminare la valuta predefinita.
 
 ## Impostare le date di validità sui tassi di cambio di una divisa
 
@@ -122,7 +130,7 @@ Le date di validità dei tassi di cambio di una valuta sono configurate in modo 
 {{step-1-to-setup}}
 
 1. Fai clic su **Preferenze progetto** > **Tassi di cambio**.
-1. Selezionare una valuta nell&#39;elenco e fare clic su **Gestisci date** sulla barra delle azioni.
+1. Select una valuta nell&#39;elenco e fare clic su **Gestisci date** sulla barra delle azioni.
 1. Nella finestra di dialogo **(nome valuta) data tassi effettivi**, scegli una **data di fine** per il tasso di cambio corrente.
 
    Oppure

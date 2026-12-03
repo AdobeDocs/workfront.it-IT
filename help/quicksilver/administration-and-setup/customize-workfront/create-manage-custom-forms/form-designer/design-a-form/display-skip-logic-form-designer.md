@@ -28,12 +28,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 039e2feb5b235023f23405bc17f098cf0872e294
+source-git-commit: 7da34e4e87518dc88dab658c9cc198ca9eef4c0a
 workflow-type: tm+mt
-source-wordcount: '3574'
+source-wordcount: '3612'
 ht-degree: 2%
 ---
 # Aggiungere regole logiche a campi e moduli personalizzati
+
+{{preview-fast-release-general}}
 
 Le regole logiche consentono di personalizzare ulteriormente i campi nel modulo.
 
@@ -133,8 +135,8 @@ La logica di visualizzazione definisce quali campi personalizzati vengono visual
 1. Fare clic su **Forms personalizzato**.
 1. Crea un nuovo modulo personalizzato o apri un modulo esistente. Per ulteriori dettagli, vedere [Creare un modulo personalizzato](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Aggiungi i campi al modulo in base alle esigenze. Almeno un campo a scelta multipla (pulsante di opzione, elenco a discesa o casella di controllo) deve essere posizionato prima del campo di destinazione che verrà visualizzato.
-1. Selezionare il campo di destinazione e fare clic su **Aggiungi logica**.
-1. Selezionare la scheda **Visualizzazione** nel generatore di logica.
+1. Select il campo di destinazione e fare clic su **Aggiungi logica**.
+1. Select la scheda **Visualizzazione** nel generatore di logica.
 1. Fai clic su **Aggiungi regola di visualizzazione**.
 
    ![Generatore di logica di visualizzazione](assets/simple-display-logic1.png)
@@ -191,11 +193,15 @@ Utilizzando la condizione seguente, il campo KPI venduto diventa visibile solo a
 1. Fare clic su **Forms personalizzato**.
 1. Crea un nuovo modulo personalizzato o apri un modulo esistente. Per ulteriori dettagli, vedere [Creare un modulo personalizzato](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Aggiungi i campi al modulo in base alle esigenze.
-1. Selezionare il campo a cui applicare la logica e fare clic su **Aggiungi logica**.
-1. Selezionare la scheda **Visualizzazione** nel generatore di logica.
+1. Select il campo a cui applicare la logica, quindi fare clic su **Aggiungi logica**.
+1. Select la scheda **Visualizzazione** nel generatore di logica.
 1. Attiva **Modalità avanzata**.
 
    Questa opzione può essere attivata automaticamente, per i tipi di campo che non supportano la modalità semplice di logica di visualizzazione.
+
+   >[!NOTE]
+   >
+   ><span class="preview">Se la logica di visualizzazione di base è già stata applicata al campo, la logica di base esistente viene automaticamente convertita in una formula di logica di visualizzazione avanzata quando si attiva la modalità avanzata. Non è necessario ricreare la logica.</span>
 
    ![Modalità avanzata per la logica di visualizzazione](assets/advanced-display-logic-blank-editor.png)
 
@@ -216,8 +222,8 @@ La logica di salto definisce i campi modulo personalizzati che vengono saltati q
 1. Fare clic su **Forms personalizzato**.
 1. Crea un nuovo modulo personalizzato o apri un modulo esistente. Per ulteriori dettagli, vedere [Creare un modulo personalizzato](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Aggiungi i campi al modulo in base alle esigenze. Il campo di definizione per la logica di salto deve essere un campo a scelta multipla (pulsante di scelta, elenco a discesa o casella di controllo).
-1. Seleziona il campo di definizione e fai clic su **Aggiungi logica** in basso a sinistra nella schermata.
-1. Seleziona la scheda **Ignora** nel generatore di logica.
+1. Select il campo di definizione e fai clic su **Aggiungi logica** in basso a sinistra nella schermata.
+1. Select la scheda **Ignora** nel generatore di logica.
 1. Fai clic su **Aggiungi regola di salto**.
 
    ![Ignora generatore di logica](assets/skip-logic1.png)
@@ -227,7 +233,7 @@ La logica di salto definisce i campi modulo personalizzati che vengono saltati q
    1. Il campo di definizione viene visualizzato nel generatore. È il campo a cui hai selezionato la logica di salto.
    1. La prima opzione consiste nel scegliere il valore di selezione. Sono disponibili solo i valori già definiti per il campo.
    1. La seconda opzione è **Selezionato** o **Non selezionato**. La scelta di **Selezionato** implica che quando il valore è selezionato, il campo di destinazione viene visualizzato e i campi intermedi vengono ignorati. La scelta di **Non selezionato** indica che quando nel campo di definizione viene selezionato un altro valore, viene visualizzato il campo di destinazione e i campi intermedi vengono ignorati.
-   1. La terza opzione è il campo di destinazione o il punto in cui passare. Selezionare un nome di campo o **Fine modulo**. Potrebbe essere necessario fare clic sulla parola &quot;vuoto&quot; prima di selezionare un&#39;opzione.
+   1. La terza opzione è il campo di destinazione o il punto in cui passare. Select un nome di campo o **fine del modulo**. Potrebbe essere necessario fare clic sulla parola &quot;vuoto&quot; prima di selezionare un&#39;opzione.
 
       ![Ignora generatore di logica](assets/skip-logic2.png)
 
@@ -268,8 +274,8 @@ Quando il modulo personalizzato viene allegato a un progetto e lo stato del prog
 1. Fare clic su **Forms personalizzato**.
 1. Crea un nuovo modulo personalizzato o apri un modulo esistente. Per ulteriori dettagli, vedere [Creare un modulo personalizzato](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Aggiungi i campi al modulo in base alle esigenze.
-1. Selezionare il campo a cui applicare la logica e fare clic su **Aggiungi logica**.
-1. Selezionare la scheda **Valore predefinito** nel generatore di logica.
+1. Select il campo a cui applicare la logica, quindi fare clic su **Aggiungi logica**.
+1. Select la scheda **Valore predefinito** nel generatore di logica.
 
    ![Generatore di logica del valore predefinito](assets/default-value-blank-editor.png)
 
@@ -313,8 +319,8 @@ Per ulteriori esempi di logica di convalida, vedere [Esempi di logica avanzata n
 1. Fare clic su **Forms personalizzato**.
 1. Crea un nuovo modulo personalizzato o apri un modulo esistente. Per ulteriori dettagli, vedere [Creare un modulo personalizzato](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Aggiungi i campi al modulo in base alle esigenze.
-1. Selezionare il campo a cui applicare la logica e fare clic su **Aggiungi logica**.
-1. Selezionare la scheda **Convalida** nel generatore di logica.
+1. Select il campo a cui applicare la logica, quindi fare clic su **Aggiungi logica**.
+1. Select la scheda **Convalida** nel generatore di logica.
 
    ![Generatore logica di convalida](assets/validation-logic-blank-editor.png)
 
@@ -355,8 +361,8 @@ IF(
 1. Fare clic su **Forms personalizzato**.
 1. Crea un nuovo modulo personalizzato o apri un modulo esistente. Per ulteriori dettagli, vedere [Creare un modulo personalizzato](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Aggiungi i campi al modulo in base alle esigenze.
-1. Selezionare il campo a cui applicare la logica e fare clic su **Aggiungi logica**.
-1. Selezionare la scheda **Formattazione** nel generatore di logica.
+1. Select il campo a cui applicare la logica, quindi fare clic su **Aggiungi logica**.
+1. Select la scheda **Formattazione** nel generatore di logica.
 
    ![Generatore logica di formattazione](assets/formatting-logic-blank-editor.png)
 
@@ -418,8 +424,8 @@ IF($$USER.{role}.{name}="Resource Manager", true)
 1. Fare clic su **Forms personalizzato**.
 1. Crea un nuovo modulo personalizzato o apri un modulo esistente. Per ulteriori dettagli, vedere [Creare un modulo personalizzato](/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md).
 1. Aggiungi i campi al modulo in base alle esigenze.
-1. Selezionare il campo a cui applicare la logica e fare clic su **Aggiungi logica**.
-1. Seleziona la scheda **Modificabilità** nel generatore di logica.
+1. Select il campo a cui applicare la logica, quindi fare clic su **Aggiungi logica**.
+1. Select la scheda **Modificabilità** nel generatore di logica.
 
    ![Generatore di logica di modificabilità](assets/editability-blank-editor.png)
 

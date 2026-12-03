@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2111'
+source-wordcount: '2113'
 ht-degree: 1%
 ---
 # Condividere le visualizzazioni
@@ -249,7 +249,7 @@ Old:
 
    ![Condividi visualizzazione con il team](assets/share-view-with-team-expanding-arrow-highlighted.png)
 
-1. Select uno dei seguenti livelli di autorizzazione dal menu a discesa:
+1. Seleziona uno dei seguenti livelli di autorizzazione dal menu a discesa:
    * Visualizzazione
    * Gestione
 
@@ -259,7 +259,7 @@ Old:
 
 1. Fai clic su **Salva**.
 
-   Gli utenti con cui hai condiviso la visualizzazione ricevono una notifica in-app e una notifica e-mail relativa alle autorizzazioni per essa. <!--<span class="preview">Shared views display in users' **Shared views** section. </span>-->
+   Gli utenti con cui hai condiviso la visualizzazione ricevono una notifica in-app e una notifica e-mail relativa alle autorizzazioni per essa. <!--<span class="preview">Shared views display in users' **Shared Views** section. </span>-->
 
 1. Condividi il collegamento copiato con altri utenti. Gli utenti che ricevono il collegamento devono essere utenti attivi e accedere a Workfront per poter accedere alla pagina del tipo di record e visualizzarla nella visualizzazione selezionata.
 
@@ -293,9 +293,9 @@ Per condividere una visualizzazione pubblicamente in Workfront Planning:
 
    Verrà aperta la pagina del tipo di record.
 
-1. Nella scheda Visualizza eseguire una delle operazioni seguenti:
+1. Dal menu a discesa Vista (View), effettuate una delle seguenti operazioni:
 
-   * Passa il puntatore del mouse sul nome della scheda della visualizzazione che desideri condividere e fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) a destra del nome della visualizzazione, quindi fai clic su **Condividi**.
+   * Passa il puntatore del mouse sul nome della visualizzazione che desideri condividere e fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) a destra del nome della visualizzazione, quindi fai clic su **Condividi**.
 
    ![Menu Altro per le visualizzazioni espanse con l&#39;opzione di condivisione](assets/more-menu-for-views-expanded-with-share-option.png)
    * Fai clic su **Condividi** > **Condividi visualizzazione corrente**
@@ -390,9 +390,9 @@ Dalla notifica e-mail, fai clic su **Visualizza tutte le notifiche**, quindi fai
 {{step1-to-planning}}
 
 1. Aprire l&#39;area di lavoro di cui si desidera interrompere la condivisione della visualizzazione, quindi fare clic su una scheda del tipo di record. Verrà aperta la pagina del tipo di record.
-1. Nella scheda Visualizza eseguire una delle operazioni seguenti:
+1. Dal menu a discesa Vista (View), effettuate una delle seguenti operazioni:
 
-   * Passa il puntatore del mouse sul nome della scheda della visualizzazione che desideri condividere e fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) a destra del nome della visualizzazione, quindi fai clic su **Condividi**.
+   * Passa il puntatore del mouse sul nome della visualizzazione che desideri condividere e fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) a destra del nome della visualizzazione, quindi fai clic su **Condividi**.
 
    * Fai clic su **Condividi** > **Condividi visualizzazione corrente**
 

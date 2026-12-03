@@ -32,12 +32,14 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4dfc527b7be90a1d9cba77bad4fa0bf79ea6f50a
 workflow-type: tm+mt
-source-wordcount: '527'
+source-wordcount: '531'
 ht-degree: 12%
 ---
 # Personalizzare le pagine bloccate utilizzando un modello di layout
+
+{{preview-fast-release-general}}
 
 In un modello di layout, puoi fissare le pagine che dovranno essere sempre disponibili per gli utenti nella parte superiore di Adobe Workfront. È possibile accedere a queste pagine tramite l&#39;icona del menu principale ![Menu principale](assets/main-menu-icon-left-nav.png) oppure tramite dashboard.
 
@@ -88,7 +90,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 1. Nel menu a discesa visualizzato, effettuare una delle seguenti operazioni:
 
-   * Seleziona tra le seguenti aree:
+   * Select dalle seguenti aree:
 
      * Calendari
      * Dashboard
@@ -109,6 +111,11 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
      * Utenti
      * Blueprint
      * In Pianificazione
+     * <span class="preview">Applicazione personalizzata</span>
+
+     >[!NOTE]
+     >
+     > <span class="preview">Le applicazioni personalizzate devono essere create separatamente prima di diventare disponibili come opzioni del menu principale. Per ulteriori informazioni, vedere [Creare un&#39;applicazione personalizzata per Workfront con Adobe App Builder](/help/quicksilver/app-builder/app-builder.md).</span>
 
      >[!IMPORTANT]
      >
@@ -120,18 +127,21 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
      >
      >* Per informazioni su Workfront Planning, vedere [Introduzione ad Adobe Workfront Planning](/help/quicksilver/planning/general/planning-overview.md).
 
-   * Fai clic su **Aggiungi dashboard**
-     * Digita un nome descrittivo nel campo <!--**Quick link name**-->**Nome personalizzato**
-     * Seleziona un dashboard nel **Aggiungi un dashboard** campo <!-- dropdown for existing or canvas dashboard, called "Choose a dashboard" now -->
+   * Fare clic su **Aggiungi dashboard**.
+     * Digitare un nome descrittivo nel campo **Nome collegamento rapido**.
+     * Select il tipo di dashboard, quindi scegli un dashboard.
      * Fai clic su **Aggiungi**.
 
 1. Ripeti il passaggio precedente per fissare qualsiasi altra pagina.
 
-1. (Facoltativo) Per spostare un pin, passa il cursore del mouse sul pin e fai clic sull&#39;icona del menu Altro ![Icona Altro](assets/more-icon.png) accanto al nome del pin, quindi fai clic su **Sposta a sinistra** o **Sposta a destra** per spostare il pin nella direzione scelta oppure fai clic su **Sposta in primo piano** per spostare il pin nella posizione più a sinistra.
+1. (Facoltativo) Per rinominare, riordinare e rimuovere le pagine bloccate:
 
-1. (Facoltativo) Per rinominare un pin, passa il puntatore del mouse sul pin e fai clic sull&#39;icona del menu Altro ![Icona Altro](assets/more-icon.png) accanto al nome del pin, quindi fai clic su **Rinomina pin**. Immetti un nuovo nome, quindi fai clic su **Salva**.
+   1. Fai clic sull&#39;icona del menu Altro ![Icona Altro](assets/more-icon.png) nella riga di pin e seleziona **Gestisci pin**.
+   1. Nella casella **Gestisci pin** eseguire una o più delle operazioni seguenti:
 
-1. (Facoltativo) Per eliminare un pin, passa il puntatore sul pin e fai clic sull&#39;icona del menu Altro ![Icona Altro](assets/more-icon.png) accanto al nome del pin, quindi fai clic su **Rimuovi pin**.
+      * Fai clic sull&#39;icona **Modifica** per rinominare una pagina bloccata. Digita il nuovo nome e fai clic sull’icona del segno di spunta per confermare.
+      * Trascinare e rilasciare le pagine bloccate nell&#39;ordine in cui si desidera visualizzarle.
+      * Fai clic sull&#39;icona **Elimina** per rimuovere una pagina bloccata dall&#39;elenco.
 
 1. Continuate a personalizzare il modello di layout. Puoi fare clic su **Applica** in qualsiasi momento per salvare i tuoi progressi.
 

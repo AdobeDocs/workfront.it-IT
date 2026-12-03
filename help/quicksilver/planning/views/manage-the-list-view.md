@@ -20,9 +20,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '2096'
+source-wordcount: '2189'
 ht-degree: 1%
 ---
 
@@ -127,6 +127,10 @@ Per ulteriori informazioni sui requisiti di accesso a Workfront, vedere [Requisi
 
 ## Gestire una vista a elenco {#manage-a-list-view}
 
+>[!NOTE]
+>
+>Non tutte le aree visualizzate utilizzando una vista a elenco dispongono di tutti gli elementi descritti in questa sezione.
+
 Le viste elenco di Workfront Planning sono simili agli elenchi avanzati di Workfront. La maggior parte degli elementi delle viste avanzate è disponibile anche nelle viste elenco in Workfront Planning.
 
 Per ulteriori informazioni, vedere [Utilizzare elenchi avanzati](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
@@ -181,14 +185,17 @@ Removed - more direct steps below:
       >[!TIP]
       >
       >Le visualizzazioni sono condivise in tutto il sistema. Se si crea una visualizzazione Progetti per un tipo di record, è possibile visualizzarla su altri tipi di record che visualizzano progetti collegati.
-      ><!--<span class="preview">You can create custom sections for your views. For more information, see [Manage record views](/help/quicksilver/planning/views/manage-record-views.md). </span>-->
+      ><span class="preview">Puoi creare sezioni personalizzate per le tue visualizzazioni. Per ulteriori informazioni, vedere [Gestire le visualizzazioni dei record](/help/quicksilver/planning/views/manage-record-views.md). </span>
 
-   1. Passa il puntatore del mouse sul nome di una visualizzazione esistente e fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png), quindi fai clic su una delle seguenti opzioni:
-      * **Rinomina**, per assegnare un nuovo nome alla visualizzazione
-      * **Condividi**, per condividere la visualizzazione con altri. Quando qualcuno condivide una visualizzazione con te, questa viene visualizzata nell&#39;area **Visualizzazioni condivise** del menu a discesa delle visualizzazioni.
-      * **Elimina**, per eliminare la visualizzazione.
-      * **Copia con le preferenze** <span class="preview"><!--or **Copy with my changes**</span>-->, per copiare la visualizzazione con le modifiche apportate anziché copiare la visualizzazione originale condivisa con te. Questa opzione è disponibile solo nelle visualizzazioni di sistema e nelle visualizzazioni condivise.
-        <!--* <span class="preview">**Copy**, to copy the view</span>-->
+   1. Passa il puntatore del mouse sul nome di una visualizzazione esistente e fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png), quindi, a seconda del tipo di visualizzazioni a cui accedi, fai clic su una delle seguenti opzioni:
+      * **Rinomina**, per assegnare un nuovo nome alla visualizzazione. Questa opzione è disponibile solo per **Visualizzazioni personali**.
+      * **Condividi**, per condividere la visualizzazione con altri. Quando qualcuno condivide una visualizzazione con te, questa viene visualizzata nell&#39;area **Visualizzazioni condivise** del menu a discesa delle visualizzazioni. Disponibile per **Le mie viste** e **viste condivise**.
+      * **Elimina**, per eliminare la visualizzazione. Non disponibile per **Visualizzazioni di sistema**.
+      * <span class="preview">**Copia**, per copiare la visualizzazione.</span>
+      * **Copia con le preferenze** <span class="preview">o **Copia con le mie modifiche**</span>, per copiare la visualizzazione con le modifiche apportate invece di copiare la visualizzazione originale condivisa con te. Questa opzione è disponibile solo per **Visualizzazioni di sistema** e **Visualizzazioni condivise**.
+      * <span class="preview">Spostarsi nella sezione per spostare la visualizzazione in una sezione esistente o nuova. Per ulteriori informazioni, vedere [Gestire le visualizzazioni dei record](/help/quicksilver/planning/views/manage-record-views.md). </span>
+
+
 
       >[!NOTE]
       >

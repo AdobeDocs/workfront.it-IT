@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '4376'
+source-wordcount: '4450'
 ht-degree: 2%
 ---
 # Gestire la vista tabella
@@ -236,7 +236,7 @@ L&#39;aggiunta di colonne a una visualizzazione è identica all&#39;aggiunta di 
 
 È possibile aggiungere fino a 500 campi (o colonne) in una visualizzazione tabella.
 
-1. Passare a una pagina del tipo di record e fare clic su una scheda della vista tabella oppure fare clic su **+ Vista** per aggiungere una nuova vista, quindi scegliere **Tabella**.
+1. Passare a una pagina di tipo record e fare clic sul nome di una visualizzazione tabella dal menu a discesa Visualizza oppure aggiungere una nuova visualizzazione, quindi scegliere **Tabella**.
 
 1. Inizia ad aggiungere campi (o colonne), come descritto nell&#39;articolo [Crea campi](/help/quicksilver/planning/fields/create-fields.md).
 
@@ -328,7 +328,7 @@ L&#39;aggiunta di colonne a una visualizzazione è identica all&#39;aggiunta di 
 
 1. (Condizionale) A seconda dei tipi di campi visualizzati, effettua una delle seguenti operazioni:
 
-   * Per i campi di tipo numero, valuta, percentuale e formula formattati come qualsiasi di questi tipi di campo, espandere il menu a discesa dell&#39;aggregatore nella parte inferiore delle colonne <!--<span class="preview">or at the bottom of a grouping</span>--> e selezionare una delle opzioni seguenti:
+   * Per i campi numerici, di valuta, di percentuale e di formula formattati come qualsiasi di questi tipi di campo, espandere il menu a discesa dell&#39;aggregatore nella parte inferiore delle colonne e selezionare una delle opzioni seguenti:
 
      * **SOMMA**: visualizza il totale di tutte le celle della colonna.
      * **MIN**: visualizza il valore più basso da tutte le celle della colonna.
@@ -362,7 +362,8 @@ L&#39;aggiunta di colonne a una visualizzazione è identica all&#39;aggiunta di 
      * Ultima modifica eseguita da
      * ID record
    * I campi formula e i campi di ricerca hanno gli aggregatori che corrispondono al loro formato di campo.
-   * Gli aggregatori <!--column-level <span class="preview">or group-level</span>--> visualizzano i risultati del calcolo di tutti i record caricati sullo schermo e non di tutti i record disponibili.
+   * <span class="preview"> Dopo aver applicato un aggregatore nella parte inferiore di una colonna, l&#39;aggregatore viene applicato per tutti i valori di colonna (nella parte inferiore della tabella) e nella parte inferiore di ogni raggruppamento, se è stato applicato un raggruppamento. </span>
+   * Gli aggregatori a livello di colonna <span class="preview">o di gruppo</span> visualizzano i risultati del calcolo di tutti i record caricati sullo schermo e non di tutti i record disponibili.
 
 
 
@@ -414,7 +415,7 @@ Le righe di una vista tabella visualizzano i singoli record del tipo di record s
    >![Icona Nuovo commento nella vista tabella](assets/new-comment-icon-in-table-view-highlighted.png)
 
 
-1. (Facoltativo) Seleziona uno o più record o righe, quindi trascina e rilascia l&#39;icona **handle** ![Icona Handle](assets/handle-icon.png) a sinistra del record per riordinare le righe.
+1. (Facoltativo) Select uno o più record o righe, quindi trascina l&#39;icona **handle** ![Icona Handle](assets/handle-icon.png) a sinistra del record per riordinare le righe.
 
    >[!NOTE]
    >
@@ -463,12 +464,12 @@ Quando si lavora con i filtri nella vista a tabella, considera quanto segue:
 Per aggiungere un filtro a una vista tabella:
 
 1. Creare una visualizzazione tabella per una pagina del tipo di record, come descritto nell&#39;articolo [Gestione visualizzazioni record](/help/quicksilver/planning/views/manage-record-views.md).
-1. Seleziona una vista tabella, quindi fai clic su **Filtri** nell&#39;angolo superiore destro della tabella.
+1. Select è una vista tabella, quindi fai clic su **Filtri** nell&#39;angolo superiore destro della tabella.
 1. Fai clic su **Aggiungi condizione** e aggiungi le seguenti informazioni:
 
    * Cerca un campo e selezionalo quando viene visualizzato nell’elenco.
 
-   * **Seleziona un&#39;opzione** (o un modificatore di filtro) per definire il tipo di condizione che il campo deve soddisfare
+   * **Select un&#39;opzione** (o un modificatore di filtro) per definire il tipo di condizione che il campo deve soddisfare
 
      Nella tabella seguente vengono visualizzati i modificatori disponibili per ogni tipo di campo.
 
@@ -675,13 +676,12 @@ Per aggiungere un raggruppamento:
 
    Il raggruppamento viene applicato automaticamente alla tabella e i record vengono visualizzati sotto la linea di separazione di raggruppamento.
 
-   <!--
-    <div class="preview">
+   <div class="preview">
 
-    500 records display by default. There might be more records that belong to the visible groupings that are not uploaded by default. Continue to scroll to upload all records. 
+   Per impostazione predefinita vengono visualizzati 500 record. Potrebbero essere presenti più record appartenenti ai raggruppamenti visibili che non vengono caricati per impostazione predefinita. Continua a scorrere per caricare tutti i record.
 
-    </div>
-    -->
+   </div>
+
 
 1. (Facoltativo) Fai clic su **Aggiungi condizione** e ripeti i passaggi precedenti per aggiungere fino a 3 raggruppamenti.
 

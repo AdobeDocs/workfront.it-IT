@@ -30,18 +30,18 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 578d30796b90bde9123847cc231e1a7948de4d52
 workflow-type: tm+mt
-source-wordcount: '819'
-ht-degree: 3%
+source-wordcount: '952'
+ht-degree: 2%
 ---
 # Modificare le aree di lavoro
 
-<!--
-<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+<span class="preview">Le informazioni contenute in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo il rilascio in anteprima, le stesse funzioni sono disponibili mensilmente nell’ambiente di produzione per i clienti che hanno abilitato i rilasci rapidi. </span>
+
+<span class="preview">Per informazioni sulle versioni rapide, vedere [Abilitare o disabilitare le versioni rapide per l&#39;organizzazione](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 
 {{planning-important-intro}}
@@ -185,6 +185,12 @@ Old:
    >Impossibile modificare le aree di lavoro nella scheda **Aree di lavoro di esempio**. È consigliabile utilizzare il bundle di modelli per più aree di lavoro per creare aree di lavoro simili a quelle disponibili nella scheda Area di lavoro di esempio e modificarle. Per informazioni, consulta [Creare le aree di lavoro](/help/quicksilver/planning/architecture/create-workspaces.md).
 1. (Facoltativo) Fai clic su **Mostra tutto** per visualizzare altre aree di lavoro. Il collegamento **Mostra tutto** viene visualizzato solo se sono presenti più di due righe di schede dell&#39;area di lavoro.
 1. (Facoltativo) Fai clic su **Mostra meno** per limitare il numero di aree di lavoro visualizzate sullo schermo.
+1. <span class="preview">(Facoltativo e condizionale) Nella scheda **Aree di lavoro in cui sono presente**, passa il puntatore del mouse su una scheda dell&#39;area di lavoro, fai clic sul menu **Altro**, quindi fai clic su **Pin**.</span>
+
+   <span class="preview">L&#39;area di lavoro è bloccata nella parte superiore della scheda. Tutte le altre aree di lavoro vengono visualizzate dopo le aree di lavoro bloccate, in ordine alfabetico.</span>
+
+1. <span class="preview">(Facoltativo e condizionale) Fare clic sull&#39;icona **Pin** ![](assets/pin-icon.png) in un&#39;area di lavoro bloccata o sul menu **Altro**, quindi **Rimuovi puntina** per rimuovere un&#39;area di lavoro dall&#39;area di lavoro bloccata nella parte superiore della scheda.</span>
+
 1. Per modificare un&#39;area di lavoro, effettuate una delle seguenti operazioni:
 
    * Passa il puntatore del mouse sulla scheda dell&#39;area di lavoro, quindi fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) nell&#39;angolo superiore destro della scheda
@@ -210,7 +216,7 @@ Old:
 
    * Aggiungi un nome per l’area di lavoro. <!--did they add a label for this field?-->
    * **Descrizione**: aggiungere informazioni sull&#39;area di lavoro.
-   * Selezionate un&#39;icona da associare al workspace.
+   * Select: icona da associare all&#39;area di lavoro.
 
 1. Fai clic su **Salva** per chiudere la casella Modifica area di lavoro e applicare le modifiche.
 
@@ -227,7 +233,7 @@ Old:
 1. (Facoltativo) Per eliminare una sezione dell&#39;area di lavoro, effettuare le seguenti operazioni:
 
    1. Passa il puntatore del mouse sul nome di una sezione, quindi fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png), quindi fai clic su **Elimina**. <!--add screen shot when UI is final?-->
-   1. Selezionare una nuova sezione per spostare tutti i tipi di record, quindi fare clic su **Elimina**. <!--check the button name; logged a bug to change it to "Delete" from "Delete section".-->
+   1. Select: una nuova sezione per spostare tutti i tipi di record, quindi fare clic su **Elimina**. <!--check the button name; logged a bug to change it to "Delete" from "Delete section".-->
 
       Tutti i tipi di record vengono spostati nella sezione di selezione e la sezione viene eliminata.
 

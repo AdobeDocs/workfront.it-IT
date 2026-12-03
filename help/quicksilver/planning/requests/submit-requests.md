@@ -32,9 +32,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf5e862df3570b568d7eb03cbf9b44674cff19ed
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3288'
+source-wordcount: '3300'
 ht-degree: 1%
 ---
 # Inviare richieste di Pianificazione di Adobe Workfront per creare record
@@ -197,8 +197,12 @@ L&#39;attivazione di questa impostazione rende disponibili i moduli di richiesta
    >
    >* Puoi accedere alla visualizzazione di almeno un’area di lavoro.
 
-1. Fai clic su **Quale richiesta desideri inviare?** per aprire un elenco di moduli di richiesta.
-1. Selezionare un modulo di richiesta dall&#39;elenco o iniziare a digitare il nome del modulo di richiesta, quindi selezionarlo quando viene visualizzato nell&#39;elenco.
+1. Fai clic all&#39;interno di **Quale richiesta desideri inviare?** finestra di dialogo per aprire un elenco di moduli di richiesta
+
+   Oppure
+
+   <span class="preview">Nell&#39;ambiente di anteprima, fare clic su **Richiesta** nella casella di conversazione. </span>
+1. Select un modulo di richiesta dall’elenco oppure inizia a digitare il nome del modulo di richiesta, quindi selezionalo quando viene visualizzato nell’elenco.
 
    Viene visualizzata una finestra con il nome del modulo di richiesta nella parte superiore.
 

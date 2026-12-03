@@ -34,9 +34,9 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 16e4d70d45e4f312d31f3cd491754820ef0c9b9d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '3223'
+source-wordcount: '3468'
 ht-degree: 2%
 ---
 # Creare e gestire un modulo di richiesta in Pianificazione di Adobe Workfront
@@ -171,6 +171,11 @@ Per creare un modulo di richiesta, è necessario completare le operazioni seguen
    Viene visualizzata la casella **Crea modulo di richiesta**.
 
 1. Nella casella **Crea modulo di richiesta**, aggiorna il nome del modulo di richiesta. Per impostazione predefinita, il nome del modulo è **Modulo senza titolo**. <!--check this; you logged a bug to rename it to 'Untitled request form' but was it fixed?-->
+1. (Consigliato) Fai clic sul menu **Altro** accanto al nome del modulo di richiesta, quindi fai clic su **Rinomina** per aggiornarne il nome
+
+   Oppure
+
+   <span class="preview">Nell&#39;ambiente di anteprima, fare clic all&#39;interno del campo del nome del modulo nel modulo di richiesta per aggiornare il nome.</span>
 1. (Facoltativo) Aggiungi una **Descrizione** per il modulo di richiesta.
 
    <!--Not possible yet: The Description is visible when you access the request form from the Requests area of Workfront.-->
@@ -216,7 +221,7 @@ Per creare un modulo di richiesta, è necessario completare le operazioni seguen
 
      * Fare clic su **Ordina scelte dalla A alla Z** per ordinarle automaticamente.
      * Trascinare e rilasciare le scelte o ordinarle manualmente.
-     * Fai clic sull&#39;icona **Impostazioni** ![Icona Impostazioni](assets/settings-icon.png), quindi **Seleziona per impostazione predefinita** per indicare quale scelta è l&#39;opzione predefinita, oppure **Nascondi scelta** per nasconderla.
+     * Fai clic sull&#39;icona **Impostazioni** ![Icona Impostazioni](assets/settings-icon.png), quindi **Select per impostazione predefinita** per indicare quale scelta è l&#39;opzione predefinita, oppure **Nascondi scelta** per nasconderla.
 
    >[!TIP]
    >
@@ -273,7 +278,7 @@ Per ulteriori informazioni sull&#39;aggiunta di approvazioni, vedere [Aggiungere
 
 Le opzioni di completamento consentono di impostare se una richiesta è contrassegnata come completata al momento della creazione dell&#39;oggetto richiesto o al momento del completamento dell&#39;oggetto creato. È possibile definire quando l&#39;oggetto viene completato in base a una condizione specificata.
 
-Utilizzare la sezione Autorizzazioni nell&#39;area Impostazioni di un modulo di richiesta per definire le autorizzazioni predefinite dei richiedenti <!--and non-requestors--> per le richieste create utilizzando il modulo.
+Utilizzare la sezione Autorizzazioni nell&#39;area Impostazioni di un modulo di richiesta per definire le autorizzazioni predefinite dei richiedenti <span class="preview">e dei non richiedenti</span> per le richieste create utilizzando il modulo.
 
 Per configurare le impostazioni del modulo:
 
@@ -297,43 +302,51 @@ Per configurare le impostazioni del modulo:
 1. (Condizionale) Se hai selezionato che la richiesta venga contrassegnata come completata quando l’oggetto richiesto è completato, seleziona il campo e il valore che indica quando l’oggetto è completo. Ad esempio, è possibile selezionare il campo Stato e il valore Completo per completare la richiesta quando lo stato dell&#39;oggetto creato è impostato su Completo.
 
 1. Fai clic su **Autorizzazioni** nel pannello a sinistra per configurare le autorizzazioni di cui disporranno gli utenti per le richieste inviate utilizzando questo modulo per impostazione predefinita. Le autorizzazioni concesse qui avranno effetto immediato per le richieste future e non influiranno sulle richieste esistenti.
-1. &#x200B;<!--<span class="preview">In the **Requestor access** section,</span>--> Selezionare il livello di autorizzazione per le richieste inviate a questo modulo per gli utenti che inviano richieste utilizzando questo modulo:
+1. <span class="preview">Nella sezione **Accesso richiedente**,</span> Select indica il livello di autorizzazione per le richieste inviate a questo modulo per gli utenti che inviano le richieste utilizzando questo modulo:
 
    * **Visualizza**: tutti i richiedenti possono aggiungere commenti e condividere il modulo.
    * **Contribuisci**: tutti i richiedenti possono aggiungere commenti, condividere e modificare il modulo.
    * **Gestisci**: tutti i richiedenti possono aggiungere commenti, condividere, modificare ed eliminare il modulo. Questa è l’autorizzazione predefinita.
 
-1. (Facoltativo) <!--<span class="preview">In the **Requestor access** section,</span>--> Deselezionare una delle autorizzazioni granulari per ogni livello di autorizzazione per impedire ai richiedenti di eseguire le azioni seguenti:
+1. (Facoltativo) <span class="preview">Nella sezione **Accesso richiedente**,</span> Deseleziona le autorizzazioni granulari per ogni livello di autorizzazione per impedire a **Chiunque invii questa richiesta** di eseguire le azioni seguenti:
 
    * Commento
    * Condividi
    * Modifica. Non disponibile per la visualizzazione.
    * Elimina. Non disponibile per Contribute e View.
 
+     >[!TIP]
+     >
+     >L’autorizzazione granulare deselezionata qui risulterà inattiva quando condividi la richiesta con tali utenti dalla pagina della richiesta.
+
+1. <span class="preview">Nella sezione **Accesso di altri utenti**, selezionare il livello di autorizzazione per le richieste inviate a questo modulo per **Tutti in questa area di lavoro**: </span>
+
+   <div class="preview">
+
+   * **Nessun accesso**: nessun utente nell&#39;area di lavoro può accedere alle richieste inviate utilizzando questo modulo.
+   * **Visualizzazione**: gli utenti di Workspace possono aggiungere commenti e condividere il modulo. Questa è l’autorizzazione predefinita.
+   * **Contribute**: gli utenti di Workspace possono aggiungere commenti, condividere e modificare il modulo.
+   * **Gestione**: gli utenti di Workspace possono aggiungere commenti, condividere, modificare ed eliminare il modulo.
+
+   </div>
+
+1. <span class="preview">(Facoltativo) Nell&#39;elenco delle autorizzazioni possibili, deselezionare le autorizzazioni granulari per ogni livello di autorizzazione per impedire agli utenti dell&#39;area di lavoro di eseguire le azioni seguenti:</span>
+
+   <div class="preview">
+
+   * Commento
+   * Condividi
+   * Modifica. Non disponibile per la visualizzazione.
+   * Elimina. Non disponibile per Contribute e View.
+
+   </div>
+
+1. <span class="preview"> Aggiungi persone, gruppi, team e ruoli di aziende nella casella fornita nella parte inferiore di questa sezione, per indicare gli utenti che non hanno inviato la richiesta che disporranno delle autorizzazioni specificate. </span>
+
+1. <span class="preview"> Nel campo **Cerca persone, gruppi, team, ruoli e aziende**, inizia ad aggiungere entità e concedi loro le autorizzazioni Visualizza, Contribuisci o Gestisci.</span>
    >[!TIP]
    >
-   >L’autorizzazione granulare deselezionata qui risulterà inattiva quando condividi la richiesta con tali utenti dalla pagina della richiesta.
-
-   <!--
-   1. <span class="preview">In the **Additional access** section (*************check UI name, submitted a bug********), select the permission level to the requests submitted to this form for **Everyone in this workspace**: </span>
-      <div class="preview">
-      * **No access**: No users in the workspace can access requests submitted using this form. 
-      * **View**: Workspace users can comment on and share the form. This is the default permission. 
-      * **Contribute**: Workspace users can comment on, share, and edit the form.
-      * **Manage**: Workspace users can comment on, share, edit, and delete the form. 
-      </div>
-   1. <span class="preview">(Optional) In the **Additional access** section,</span>, deselect any of the granular permissions for each permission level to prevent workspace users to perform the following actions:</span>
-      <div class="preview">
-      * Comment
-      * Share
-      * Edit. Not available for View. 
-      * Delete. Not available for Contribute and View. 
-      </div>
-   1. <span class="preview"> In the **Search for people, groups, teams, roles and companies** field, start adding entities and grant them View, Contribute, or Manage permissions.</span> 
-      >[!TIP]
-      >
-      ><span class="preview">The granular permission you deselect here will be dimmed when sharing the request with those users from the request page.</span>
-   -->
+   ><span class="preview">L&#39;autorizzazione granulare deselezionata qui verrà disabilitata quando si condivide la richiesta con tali utenti dalla pagina della richiesta.</span>
 
 1. <span class="preview">Fare clic su **compilazione modulo AI** per configurare un prompt personalizzato quando si utilizza la funzionalità **Compila modulo** durante l&#39;invio delle richieste. </span>
 

@@ -38,9 +38,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: d00e08bb44ff533f6bbdbbe6f932a85533514269
+source-git-commit: 79d16240fafd23700fc6dcfb297aad66747ad7cc
 workflow-type: tm+mt
-source-wordcount: '1543'
+source-wordcount: '1642'
 ht-degree: 9%
 ---
 # Configurare le preferenze di sistema
@@ -50,6 +50,8 @@ DON'T DELETE, DRAFT OR HIDE THIS ARTICLE. IT IS LINKED TO THE PRODUCT, THROUGH T
 -->
 
 <!--Audited: 05/2024-->
+
+{{preview-fast-release-general}}
 
 {{important-admin-console-onboard}}
 
@@ -95,7 +97,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 1. Nel pannello a sinistra, fai clic su **Sistema** > **Preferenze**.
 
-1. Seleziona uno dei campi seguenti per definire le impostazioni per la tua organizzazione:
+1. Select: uno dei campi seguenti per definire le impostazioni per la tua organizzazione:
 
    <table style="table-layout:auto"> 
     <col> 
@@ -162,6 +164,10 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
       <td><p>Consente di scegliere se obbligare gli utenti a immettere le informazioni nei campi obbligatori durante la modifica in blocco di oggetti.</p> <p>Quando questa opzione è selezionata, i campi obbligatori devono avere dei valori prima di essere salvati in modalità di modifica collettiva. Se nel campo obbligatorio manca un valore per almeno un oggetto selezionato in blocco, il salvataggio non è consentito.</p> <p>Se questa opzione non è selezionata, i campi obbligatori vengono applicati solo quando un utente modifica il campo. Se un campo non viene modificato, viene considerato facoltativo e non convalidato.</p></td>
      </tr>
      <tr>
+      <td><span class="preview">Abilita la logica di visualizzazione avanzata nella modifica in blocco</span></td>
+      <td><span class="preview"><p>Consente di scegliere se applicare una logica di visualizzazione avanzata durante la modifica in blocco di oggetti. L’opzione è applicabile solo alla logica di visualizzazione avanzata. Per poter accedere a questo tipo di logica, l'organizzazione deve appartenere a un pacchetto di Workflow Prime o versione successiva.)</p> <p>Quando questa opzione è selezionata, la logica di visualizzazione avanzata viene valutata e applicata durante la modifica in serie degli oggetti. La visibilità e il comportamento dei campi sono controllati dinamicamente in base alle regole e alle condizioni configurate.</p> <p>Se questa opzione non è selezionata, la logica non viene applicata ai campi degli oggetti selezionati in blocco.</p></span></td>
+     </tr>
+     <tr>
       <td role="rowheader">Livello di accesso per gli utenti creati in Admin Console</td>
       <td>Consente di scegliere un livello di accesso predefinito da assegnare automaticamente agli utenti creati in Workfront tramite Adobe Admin Console. Se non si imposta un livello predefinito, questi utenti continueranno a ricevere un livello di accesso Collaboratore o Richiedente. I livelli di accesso Amministratore di sistema e Utente esterno non sono disponibili come impostazione predefinita e questa impostazione non è disponibile per le organizzazioni che dispongono di Workfront Planning come prodotto standalone.<p><b>NOTA</b>: non è possibile eliminare un livello di accesso impostato come predefinito. Per eliminare il livello di accesso predefinito, selezionare prima un livello di accesso predefinito diverso.</p></td>
      </tr>
@@ -172,7 +178,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
       <ul><li><b>Predefinito</b>: scegli l'archiviazione legacy Workfront o l'archiviazione cloud Adobe</li>
       <li><b>Consenti agli utenti di selezionare il provider di archiviazione</b>: consente agli utenti di scegliere tra i due tipi di archiviazione durante la creazione di oggetti Workfront.</li>
       <li><b>Si applica a</b>: scegliere se le impostazioni predefinite si applicano all'intera organizzazione o a gruppi specifici</li>
-      <li><b>Seleziona i portfolio da convertire nell'archiviazione cloud Adobe</b>: seleziona i portfolio che desideri convertire automaticamente dall'archiviazione legacy di Workfront all'archiviazione cloud Adobe. I portfolio vengono convertiti quando si salvano le preferenze di sistema.</li></ul>     
+      <li><b>Portafogli Select da convertire in Adobe cloud storage</b>: portfolio Select che desideri convertire automaticamente dall'archiviazione legacy di Workfront all'archiviazione cloud Adobe. I portfolio vengono convertiti quando si salvano le preferenze di sistema.</li></ul>     
     Per ulteriori informazioni sull'archiviazione cloud Adobe, consulta <a href="/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-esm.md">Abilitare l'archiviazione cloud Adobe per la tua organizzazione</a>.</td></tr>
     <tr> 
       <td role="rowheader">Seleziona i portfolio da convertire nell’archiviazione cloud Adobe </td> 

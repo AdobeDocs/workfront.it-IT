@@ -30,20 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1add3649a83f64ef1063cba437d9a7cfc3c4657d
+source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
 workflow-type: tm+mt
-source-wordcount: '1394'
+source-wordcount: '1653'
 ht-degree: 5%
 ---
 # Gestire le viste dei record
 
-<!--
+<span class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo il rilascio in anteprima, le stesse funzioni sono disponibili mensilmente nell’ambiente di produzione per i clienti che hanno abilitato i rilasci rapidi. </span>
 
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
+<span class="preview">Per informazioni sulle versioni rapide, vedere [Abilitare o disabilitare le versioni rapide per l&#39;organizzazione](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
 
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
--->
 
 {{planning-important-intro}}
 
@@ -234,23 +231,20 @@ Old:
   >
   >Alcuni elementi della vista non sono disponibili per tutte le viste.
 
-<!--    
 <div class="preview">
 
-* Record views are organized in the following sections, by default: 
+* Per impostazione predefinita, le viste record sono organizzate nelle sezioni seguenti:
 
-    * **My views**: Views you created. 
-    * **Shared views**: Views shared with you by others. 
-    * **System views**: Views created by the system. System views are available only for list views. 
+  * **Visualizzazioni personali**: visualizzazioni create.
+  * **Visualizzazioni condivise**: visualizzazioni condivise con te da altri utenti.
+  * **Visualizzazioni di sistema**: visualizzazioni create dal sistema. Le viste di sistema sono disponibili solo per le viste elenco.
 
-    You cannot rename of modify default view sections. 
+  Non potete rinominare le sezioni di vista di default di modifica.
 
-* You can create custom sections for your views and move your views or the views shared with you to the custom sections. You cannot move system views to a custom view. 
+* Puoi creare sezioni personalizzate per le viste e spostare le viste o le viste condivise con te nelle sezioni personalizzate. Non è possibile spostare le viste di sistema in una vista personalizzata.
 
 </div>
--->
 
-<!--above - check for casing, right now it shows capital "V" for these sections-->
 
 ## Somiglianze e differenze tra le visualizzazioni record
 
@@ -284,6 +278,8 @@ La tabella seguente mostra le somiglianze e le differenze tra le viste tabella, 
 | Visualizza a schermo intero | ✓ | ✓ | ✓ |  |
 | Crea record nella visualizzazione | ✓ | ✓ | ✓ | ✓ |
 | Suddividere i record in base alle relative connessioni |          | ✓ |    |  |
+| Copia o duplica la vista | ✓ | ✓ | ✓ | ✓ |
+| <span class="preview">Visualizza sezioni personalizzate</span> | ✓ | ✓ | ✓ | ✓ |
 
 ## Creare o modificare le viste {#create-or-edit-views}
 
@@ -316,9 +312,9 @@ Per informazioni sulle visualizzazioni elenco, vedere [Gestire la visualizzazion
    * Timeline
    * Calendario
 
-1. Scegli un tipo di visualizzazione, quindi fai clic su **Crea**. È stata aggiunta una nuova visualizzazione al menu a discesa <!--<span class="preview">in the **My views** section</span>-->.
+1. Scegli un tipo di visualizzazione, quindi fai clic su **Crea**. Una nuova visualizzazione viene aggiunta al menu a discesa <span class="preview">nella sezione **Visualizzazioni personali**</span>.
 
-   <!--<span class="preview">Shared views are listed under the **Shared views** section. </span>-->
+   <span class="preview">Le visualizzazioni condivise sono elencate nella sezione **Visualizzazioni condivise**. </span>
 
    >[!TIP]
    >
@@ -331,17 +327,25 @@ Per informazioni sulle visualizzazioni elenco, vedere [Gestire la visualizzazion
 
    ![Crea riquadro di visualizzazione](assets/create-view-box.png)
 
-   <!--
-    1. <span class="preview">(Optional) From a view you created or that is shared with you, hover over the name of the view, then click the **More** menu ![More menu](assets/more-menu.png) > **Move to section** > choose a section to move the view to another section</span>
-        <span class="preview">Or</span>
-        <span class="preview">Click **New section** to create a section.</span>
-        <span class="preview">The **New section** box opens.</span>
-    1. <span class="preview">(Conditional) In the **New section** box, add a name for the section, then click **Create**.</span>
-        <span class="preview">![New section box for views](assets/new-section-box-with-create-button.png)</span>
-        <span class="preview">The view you selected is placed under the new section. You can move views between sections any time.</span>
-        <span class="preview">Sections you create are visible only to you. Other users can create their own sections.</span>
-    1. <span class="preview">(Optional) Hover over the name of a section, click the **More** menu ![More menu](assets/more-menu.png), then click **Rename** to rename a section.</span>
-    -->
+
+1. <span class="preview">(Facoltativo) Da una visualizzazione creata o condivisa con te, passa il puntatore del mouse sul nome della visualizzazione, quindi fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) > **Sposta nella sezione** > scegli una sezione per spostare la visualizzazione in un&#39;altra sezione</span>
+
+   <span class="preview">O</span>
+
+   <span class="preview">Fare clic su **Nuova sezione** per creare una sezione.</span>
+
+   <span class="preview">Viene aperta la casella **Nuova sezione**.</span>
+
+1. <span class="preview">(Condizionale) Nella casella **Nuova sezione**, aggiungi un nome per la sezione, quindi fai clic su **Crea**.</span>
+
+   <span class="preview">![Nuova casella di sezione per le visualizzazioni](assets/new-section-box-with-create-button.png)</span>
+
+   <span class="preview">La visualizzazione selezionata si trova sotto la nuova sezione. È possibile spostare le visualizzazioni da una sezione all&#39;altra in qualsiasi momento.</span>
+
+   <span class="preview">Le sezioni create sono visibili solo a te. Altri utenti possono creare sezioni proprie.</span>
+
+1. <span class="preview">(Facoltativo) Posizionare il puntatore del mouse sul nome di una sezione, fare clic sul menu **Altro** ![Altro](assets/more-menu.png), quindi fare clic su **Rinomina** per rinominare una sezione.</span>
+
 1. (Facoltativo) Per modificare una visualizzazione esistente, fai clic sul menu a discesa a destra del nome della visualizzazione corrente, quindi digita il nome di una visualizzazione nel campo **Cerca** e premi Invio sulla tastiera.
 
    >[!TIP]
@@ -382,7 +386,6 @@ Per informazioni sulle visualizzazioni elenco, vedere [Gestire la visualizzazion
    La vista viene visualizzata come una nuova scheda. Le visualizzazioni vengono visualizzate in ordine cronologico a partire dal momento in cui sono state create o condivise con te.
 1. (Facoltativo) Fai clic sul menu **Altro** ![Altre visualizzazioni dell&#39;icona del punto di inserimento](assets/more-caret-down-icon-views.png) accanto all&#39;ultima visualizzazione per visualizzare tutte le visualizzazioni per il tipo di record selezionato.
 
-   Visualizzazioni aggiuntive nel menu **Altro** dopo l&#39;ultima scheda della visualizzazione. Il numero accanto al menu **Altro** mostra il numero di visualizzazioni aggiuntive.
 1. (Facoltativo) Per rinominare una visualizzazione dopo averla creata, fai clic sul menu a discesa Visualizza, quindi sul menu **Altro** ![Altro menu](assets/more-menu.png) > **Rinomina** per aggiornare il nome della visualizzazione
 
    Oppure
