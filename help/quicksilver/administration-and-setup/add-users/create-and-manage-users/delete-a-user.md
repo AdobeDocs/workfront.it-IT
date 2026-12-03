@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6275fff5d615a8db678f16d99c38c96319a57155
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
 source-wordcount: '608'
 ht-degree: 9%
@@ -43,6 +43,8 @@ ht-degree: 9%
 Quando un utente lascia l’organizzazione, puoi rimuoverlo da Adobe Workfront.
 
 L’eliminazione di un utente deve essere eseguita tramite Adobe Admin Console. Per istruzioni, vedere la sezione &quot;Eliminare definitivamente gli utenti&quot; nell&#39;articolo [Gestire gli utenti singolarmente](https://helpx.adobe.com/it/enterprise/using/manage-users-individually.html) o contattare l&#39;amministratore di Adobe Admin Console.
+
+<!-- becky check me: The date-effective job roles feature flag overview says that when a user is deleted, their dated job roles are cleaned up, and that when a user is replaced, roles move into the receiving user's current role period and the replace is blocked if that user has no role for today. No customer-facing text was added here. Confirm whether either behavior should be documented, and where "replace a user" is documented (I could not find an article for it). -->
 
 >[!IMPORTANT]
 >

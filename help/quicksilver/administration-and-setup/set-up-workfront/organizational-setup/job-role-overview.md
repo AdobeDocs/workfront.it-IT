@@ -32,12 +32,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: b524776012c6437f9b753b437093ecfd8a8d387b
 workflow-type: tm+mt
-source-wordcount: '440'
-ht-degree: 7%
+source-wordcount: '504'
+ht-degree: 6%
 ---
 # Panoramica sui ruoli
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti.</div>
+
 
 Una mansione rappresenta una capacità funzionale o un insieme di competenze che un utente potrebbe colmare. In questo articolo vengono descritti i vari utilizzi delle mansioni in [!DNL Adobe Workfront].
 
@@ -50,6 +55,9 @@ Per ulteriori informazioni sulla gestione delle mansioni, consulta i seguenti ar
 È possibile utilizzare le mansioni per i seguenti scopi:
 
 * È possibile associare un utente alle mansioni per indicare le abilità che è in grado di eseguire. È possibile associare un utente a più ruoli. Per informazioni, vedere [Aggiungere utenti](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md) e [Modificare il profilo di un utente](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).
+<!-- becky check me: Added the next bullet to point to date effective job roles. Confirm the wording and placement. -->
+
+* <span class="preview">È possibile assegnare a un utente ruoli diversi per periodi di tempo diversi. Workfront utilizza quindi la mansione valida alla data del lavoro per il calcolo dei costi e dei ricavi. Per informazioni, vedere [Modifica profilo utente](../../../administration-and-setup/add-users/create-and-manage-users/edit-a-users-profile.md).</span>
 * È necessario associare gli utenti alle mansioni quando si utilizzano gli strumenti di gestione delle risorse [!DNL Workfront]. In alcuni casi si tratta di un prerequisito per la gestione delle risorse in [!DNL Workfront]. Per informazioni, vedere [Introduzione a Gestione risorse](../../../resource-mgmt/resource-mgmt-overview/get-started-resource-management.md).
 * È possibile aggiungere mansioni ai gruppi di risorse. Tutti gli utenti associati ai ruoli aggiunti diventano parte del pool di risorse. Per informazioni, vedere [Creare i pool di risorse](../../../resource-mgmt/resource-planning/resource-pools/create-resource-pools.md)
 * È possibile utilizzare i ruoli come segnaposto per assegnarli agli elementi di lavoro quando non si sa ancora chi potrebbe essere in grado di completare il lavoro.

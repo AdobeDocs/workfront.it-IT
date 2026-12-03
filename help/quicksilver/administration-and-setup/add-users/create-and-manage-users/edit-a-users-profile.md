@@ -30,12 +30,17 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 43dda4542793db997d906b2afecaaee1ac829176
 workflow-type: tm+mt
-source-wordcount: '3451'
+source-wordcount: '3800'
 ht-degree: 3%
 ---
 # Modificare il profilo di un utente
+
+<!-- becky check me: Added the Preview notice below because this article now has highlighted date-effective job role content. The source says the date-effective-user-job-roles flag is currently on only for some customers (agency package, some sandboxes). Confirm whether the notice should instead say this is limited availability. Remove the notice and the preview highlighting when the feature is GA. -->
+
+<div class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti.</div>
+
 
 In qualità di amministratore di Adobe Workfront, puoi creare utenti e gestire i profili di quelli esistenti. Per informazioni sulla creazione di utenti, vedere [Aggiungi utenti](../../../administration-and-setup/add-users/create-and-manage-users/add-users.md).
 
@@ -78,7 +83,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 {{step-1-to-users}}
 
-1. Seleziona l&#39;utente, quindi fai clic sull&#39;icona **Modifica** ![Modifica](assets/edit-icon.png).
+1. Select l&#39;utente, quindi fare clic sull&#39;icona **Modifica** ![Modifica](assets/edit-icon.png).
 
    Viene visualizzata la casella Modifica utente.
 
@@ -95,7 +100,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 * **Indirizzo e-mail**: l&#39;indirizzo e-mail di un utente è anche il suo nome utente in Workfront. Questo campo distingue tra maiuscole e minuscole e deve essere univoco. Se un utente tenta di aggiungere un indirizzo e-mail non univoco 3 volte in una finestra di 10 minuti, viene visualizzata una risposta reCAPTCHA.
 
-  Selezionare l&#39;impostazione **Non sono un robot** prima di procedere.
+  Prima di procedere, Select l&#39;impostazione **Non sono un robot**.
 
   Se utilizzi l’e-mail e immetti un dominio e-mail non incluso nell’elenco, l’utente non riceverà notifiche e-mail. Per ulteriori informazioni sul inserisco nell&#39;elenco Consentiti di, vedere [Configurare il proprio inserisco nell&#39;elenco Consentiti di e-mail di accesso all&#39;e](/help/quicksilver/administration-and-setup/get-started-wf-administration/configure-your-email-allowlist.md).
 
@@ -163,7 +168,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 ### Notifiche
 
-Seleziona le notifiche e-mail da abilitare per il nuovo utente.
+Select le notifiche e-mail che devono essere abilitate per il nuovo utente.
 
 Puoi selezionare le notifiche istantanee e giornaliere di riepilogo.
 
@@ -173,7 +178,7 @@ Per ulteriori informazioni, vedere [Configurare le notifiche degli eventi per tu
 
 * **Utente attivo**: abilitare questa opzione per indicare che l&#39;utente è attivo. Gli utenti attivi utilizzano una licenza di Workfront. La disattivazione del campo disattiva l’utente e impedisce l’accesso a Workfront.
 
-* **Livello di accesso**: selezionare il livello di accesso da assegnare a questo utente.
+* **Livello di accesso**: Select il livello di accesso da assegnare a questo utente.
 
   Quando si assegna un livello di accesso a un utente, è possibile assegnare un livello uguale o inferiore al proprio livello di accesso. Ad esempio, se il livello di accesso è Standard, non è possibile assegnare il livello di accesso Amministratore.
 
@@ -208,7 +213,7 @@ Per ulteriori informazioni, vedere [Configurare le notifiche degli eventi per tu
 * **Report diretti**: se è stata specificata una società per l&#39;utente, è possibile specificare anche i report diretti dell&#39;utente. Un utente può avere più referenti diretti. Questo campo non viene visualizzato se l’utente non è prima associato a una società.
 * **Team predefinito**: specificare il team predefinito dell&#39;utente. Gli utenti possono avere un solo team principale. Il team predefinito è importante quando si assegna un modello di layout o quando si definisce il pulsante Lavoraci per le attività e i problemi assegnati all’utente.
 * **Altri team**: gli utenti possono appartenere a più team. Un utente può visualizzare gli elementi di lavoro assegnati a qualsiasi team nella propria area Home.
-* **Gruppo predefinito corrente**: selezionare un gruppo appropriato per assegnare l&#39;utente. In questo modo l&#39;utente può accedere agli oggetti condivisi con il gruppo. È inoltre possibile condividere i modelli di layout con il Gruppo predefinito dell&#39;utente.
+* **Gruppo predefinito corrente**: Select è un gruppo appropriato per assegnare l&#39;utente. In questo modo l&#39;utente può accedere agli oggetti condivisi con il gruppo. È inoltre possibile condividere i modelli di layout con il Gruppo predefinito dell&#39;utente.
 
   Questo è un campo obbligatorio. Ogni utente deve essere associato a un gruppo predefinito. Se non ne selezioni uno, il Gruppo predefinito viene assegnato come Gruppo predefinito del nuovo utente.
 
@@ -276,10 +281,36 @@ Per ulteriori informazioni, vedere [Configurare le notifiche degli eventi per tu
   Per informazioni sulla configurazione delle preferenze di Gestione risorse, vedere [Configurare le preferenze di Gestione risorse](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-resource-mgmt-preferences.md).
 
 <!--
-<span class="preview">(Optional) Date effective job role assignments are used in financial calculations if the user's job role changes during a project.</span>
-
-  <span class="preview">Click **Define roles by date**, select the **Primary Role** and **Other Roles**, and enter the allocation percentage for each role. The roles could be the same as the existing roles (using different percentages), or new roles. Select the Start date when these roles become active. This can be a future date. When the newest roles become active, you can click **Show previous roles** to see the previous, inactive roles.</span>
+becky check me: Replaced the commented-out date effective job roles text with the content below, based on the feature flag overview for date-effective-user-job-roles. Please check:
+1. The UI labels: Define roles by date, Remove date definition, Show previous roles, and the Start date field. Confirm where the section appears relative to Primary Role and Other Roles.
+2. The source says roles are saved with dates only when the feature is on. When it is off, Job Roles shows without dates. Confirm that nothing else needs to be said about the off state.
+3. Confirm that the allocation percentages for each dated set of roles must also total 100%, as they do for the undated roles.
+4. Confirm the rule that a rate set directly on the user always overrides a role rate, and the list of areas that use the dated roles (actual cost and revenue, planned cost and revenue, staffing plans, Resource Planner).
+5. The example below (Junior Designer, Senior Designer, Art Director) comes from the source. Confirm the dates and wording.
 -->
+
+<div class="preview">
+
+(Facoltativo) **Definisci i ruoli per data**: se i ruoli di un utente cambiano nel tempo, puoi assegnare all&#39;utente ruoli diversi per periodi di tempo diversi. Per il calcolo delle informazioni finanziarie, Workfront utilizza i ruoli attivi alla data del lavoro, anziché solo i ruoli correnti dell&#39;utente.
+
+Fai clic su **Definisci ruoli per data**, seleziona il **Ruolo principale** e **Altri ruoli**, quindi inserisci la percentuale di allocazione per ogni ruolo. I ruoli possono essere gli stessi dei ruoli esistenti (utilizzando percentuali diverse) o dei nuovi ruoli. Select la **data di inizio** in cui questi ruoli diventano attivi. Questa può essere una data futura.
+
+I ruoli non ancora avviati verranno visualizzati in un blocco successivo, mentre i ruoli terminati verranno visualizzati come scaduti. Quando i ruoli più recenti diventano attivi, è possibile fare clic su **Mostra ruoli precedenti** per visualizzare i ruoli precedenti inattivi. Per rimuovere le date, fare clic su **Rimuovi definizione data**.
+
+Ad esempio, un utente è un Junior Designer da gennaio a marzo, un Senior Designer da aprile a dicembre e un Art Director l’anno successivo. Le ore registrate in febbraio sono calcolate e fatturate al costo Junior Designer, e le ore registrate in maggio al costo Senior Designer, anche dopo che l&#39;utente diventa un Art Director. Il lavoro pianificato per l&#39;anno successivo utilizza la tariffa Art Director.
+
+Workfront utilizza le mansioni con data di validità nelle seguenti aree:
+
+* Costi e ricavi effettivi, in base al ruolo dell&#39;utente alla data di registrazione delle ore
+* Costi e ricavi pianificati per attività e assegnazioni. Se i ruoli dell’utente cambiano durante le date pianificate, viene calcolata la media dei tassi.
+* Piani per gestione del personale
+* Il costo orario nella Programmazione delle risorse, che è la tariffa media dei ruoli datati dell&#39;utente
+
+>[!NOTE]
+>
+>Una tariffa di costo o di fatturazione impostata direttamente sul profilo dell&#39;utente ha sempre la priorità su una tariffa per mansione. Le date nei ruoli influiscono sulla tariffa solo quando l’utente non ha una tariffa impostata sul proprio profilo.
+
+</div>
 
 * **Pianificazione**: associare una pianificazione all&#39;utente. La pianificazione dell&#39;utente calcola la sequenza temporale delle attività a cui l&#39;utente è assegnato.
 
@@ -301,9 +332,9 @@ Per ulteriori informazioni, vedere [Configurare le notifiche degli eventi per tu
   * In qualità di amministratore di gruppo, puoi visualizzare i profili delle schede orario a livello di sistema, nonché quelli associati ai gruppi gestiti.
   * In qualità di utente con una licenza Standard o Plan e con accesso in modifica agli utenti, puoi visualizzare solo i profili delle schede orario a livello di sistema. Per ulteriori informazioni sui profili delle schede orario a livello di gruppo, vedere [Creare, modificare e assegnare profili delle schede orario](/help/quicksilver/timesheets/create-and-manage-timesheets/create-timesheet-profiles.md).
 
-* **Tipo di ora predefinito**: selezionare il tipo di ora predefinito per l&#39;utente. Questo è il tipo di ora utilizzato per impostazione predefinita quando l’utente registra l’ora.
-* **Tipi di lavoro disponibili**: selezionare i tipi di lavoro disponibili per l&#39;utente. Questi tipi di ore sono visibili ovunque in Workfront, dove l’utente può registrare l’ora. Un utente può visualizzare solo i tipi di ore abilitati a livello di progetto e di utente. Per ulteriori informazioni sui tipi di ore disponibili per gli utenti, vedere [Definire i tipi di ore e la disponibilità](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
-* **Tempo di connessione in**: selezionare se l&#39;utente deve registrare il tempo sugli elementi di lavoro in ore o giorni. Per ulteriori informazioni, vedere [Configurare l&#39;ora registrata in ore o giorni](/help/quicksilver/timesheets/config-timesheet-prefs/config-time-logged-hrs-days.md).
+* **Tipo di Ora Predefinito**: Select è il tipo di Ora predefinito per l&#39;utente. Questo è il tipo di ora utilizzato per impostazione predefinita quando l’utente registra l’ora.
+* **Tipi di lavoro disponibili**: Select i tipi di lavoro che devono essere disponibili per l&#39;utente. Questi tipi di ore sono visibili ovunque in Workfront, dove l’utente può registrare l’ora. Un utente può visualizzare solo i tipi di ore abilitati a livello di progetto e di utente. Per ulteriori informazioni sui tipi di ore disponibili per gli utenti, vedere [Definire i tipi di ore e la disponibilità](/help/quicksilver/timesheets/create-and-manage-timesheets/define-hour-types-and-availability.md).
+* **Tempo di connessione in**: Select indica se l&#39;utente deve registrare il tempo sugli elementi di lavoro in ore o giorni. Per ulteriori informazioni, vedere [Configurare l&#39;ora registrata in ore o giorni](/help/quicksilver/timesheets/config-timesheet-prefs/config-time-logged-hrs-days.md).
 * **FTE**: equivalente a tempo pieno dell&#39;utente. Workfront utilizza questo numero per calcolare la disponibilità dell&#39;utente in base alla pianificazione predefinita solo quando le preferenze di gestione delle risorse a livello di sistema sono impostate su Pianificazione predefinita.
 
   L’FTE indica la quantità di tempo che l’utente può trascorrere al lavoro. Sono inclusi i costi comuni e il tempo dedicato al lavoro del progetto. Ad esempio, nell’FTE è incluso anche il tempo trascorso nelle riunioni o nella formazione.
@@ -358,14 +389,14 @@ Per informazioni sulla creazione di moduli personalizzati, vedere [Creare un mod
 Gli attributi delle tariffe sono supportati nelle aree di Workfront in cui le tariffe esistono, ad esempio i ruoli e gli utenti. Quando gli attributi vengono applicati al profilo di un utente, le assegnazioni vengono risolte automaticamente in base alle tariffe corrette.
 
 1. Fare clic su **Aggiungi nuovo set**.
-1. Selezionare i valori degli attributi.
+1. Select i valori degli attributi.
 
    L’amministratore di Workfront imposta gli attributi disponibili. Ad esempio agenzia, ubicazione, centro di costo, cliente o altri attributi necessari per l&#39;organizzazione.
 
 1. (Facoltativo) Per aggiungere un altro set di attributi con date di validità:
 
    1. Fare clic su **Aggiungi nuovo set**.
-   1. Seleziona una **Data di fine** per il set di attributi corrente.
+   1. Select: **Data di fine** per il set di attributi corrente.
 
       La **Data inizio** per il set successivo viene aggiunta automaticamente.
 
