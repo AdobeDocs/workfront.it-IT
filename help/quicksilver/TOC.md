@@ -3,9 +3,9 @@ user-guide-title: Guida di Workfront
 user-guide-description: Utilizza documenti, tutorial e risorse aggiuntive per scoprire come implementare e utilizzare in modo efficace Adobe Workfront nella tua organizzazione.
 role: User
 feature-set: Workfront
-source-git-commit: 48d02c946361b528b95998d8bf6288d6ae5d1de7
+source-git-commit: cdcd1ea61a6af7982ffd5ce990fcda488fba242d
 workflow-type: tm+mt
-source-wordcount: '14791'
+source-wordcount: '14801'
 ht-degree: 90%
 ---
 # Guida di Workfront {#using}
@@ -23,8 +23,10 @@ ht-degree: 90%
       * [Miglioramenti di Agile nel primo trimestre 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-agile.md)
       * [Miglioramenti dell’intelligenza artificiale nel primo trimestre 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md)
       * [Miglioramenti ai documenti del primo trimestre 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-documents.md)
-      * {hide-from-toc}[Miglioramenti di Financial Management per il primo trimestre 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
+      * [Miglioramenti di Financial Management per il primo trimestre 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-financial-management-enhancements.md)
       * [Miglioramenti al progetto per il primo trimestre 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-projects.md)
+      * [Miglioramenti al reporting per il primo trimestre 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-reports.md)
+      * [Miglioramenti al primo trimestre 2027](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-requests.md)
       * [Primo trimestre 2027 Altri miglioramenti](/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-other.md)
     * Versione Q4 2026 {#release-26-q4}
       * [Panoramica sulla versione del quarto trimestre 2026](/help/quicksilver/product-announcements/product-releases/26-q4-release-activity/26-q4-release-overview.md)
