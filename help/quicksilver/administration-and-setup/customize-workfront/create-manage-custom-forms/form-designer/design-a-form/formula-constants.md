@@ -95,14 +95,14 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 >**Esempio:** La costante della formula seguente calcola il numero di giorni tra la data di inizio pianificata di un progetto e una data di rilascio personalizzata.
 >
 ><table style="table-layout:auto">
-&gt; <col>
-&gt; <col>
-&gt; <tbody>
-&gt;  <tr><td role="rowheader">Nome</td><td>DaysUntilRelease</td></tr>
-&gt;  <tr><td role="rowheader">Espressione</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
-&gt;  <tr><td role="rowheader">Descrizione</td><td>Calcola il numero di giorni tra la data di inizio pianificata e la data di rilascio.</td></tr>
-&gt; </tbody>
-&gt;</table>
+>&gt; <col>
+>&gt; <col>
+>&gt; <tbody>
+>&gt;  <tr><td role="rowheader">Nome</td><td>DaysUntilRelease</td></tr>
+>&gt;  <tr><td role="rowheader">Espressione</td><td><code>DATEDIFF({DE:releaseDate}, {plannedStartDate})</code></td></tr>
+>&gt;  <tr><td role="rowheader">Descrizione</td><td>Calcola il numero di giorni tra la data di inizio pianificata e la data di rilascio.</td></tr>
+>&gt; </tbody>
+>&gt;</table>
 >
 >Questa espressione combina un campo nativo (`plannedStartDate`) e un campo personalizzato (`releaseDate`).
 
