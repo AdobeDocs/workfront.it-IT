@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: b836c42f007e31be8533e89cb0c2f3095c9ace9a
+source-git-commit: 13131dd1a22f35a1ff6700575fd3b02c1bdfcf34
 workflow-type: tm+mt
-source-wordcount: '3801'
+source-wordcount: '3627'
 ht-degree: 3%
 ---
 
@@ -369,24 +369,27 @@ Fabbisogno prodotto: Workfront Workflow o Workfront Planning.
 
 Requisito del prodotto: Tutti i clienti
 
-### Bacheche
+<!--
 
-| Titolo | Nome strumento | Funzionamento | Azione |
+### Boards
+
+| Title | Tool name | What it does | Action |
 | --- | --- | --- | --- |
-| Scarica bacheca | `boards_get_board` | Recupera i dati della bacheca a diversi livelli di dettaglio. | Leggi |
-| Ottieni scheda | `boards_get_card` | Recupera una singola scheda per ID bacheca e ID scheda. | Leggi |
-| Crea scheda | `boards_create_card` | Crea una nuova scheda su una bacheca in una determinata colonna. | Scrittura |
-| Aggiorna scheda | `boards_update_card` | Aggiorna una scheda, inclusi campi scalari, spostamenti, stato dell’archivio, tag, membri o disconnessione da Workfront. | Scrittura |
-| Collega scheda | `boards_connect_card` | Crea un&#39;attività o un problema Workfront e lo collega a una scheda. | Scrittura |
-| Crea tag bacheca | `boards_create_board_tag` | Crea un nuovo tag nel catalogo tag di una bacheca. | Scrittura |
-| Crea voce elenco di controllo | `boards_create_checklist_item` | Aggiunge una voce di elenco di controllo o una sottoattività a una scheda. | Scrittura |
-| Aggiorna voce elenco di controllo | `boards_update_checklist_item` | Aggiorna il nome, la descrizione, la data di scadenza, lo stato o la stima di una voce dell&#39;elenco di controllo. | Scrittura |
-| Elimina voce elenco di controllo | `boards_delete_checklist_item` | Elimina una voce dell&#39;elenco di controllo dalla relativa scheda padre. | Scrittura |
-| Crea colonna | `boards_create_column` | Aggiunge una nuova colonna semplice a una bacheca. | Scrittura |
-| Aggiorna colonna | `boards_update_column` | Rinomina una colonna della bacheca. | Scrittura |
-| Elimina colonna | `boards_delete_column` | Elimina una colonna della bacheca, spostando prima le schede se necessario. | Scrittura |
-| Crea bacheca | `boards_create_board` | Crea una nuova scheda di base, facoltativamente all’interno di un’area di lavoro. | Scrittura |
+| Get board | `boards_get_board` | Fetches board data at varying detail levels. | Read |
+| Get card | `boards_get_card` | Fetches a single card by board ID and card ID. | Read |
+| Create card | `boards_create_card` | Creates a new card on a board in a given column. | Write |
+| Update card | `boards_update_card` | Updates a card, including scalar fields, moves, archive state, tags, members, or disconnecting it from Workfront. | Write |
+| Connect card | `boards_connect_card` | Creates a Workfront task or issue and links it to a card. | Write |
+| Create board tag | `boards_create_board_tag` | Creates a new tag in a board's tag catalog. | Write |
+| Create checklist item | `boards_create_checklist_item` | Adds a checklist item or subtask to a card. | Write |
+| Update checklist item | `boards_update_checklist_item` | Updates a checklist item's name, description, due date, status, or estimate. | Write |
+| Delete checklist item | `boards_delete_checklist_item` | Deletes a checklist item from its parent card. | Write |
+| Create column | `boards_create_column` | Adds a new plain column to a board. | Write |
+| Update column | `boards_update_column` | Renames a board column. | Write |
+| Delete column | `boards_delete_column` | Deletes a board column, moving cards first if needed. | Write |
+| Create board | `boards_create_board` | Creates a new basic board, optionally inside a workspace. | Write |
 
+-->
 
 ### Dashboard dell’area di lavoro
 
