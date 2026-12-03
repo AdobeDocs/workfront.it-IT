@@ -3,9 +3,9 @@ user-guide-title: Guida di Workfront
 user-guide-description: Utilizza documenti, tutorial e risorse aggiuntive per scoprire come implementare e utilizzare in modo efficace Adobe Workfront nella tua organizzazione.
 role: User
 feature-set: Workfront
-source-git-commit: d1b135e77f5cc702d46306c7dd7efaba08fb58b1
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '14776'
+source-wordcount: '14786'
 ht-degree: 90%
 ---
 # Guida di Workfront {#using}
@@ -2252,6 +2252,7 @@ ht-degree: 90%
     * [Panoramica sui tipi di record per più aree di lavoro](planning/architecture/cross-workspace-record-types-overview.md)
     * [Configurare le funzionalità tra aree di lavoro diverse per i tipi di record](planning/architecture/configure-record-type-cross-workspace-capabilities.md)
     * [Configurare le regole business di tipo record](planning/architecture/configure-business-rules.md)
+    * [Configurare trimestri personalizzati per Adobe Workfront Planning](planning/architecture/configure-dates-and-events-for-planning.md)
     * [Configurare l’area Impostazioni di un tipo di record](planning/architecture/configure-record-type-settings.md)
     * [Aggiungere tipi di record esistenti da un’altra area di lavoro](planning/architecture/add-existing-record-types-from-another-workspace.md)
     * [Panoramica dei tipi di record di connessione](planning/architecture/connect-record-types-overview.md)

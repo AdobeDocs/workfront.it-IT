@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: bf43ee21c6121fb6f016614c26f3fe3e707a9836
+source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
 workflow-type: tm+mt
-source-wordcount: '5688'
-ht-degree: 2%
+source-wordcount: '6105'
+ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=it ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -340,9 +340,9 @@ I campi di testo a riga singola acquisiscono informazioni alfanumeriche limitate
    * **Nome**: il nome del campo, come verrà visualizzato in una tabella o nella pagina Dettagli del record. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descrizione**: informazioni aggiuntive sul campo. La descrizione di un campo viene visualizzata quando si passa il cursore sull&#39;intestazione di colonna del campo in una tabella o quando si fa clic sull&#39;icona delle informazioni accanto al nome del campo nella pagina dei dettagli del record.
 
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique text identifier like Serial code, the code must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+   * <span class="preview">**Rendere univoci i valori di questo campo per tutti i record**: attivare questa impostazione se si desidera che i valori dei campi per tutti i record di questo tipo siano univoci. Se, ad esempio, in questo campo viene memorizzato un identificatore di testo univoco, ad esempio un codice seriale, il codice deve essere univoco per ogni record. Se il campo viene importato in uno spazio record secondario di un tipo di record globale, la restrizione del campo viene applicata anche all&#39;area di lavoro secondaria. Tuttavia, i valori sono limitati solo per i record che appartengono allo stesso workspace. Quando si creano o si modificano record, gli eventuali valori duplicati vengono evidenziati con un avviso. L&#39;avviso viene applicato a tutti i record, indipendentemente dalla modalità di creazione o modifica, ovvero manualmente, tramite l&#39;importazione, l&#39;utilizzo di un modulo di richiesta o il server MCP di Workfront. </span>
+
+   * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 1. Fai clic su **Crea**.
 
    Il nuovo campo a riga singola viene aggiunto come colonna al tipo di record e i relativi valori possono essere associati ai record.
@@ -369,6 +369,7 @@ I campi Paragrafo acquisiscono informazioni alfanumeriche aggiuntive su un recor
 1. Aggiungi le seguenti informazioni nella scheda **Nuovo campo**:
    * **Nome**: il nome del campo, come verrà visualizzato in una tabella o nella pagina Dettagli del record. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descrizione**: informazioni aggiuntive sul campo. La descrizione di un campo viene visualizzata quando si passa il puntatore del mouse sulla colonna del campo in una tabella o quando si fa clic sull&#39;icona delle informazioni accanto al nome del campo nella pagina dei dettagli del record.
+   * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 1. Fai clic su **Crea**.
 
    Il nuovo campo paragrafo viene aggiunto come colonna al tipo di record e i relativi valori possono essere associati ai record.
@@ -425,6 +426,7 @@ I campi Paragrafo acquisiscono informazioni alfanumeriche aggiuntive su un recor
    > ![Mostra/Nascondi valore](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Facoltativo) Utilizza i valori di scelta nelle chiamate API e in altre integrazioni.
+1. Aggiorna il campo **Accesso al campo** per indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
 ### Selezione singola {#single-select}
 
@@ -475,6 +477,7 @@ I campi a selezione singola acquisiscono informazioni aggiuntive in qualsiasi fo
    > ![Mostra/Nascondi valore](assets/show-values-toggle-and-choices-with-values.png)
 
 1. (Facoltativo) Utilizza i valori di scelta nelle chiamate API e in altre integrazioni.
+1. Aggiorna **Accesso al campo** per indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
 ### Data {#date}
 
@@ -501,6 +504,7 @@ I campi a selezione singola acquisiscono informazioni aggiuntive in qualsiasi fo
      * **24ore**: ad esempio: 18:00
      * **12hr**: ad esempio: 18:00
      * **Mostra lo stesso fuso orario a tutti gli utenti**, quindi seleziona un **fuso orario**: seleziona questa opzione se desideri mostrare lo stesso timestamp per tutte le persone che visualizzano il campo, indipendentemente dal fuso orario dell&#39;utente. Il fuso orario selezionato viene aggiunto all’intestazione della colonna per questo campo.
+   * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
 1. Fai clic su **Crea**.
 
@@ -525,11 +529,12 @@ I tipi di campo numerico acquisiscono informazioni in formato numerico.
 
    * **Nome**: il nome del campo, come verrà visualizzato in una tabella o nella pagina record.
    * **Descrizione**: informazioni aggiuntive sul campo. La descrizione di un campo viene visualizzata quando si passa il puntatore del mouse sulla colonna del campo in una tabella o quando si fa clic sull&#39;icona delle informazioni accanto al nome del campo nella pagina dei dettagli del record.
-   <!--
-    * <span class="preview">**Make this field's values unique for all records**: Activate this setting if you want the field values for all record of this type to be unique. For example, if this field stores a unique number identifier like Serial number, the number must be unique for each record. If the field is imported in a secondary record space of a global record type, the field restriction applies in the secondary workspace as well. However, the values are restricted only for records that belong to the same workspace. As you create or edit records, any duplicate values are highlighted with a warning. The warning applies for all records, regardless how you create or edit them (manually, through importing them, using  request form, or using the Workfront MCP server). </span>
-    -->
+
+   * <span class="preview">**Rendere univoci i valori di questo campo per tutti i record**: attivare questa impostazione se si desidera che i valori dei campi per tutti i record di questo tipo siano univoci. Se, ad esempio, in questo campo viene memorizzato un identificatore numerico univoco, ad esempio Numero di serie, il numero deve essere univoco per ogni record. Se il campo viene importato in uno spazio record secondario di un tipo di record globale, la restrizione del campo viene applicata anche all&#39;area di lavoro secondaria. Tuttavia, i valori sono limitati solo per i record che appartengono allo stesso workspace. Quando si creano o si modificano record, gli eventuali valori duplicati vengono evidenziati con un avviso. L&#39;avviso viene applicato a tutti i record, indipendentemente dalla modalità di creazione o modifica, ovvero manualmente, tramite l&#39;importazione, l&#39;utilizzo di un modulo di richiesta o il server MCP di Workfront. </span>
+
    * **Precisione**: il numero di posizioni decimali che si desidera registrare per il campo. Puoi visualizzare fino a 6 posizioni decimali.
    * **Consenti numeri negativi**: selezionare questa opzione se si desidera consentire i numeri negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
+   * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
    >[!NOTE]
    >
@@ -569,6 +574,7 @@ I tipi di campo Percentuale acquisiscono le informazioni in un formato numerico 
      * **Numero**: il valore percentuale viene visualizzato come numero seguito dal segno percentuale.
      * **Barra**: il valore percentuale viene visualizzato come una barra accanto al numero percentuale. Il colore di riempimento della barra indica il valore percentuale. Questa è la selezione predefinita.
      * **Cerchio**: il valore percentuale viene visualizzato come contorno di un cerchio accanto al numero percentuale. Il colore di riempimento del contorno del cerchio indica il valore percentuale.
+   * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
    >[!NOTE]
    >
@@ -600,6 +606,7 @@ I tipi di campo Valuta acquisiscono le informazioni in un formato numerico prece
    * **Valuta**: tipo di valuta che si desidera visualizzare in questo campo. Questa è una lista di valute secondo l&#39;Organizzazione Internazionale di Standardizzazione (ISO).
    * **Precisione**: il numero di posizioni decimali che si desidera registrare per il campo. Puoi visualizzare fino a 6 decimali.
    * **Consenti numeri negativi**: selezionare questa opzione se si desidera consentire valori di valuta negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
+   * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
    >[!NOTE]
    >
@@ -620,6 +627,7 @@ I tipi di campo Valuta acquisiscono le informazioni in un formato numerico prece
 1. Aggiungi le seguenti informazioni nella scheda **Nuovo campo**:
    * **Nome**: il nome del campo, come verrà visualizzato in una tabella o nella pagina record. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descrizione**: informazioni aggiuntive sul campo. La descrizione di un campo viene visualizzata quando si passa il puntatore del mouse sulla colonna del campo in una tabella o quando si fa clic sull&#39;icona delle informazioni accanto al nome del campo nella pagina dei dettagli del record.
+   * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 1. Fai clic su **Crea**.
 
    Il nuovo campo casella di controllo viene aggiunto come colonna al tipo di record e i relativi valori possono essere associati ai record.
@@ -639,6 +647,7 @@ Per ulteriori informazioni, vedere [Panoramica dei campi formula](/help/quicksil
    * **Nome**: immettere un nome per il nuovo campo.
    * **Descrizione**: aggiungi informazioni sul nuovo campo. La descrizione di un campo viene visualizzata quando si passa il puntatore del mouse sulla colonna del campo in una tabella o quando si fa clic sull&#39;icona delle informazioni accanto al nome del campo nella pagina dei dettagli del record.
    * **Formula**: inizia a digitare almeno un carattere per accedere a un&#39;espressione, quindi selezionalo quando viene visualizzato nell&#39;elenco.
+   * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
 1. Fai clic sull’espressione selezionata per visualizzarne la definizione e la formattazione.
 
@@ -663,7 +672,7 @@ Per ulteriori informazioni, vedere [Panoramica dei campi formula](/help/quicksil
    >
    >* È possibile fare riferimento a un campo che si trova a una distanza massima di 4 campi (e oggetti) dal tipo di record corrente. Ad esempio, se si crea un campo formula per un tipo di record Attività (1) e l&#39;Attività è connessa al tipo di record Campagna (2) che è connesso a un progetto Workfront (3), è possibile fare riferimento al campo Budget del progetto (4) nella formula che si sta creando per il tipo di record Attività.
    >
-   >![Esempio di formula budget progetto quattro campi rimossi &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Esempio di formula budget progetto quattro campi rimossi ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Facoltativo) Fare clic su **Ingrandisci** per aprire la casella Formula in un&#39;area più ampia.
@@ -733,6 +742,8 @@ Per ulteriori informazioni, vedere [Panoramica dei campi formula](/help/quicksil
    >[!TIP]
    >
    >La disattivazione degli utenti scelti come utenti predefiniti in questa impostazione mantiene i nomi degli utenti come predefiniti. Non rimuove l’utente disattivato dal valore del campo e non vi è alcuna indicazione per altri utenti che l’utente sia stato disattivato.
+
+1. Aggiorna il campo **Accesso al campo** per indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
 1. Fai clic su **Crea**.
 
