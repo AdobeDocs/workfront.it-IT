@@ -17,12 +17,18 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 36439072c82a799e02dc30103292c16a65a52a46
 workflow-type: tm+mt
-source-wordcount: '1961'
+source-wordcount: '2681'
 ht-degree: 2%
 ---
 # Configurare i collaboratori IA
+
+<!--
+becky check me: Added the Preview notice below because this article now has highlighted content for the new Add Collaborator page. Confirm the Preview and release dates and remove the notice and the preview highlighting when the feature is GA.
+-->
+
+<div class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti.</div>
 
 I collaboratori IA sono un modo per integrare gli agenti IA nei progetti, nelle attività e nei problemi. Puoi configurare un Collaboratore IA, quindi assegnarlo come faresti con un utente.
 
@@ -46,6 +52,27 @@ Le licenze utilizzate dai collaboratori AI non vengono fatturate. Se la tua orga
 
   Per ulteriori informazioni, vedere [Utilizzare Project Coordinator collaborator](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md).
 
+<!--
+becky check me: Added the next section to describe the new Add Collaborator page, based on screenshots. Please check:
+1. The page title (Add Collaborator) and the three group names: Custom Collaborators, Adobe Native Collaborators, Ready to use.
+2. The card names: Review agent, Project coordinator, Intake coordinator, CX Coworker. The Production environment sections still use the names AI Reviewer, Work Agent, and Project Coordinator. Confirm the terms to use for each environment. Work Agent is not a term in Preview, so the Preview sections do not use it.
+5. Added Production environment and Preview environment sections to each procedure, because the new UI is in Preview only. Confirm the heading names and that the Production steps still match the product.
+3. The Ready to use collaborators: Metadata Manager, Production Specialist, Version Comparer, Context Summarizer. Confirm whether these are live and whether more display below the screenshot (for example, Resource PTO Detector).
+4. What the Ready to use toggle does (creates the collaborator? requires a name, access level, and groups?). The screenshot shows only On/Off toggles.
+-->
+
+<div class="preview">
+
+Nell&#39;ambiente di anteprima, la pagina **Aggiungi collaboratore** sostituisce la selezione di un tipo di collaboratore (revisore, agenti di lavoro o coordinatore progetto) seguito da **Continua** utilizzato nell&#39;ambiente di produzione. Le opzioni sono organizzate nelle seguenti aree:
+
+* **Collaboratori personalizzati**: connetti un agente da un&#39;altra piattaforma (**Connetti un agente di terze parti**) o connetti un agente creato in Adobe Agent Builder (**Connetti un agente personalizzato**).
+* **Collaboratori nativi di Adobe**: Select uno dei collaboratori forniti da Adobe: **Agente di revisione**, **Coordinatore progetto**, **Coordinatore accettazione** o **CX Coworker**. Ogni scheda mostra il tipo di lavoro svolto dal collaboratore, ad esempio Recensioni, Progetti o Attività/problemi.
+* **Pronto per l&#39;uso**: attiva un collaboratore predefinito, ad esempio Responsabile metadati, Specialista produzione, Comparatore versioni o Generatore riepilogo contesto, con un interruttore.
+
+Per le descrizioni dei collaboratori predefiniti, vedere [Configurare i collaboratori di IA predefiniti](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md).
+
+</div>
+
 
 ## Requisiti di accesso
 
@@ -57,7 +84,7 @@ Le licenze utilizzate dai collaboratori AI non vengono fatturate. Se la tua orga
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] pacchetto</td> 
-   <td><p>Seleziona, Prime o Ultimate</p></td> 
+   <td><p>Select, Prime o Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] licenza</td> 
@@ -114,9 +141,14 @@ I revisori AI possono essere configurati per utilizzare i marchi Workfront o Ado
 
 1. Nel menu di navigazione a sinistra, fai clic su **Collaboratori IA**.
 1. Fai clic su **Nuovo collaboratore** nell&#39;angolo superiore destro della schermata.
-1. Fai clic su **Revisore**, quindi su **Continua**.
+1. Nell&#39;ambiente di produzione, fai clic su **Revisore**, quindi su **Continua**.
+
+   Oppure
+
+   <span class="preview">Nell&#39;ambiente di anteprima, nella pagina **Aggiungi collaboratore**, in **Collaboratori nativi Adobe**, fare clic su **Rivedi agente**.</span>
+
 1. Nel campo Nome collaboratore immettere un nome per il collaboratore. Questo è il nome visualizzato nell&#39;elenco degli assegnatari disponibili per un&#39;attività.
-1. Seleziona se il collaboratore utilizzerà un marchio o un Adobe Brand Intelligence per le sue recensioni.
+1. Select indica se il collaboratore utilizzerà un marchio o Adobe Brand Intelligence per le sue recensioni.
 1. (Condizionale) Se il Collaboratore IA utilizza un Brand, seleziona il brand e la linea guida del brand che utilizzerà.
 1. Fai clic su **Salva**.
 
@@ -132,16 +164,17 @@ Le licenze utilizzate dagli agenti di lavoro non sono fatturate. Se la tua organ
 
 Per un elenco delle best practice per la creazione di un agente che possa funzionare come agente di lavoro, vedere [Best practice per la creazione di un agente per un agente di lavoro](#best-practices-for-creating-an-agent-for-a-work-agent).
 
-* [Configurare un agente di lavoro in Workfront](#configure-a-work-agent-in-workfront)
+* [Configurare un agente di lavoro nell’ambiente di produzione](#configure-a-work-agent-in-workfront)
+* [Configurare un collaboratore nell’ambiente di anteprima](#configure-a-collaborator-in-the-preview-environment)
 * [Best practice per la creazione di un agente per un agente di lavoro](#best-practices-for-creating-an-agent-for-a-work-agent)
 
-### Configurare un agente di lavoro in Workfront
+### Configurare un agente di lavoro nell’ambiente di produzione {#configure-a-work-agent-in-workfront}
 
 {{step-1-to-setup}}
 
 1. Nel menu di navigazione a sinistra, fai clic su **Collaboratori IA**.
 1. Fai clic su **Nuovo collaboratore** nell&#39;angolo superiore destro della schermata.
-1. Seleziona **Agenti di lavoro**, quindi fai clic su **Continua**.
+1. Select **Agenti di lavoro**, quindi fare clic su **Continua**.
 1. Nel campo Nome collaboratore IA immettere un nome per il collaboratore. Questo è il nome visualizzato nell&#39;elenco degli assegnatari disponibili per un&#39;attività.
 1. Nel campo Descrizione collaboratore AI immettere una descrizione dello scopo del collaboratore o delle azioni eseguite.
 1. Nel campo Livello di accesso selezionare un livello di accesso per il collaboratore. Questo livello di accesso controlla ciò che il collaboratore può fare, allo stesso modo un livello di accesso controlla ciò che un utente può fare.
@@ -174,10 +207,63 @@ Per un elenco delle best practice per la creazione di un agente che possa funzio
    * Invia notifica: l’agente inserisce un commento nel flusso di aggiornamento, assegna tag all’utente che ha richiesto il lavoro, gli assegna l’agente o il proprietario del progetto.
    * Carica documenti basati su testo
    * Contrassegna l’attività come completata
-   * Scrivi campi attività: selezionare i moduli e i campi che l&#39;agente può scrivere.
-   * Scrivi campi progetto: seleziona i moduli e i campi in cui l’agente può scrivere.
+   * Scrivi campi attività: esegui il Select dei moduli e dei campi in cui l’agente può scrivere.
+   * Scrivi campi progetto: Select i moduli e i campi in cui l’agente può scrivere.
 
 1. Fai clic su **Salva**.
+
+### Configurare un collaboratore nell’ambiente di anteprima {#configure-a-collaborator-in-the-preview-environment}
+
+<div class="preview">
+
+{{step-1-to-setup}}
+
+1. Nel menu di navigazione a sinistra, fai clic su **Collaboratori IA**.
+1. Fai clic su **Nuovo collaboratore** nell&#39;angolo superiore destro della schermata.
+1. Nella pagina **Aggiungi collaboratore** fare clic sul tipo di collaboratore che si desidera configurare:
+
+   * Per connettere un agente da una piattaforma come Copilot Studio, Claude, OpenAI, IBM o Writer, in **Collaboratori personalizzati**, fai clic su **Connetti un agente di terze parti**.
+   * Per connettere un agente creato in Adobe Agent Builder, in **Collaboratori personalizzati**, fare clic su **Connetti un agente personalizzato**.
+   * Per utilizzare un collaboratore fornito da Adobe, in **Collaboratori nativi Adobe**, fare clic su **CX Coworker** o **Coordinatore assegnazione**.
+
+1. Nel campo Nome collaboratore IA immettere un nome per il collaboratore. Questo è il nome visualizzato nell&#39;elenco degli assegnatari disponibili per un&#39;attività.
+1. Nel campo Descrizione collaboratore AI immettere una descrizione dello scopo del collaboratore o delle azioni eseguite.
+1. Nel campo Livello di accesso selezionare un livello di accesso per il collaboratore. Questo livello di accesso controlla ciò che il collaboratore può fare, allo stesso modo un livello di accesso controlla ciò che un utente può fare.
+1. (Facoltativo) Nel campo Gruppi, selezionare i gruppi a cui il collaboratore sarà associato.
+
+   >[!NOTE]
+   >
+   >Se si è un amministratore di gruppo, in questo campo vengono visualizzati solo i gruppi per i quali si è un amministratore. Gli amministratori dei gruppi devono selezionare almeno un gruppo.
+
+1. (Condizionale) Se hai selezionato un collaboratore nativo di Adobe, non è necessario fornire credenziali di piattaforma esterna. Per ulteriori informazioni sui collaboratori nativi di Adobe, incluse le descrizioni, vedere [Configurare i collaboratori di IA predefiniti](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md).
+
+   >[!NOTE]
+   >
+   >Dopo aver attivato un Collaboratore IA predefinito, sono necessari circa 30 secondi per il provisioning. Viene visualizzato un rotatore fino a quando il collaboratore non è pronto.
+
+1. (Condizionale) Se hai selezionato **Connetti un agente di terze parti**, immetti i dettagli di autenticazione per la piattaforma dell&#39;agente:
+
+   | Piattaforma | Autenticazione richiesta |
+   |---|---|
+   | Claude Managed Agents | Chiave API antropica<br>ID agente<br>ID ambiente |
+   | Copilot Studio | Segreto canale web |
+   | IBM watsonx Orchestrate | URL servizio<br>ID agente chiave API<br> |
+   | Agenti OpenAI | Chiave API <br>ID agente |
+   | Writer Playbook | Chiave API </br>ID playbook |
+
+1. (Condizionale) Se hai selezionato **Connetti un agente di terze parti** o **Connetti un agente personalizzato**, fai clic su **Verifica connessione**. Questo consente di sapere se la connessione è stata configurata correttamente.
+1. Nell&#39;area **Triggers**, controlla quando il collaboratore avvia le attività o i problemi a cui è assegnato. Per impostazione predefinita, il collaboratore inizia quando viene assegnato e il lavoro è pronto per iniziare. Per modificare questa impostazione, fare clic sull&#39;icona **Modifica** e selezionare un trigger. Per ulteriori informazioni, fare clic su **Funzionamento dei trigger**.
+1. (Condizionale) Se è stato selezionato un agente di terze parti o personalizzato, nell&#39;area **Al termine del lavoro del collaboratore, è possibile** attivare le azioni che si desidera vengano eseguite dal collaboratore.
+
+   * Invia notifica: l’agente inserisce un commento nel flusso di aggiornamento, assegna tag all’utente che ha richiesto il lavoro, gli assegna l’agente o il proprietario del progetto.
+   * Carica documenti basati su testo
+   * Contrassegna l’attività come completata
+   * Scrivi campi attività: esegui il Select dei moduli e dei campi in cui l’agente può scrivere.
+   * Scrivi campi progetto: Select i moduli e i campi in cui l’agente può scrivere.
+
+1. Fai clic su **Salva**.
+
+</div>
 
 Per ulteriori informazioni sugli agenti di lavoro, tra cui come assegnarli alle attività, vedere [Utilizzare agenti di lavoro](/help/quicksilver/manage-work/tasks/assign-tasks/use-task-collaborators.md).
 
@@ -223,11 +309,17 @@ Le seguenti best practice potrebbero essere utili per la creazione di un agente 
 
 Il coordinatore del progetto è un collaboratore pronto all’uso che monitora lo stato del progetto e aiuta a mantenere il lavoro sulla strada giusta. A differenza degli agenti di lavoro, Project Coordinator non richiede la configurazione di un agente esterno.
 
+
 {{step-1-to-setup}}
 
 1. Nel menu di navigazione a sinistra, fai clic su **Collaboratori IA**.
 1. Fai clic su **Nuovo collaboratore** nell&#39;angolo superiore destro della schermata.
-1. Seleziona **Coordinatore progetto**, quindi fai clic su **Continua**.
+1. Nell&#39;ambiente di produzione, seleziona **Coordinatore progetto**, quindi fai clic su **Continua**.
+
+   Oppure
+
+   <span class="preview">Nell&#39;ambiente di anteprima, nella pagina **Aggiungi collaboratore**, in **Collaboratori nativi Adobe**, fare clic su **Coordinatore progetto**.</span>
+
 1. Nel campo **Nome collaboratore AI** immettere un nome per il coordinatore del progetto. Questo è il nome visualizzato come collaboratore nel progetto.
 1. (Facoltativo) Nel campo **Descrizione collaboratore AI** immettere una descrizione delle funzioni o degli scopi del coordinatore del progetto.
 1. Nel campo **Livello di accesso**, selezionare un livello di accesso per il coordinatore del progetto. Questo livello di accesso controlla ciò che il collaboratore può fare sui progetti, allo stesso modo in cui un livello di accesso controlla ciò che un utente può fare.
@@ -253,7 +345,7 @@ Dopo aver salvato il coordinatore del progetto, aggiungi il campo **Coordinatore
 
 Per istruzioni, vedere [Personalizzare le intestazioni degli oggetti utilizzando un modello di layout](/help/quicksilver/administration-and-setup/customize-workfront/use-layout-templates/customize-object-headers.md).
 
-Per ulteriori informazioni sul coordinatore del progetto, incluso come assegnarlo ai progetti, vedere [Utilizzare il coordinatore del progetto &#x200B;](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md).
+Per ulteriori informazioni sul coordinatore del progetto, incluso come assegnarlo ai progetti, vedere [Utilizzare il coordinatore del progetto ](/help/quicksilver/manage-work/projects/manage-projects/use-project-coordinator.md).
 
 ## Gestisci collaboratori IA
 

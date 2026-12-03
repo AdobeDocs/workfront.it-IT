@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
+source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
 workflow-type: tm+mt
-source-wordcount: '2682'
+source-wordcount: '2723'
 ht-degree: 9%
 ---
 
@@ -32,7 +32,7 @@ I miglioramenti in questa pagina sono disponibili nell’ambiente di anteprima. 
 >
 >* [!BADGE Versione simultanea]{type=Neutral}
 >   Queste funzioni vengono rilasciate contemporaneamente negli ambienti di anteprima e produzione a causa di situazioni tecniche, come le pianificazioni di rilascio di altri prodotti Adobe che fanno parte della funzione.
->* [!BADGE &#x200B; fuori pianificazione]{type=Neutral}
+>* [!BADGE  fuori pianificazione]{type=Neutral}
 >   Queste funzioni vengono rilasciate al di fuori della pianificazione standard del rilascio di Workfront.
 
 ## Miglioramenti in Adobe Workfront
@@ -211,8 +211,8 @@ I miglioramenti in questa pagina sono disponibili nell’ambiente di anteprima. 
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Pianificazione di calendari ed eventi della sequenza temporale ora disponibili tramite il server Workfront MCP</a></p>
-                <p>È ora possibile creare e gestire calendari, festività ed eventi personalizzati di Workfront Planning utilizzando gli strumenti di calendario di Planning nel server MCP di Workfront.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Nuova pagina Aggiungi collaboratore per i collaboratori IA</a></p>
+                <p>Quando si aggiunge un collaboratore AI, la nuova pagina Aggiungi collaboratore organizza i collaboratori personalizzati, nativi di Adobe e pronti all’uso e aggiunge un’area Triggers.</p>
             </td>
             <td><p>3 dicembre 2026</p></td>
             <td><p>17 dicembre 2026</p></td>
@@ -220,8 +220,17 @@ I miglioramenti in questa pagina sono disponibili nell’ambiente di anteprima. 
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configurare il collaboratore AI precompilato dello specialista di produzione</a></p>
-                <p>Gli amministratori possono ora configurare lo specialista della produzione, un collaboratore AI predefinito, come agente di lavoro che produce immagini in tutte le dimensioni necessarie.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Nuovi collaboratori di IA pregenerati pronti all’uso</a></p>
+                <p>Dalla pagina Aggiungi collaboratore è ora possibile attivare i collaboratori AI pregenerati di Gestione metadati, Specialista produzione, Confronto versioni e Context Summarizer.</p>
+            </td>
+            <td><p>3 dicembre 2026</p></td>
+            <td><p>17 dicembre 2026</p></td>
+            <td><p>21 gennaio 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Pianificazione di calendari ed eventi della sequenza temporale ora disponibili tramite il server Workfront MCP</a></p>
+                <p>È ora possibile creare e gestire calendari, festività ed eventi personalizzati di Workfront Planning utilizzando gli strumenti di calendario di Planning nel server MCP di Workfront.</p>
             </td>
             <td><p>3 dicembre 2026</p></td>
             <td><p>17 dicembre 2026</p></td>
@@ -693,7 +702,7 @@ Il Visualizzatore bozze desktop è stato aggiornato alla versione 2.3.0. Questo 
 
 * Il framework sottostante (Electron) è stato aggiornato all’ultima versione, che viene eseguita su Chrome versione 156, per miglioramenti delle prestazioni e della sicurezza.
 
-Per informazioni sul download e l&#39;aggiornamento del Visualizzatore bozze desktop, vedere [Aggiornare il Visualizzatore bozze desktop](https://experienceleague.adobe.com/it/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
+Per informazioni sul download e l&#39;aggiornamento del Visualizzatore bozze desktop, vedere [Aggiornare il Visualizzatore bozze desktop](https://experienceleague.adobe.com/en/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Annunci
 
@@ -750,7 +759,7 @@ Per informazioni sulle percentuali dei ruoli, vedere [Creare e gestire ruoli](/h
 
 ### Workfront Maintenance Updates
 
-For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html?lang=it).
+For information about the maintenance updates made during the First Quarter 2027 release, see [Workfront Maintenance Updates](https://experienceleague.adobe.com/docs/workfront-known-issues/releases/current-updates.html).
 
 -->
 
