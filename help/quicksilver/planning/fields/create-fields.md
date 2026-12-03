@@ -32,13 +32,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a9ad793f64b8a9399ba158a49adfff62de076bfa
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '6309'
+source-wordcount: '6327'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=it ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -490,7 +490,7 @@ I campi a selezione singola acquisiscono informazioni aggiuntive in qualsiasi fo
    * **Nome**: il nome del campo, come verrà visualizzato in una tabella o nella pagina record. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descrizione**: informazioni aggiuntive sul campo. La descrizione di un campo viene visualizzata quando si passa il puntatore del mouse sulla colonna del campo in una tabella o quando si fa clic sull&#39;icona delle informazioni accanto al nome del campo nella pagina dei dettagli del record.
    * **Formato data**: tipo di formato data che si desidera visualizzare in questo campo. <!--update this casing - submitted bug for it-->
-   * Select dai seguenti formati:
+   * Selezionare uno dei formati seguenti:
      * **Breve**: 6/9/26
      * **Medium**: 9 giugno 2026
      * **Lungo** 9 giugno 2026
@@ -500,7 +500,7 @@ I campi a selezione singola acquisiscono informazioni aggiuntive in qualsiasi fo
 
      * **24ore**: ad esempio: 18:00
      * **12hr**: ad esempio: 18:00
-     * **Mostra lo stesso fuso orario a tutti gli utenti**, quindi seleziona un **fuso orario**: Select se vuoi mostrare lo stesso timestamp per tutte le persone che visualizzano il campo, indipendentemente dal fuso orario dell&#39;utente. Il fuso orario selezionato viene aggiunto all’intestazione della colonna per questo campo.
+     * **Mostra lo stesso fuso orario a tutti gli utenti**, quindi seleziona un **fuso orario**: seleziona questa opzione se desideri mostrare lo stesso timestamp per tutte le persone che visualizzano il campo, indipendentemente dal fuso orario dell&#39;utente. Il fuso orario selezionato viene aggiunto all’intestazione della colonna per questo campo.
    * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
 1. Fai clic su **Crea**.
@@ -561,7 +561,7 @@ I tipi di campo Percentuale acquisiscono le informazioni in un formato numerico 
    * **Nome**: il nome del campo, come verrà visualizzato in una tabella o nella pagina record.
    * **Descrizione**: informazioni aggiuntive sul campo. La descrizione di un campo viene visualizzata quando si passa il puntatore del mouse sulla colonna del campo in una tabella o quando si fa clic sull&#39;icona delle informazioni accanto al nome del campo nella pagina dei dettagli del record.
    * **Precisione**: il numero di posizioni decimali che si desidera registrare per il campo. Puoi visualizzare fino a 6 posizioni decimali.
-   * **Consenti numeri negativi**: Select questa opzione per consentire valori percentuali negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
+   * **Consenti numeri negativi**: selezionare questa opzione se si desidera consentire valori percentuali negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
 
      >[!NOTE]
      >
@@ -612,12 +612,12 @@ I tipi di campo Valuta acquisiscono le informazioni in un formato numerico prece
      * **Fatturazione**: se dispongono di **Visualizza tariffe di fatturazione**, possono visualizzare il campo; se dispongono di **Modifica tariffe di fatturazione**, possono modificare i valori dei campi.
      * **Costo**: se dispongono di **Visualizza tassi di costo**, possono visualizzare il campo; se dispongono di **Modifica tassi di costo**, possono modificare i valori dei campi.
 
-     >[!NOTE]
-     >
-     >Solo i campi di tipo Valuta richiedono autorizzazioni per Dati finanziari. Per informazioni, vedere [Concedere l&#39;accesso ai dati finanziari](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).
-
-
    </div>
+
+   >[!NOTE]
+   >
+   ><span class="preview">Solo i campi di tipo Valuta richiedono autorizzazioni per i dati finanziari. Per informazioni, vedere [Concedere l&#39;accesso ai dati finanziari](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).</span>
+
 
    * **Consenti numeri negativi**: selezionare questa opzione se si desidera consentire valori di valuta negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
    * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
@@ -686,7 +686,7 @@ Per ulteriori informazioni, vedere [Panoramica dei campi formula](/help/quicksil
    >
    >* È possibile fare riferimento a un campo che si trova a una distanza massima di 4 campi (e oggetti) dal tipo di record corrente. Ad esempio, se si crea un campo formula per un tipo di record Attività (1) e l&#39;Attività è connessa al tipo di record Campagna (2) che è connesso a un progetto Workfront (3), è possibile fare riferimento al campo Budget del progetto (4) nella formula che si sta creando per il tipo di record Attività.
    >
-   >![Esempio di formula budget progetto quattro campi rimossi &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Esempio di formula budget progetto quattro campi rimossi ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Facoltativo) Fare clic su **Ingrandisci** per aprire la casella Formula in un&#39;area più ampia.
@@ -715,6 +715,9 @@ Per ulteriori informazioni, vedere [Panoramica dei campi formula](/help/quicksil
      >[!WARNING]
      >
      >Se il risultato della formula non corrisponde al formato selezionato, il campo visualizza un messaggio di errore.
+
+1. 
+   * Aggiorna il campo **Accesso al campo** per indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
 1. Fai clic su **Crea**.
 

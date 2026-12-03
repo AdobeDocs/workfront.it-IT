@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aa951653bbba2ceb5089f5533ef1391f64d10410
+source-git-commit: 8e8deaaa9d038d89357106662ce041c56feb0b51
 workflow-type: tm+mt
-source-wordcount: '1537'
+source-wordcount: '1589'
 ht-degree: 3%
 ---
 # Panoramica dei registri di controllo
@@ -80,6 +80,7 @@ In ogni voce del registro di controllo vengono registrati i campi riportati di s
 
 ## Tipi di registro di controllo e azioni che li attivano
 
+* [Tutti i tipi di registro](#all-log-types)
 * [Livello d&#39;Accesso](#access-level)
 * [Profili aziendali](#business-profiles)
 * [Regole di business](#business-rules)
@@ -98,6 +99,20 @@ In ogni voce del registro di controllo vengono registrati i campi riportati di s
 * [Preferenze attività e problemi](#tasks-issues-preferences)
 * [Utente](#user)
 <!--* [Login Attempt](#login-attempt) -->
+
+### Tutti i tipi di registro
+
+I registri di audit registrano quanto segue:
+
+* Accesso riuscito
+* Disconnessione esplicita
+* Evento di accesso non riuscito elaborato da Workfront, inclusi gli eventi ricevuti dal servizio di autenticazione dopo l’onboarding di Adobe Admin Console.
+
+La copertura dipende dal flusso di autenticazione. Questi registri non sono un record completo dei tentativi di autenticazione non riusciti di Adobe IMS o del provider di identità esterno e non tutte le scadenze o le terminazioni di sessione vengono necessariamente registrate.
+
+Le voci non distinguono il browser dall’attività mobile e non rappresentano necessariamente un nuovo accesso interattivo.
+
+Quando un amministratore di Workfront utilizza Accedi come, la voce di controllo di accesso risultante visualizza Sistema nel campo Nome utente anziché il nome di un singolo utente. L’attribuzione di sistema viene utilizzata anche per altri eventi di contesto di sistema e non identifica, di per sé, un’azione Accedi come.
 
 ### Livello di accesso {#access-level}
 
@@ -277,21 +292,29 @@ Il sistema genera una voce del registro di controllo Ruoli processo quando un ut
 
 Per ulteriori informazioni sulla configurazione dei ruoli, vedere [Creare e gestire i ruoli](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
-### Tentativo di accesso {#login-attempt}
-
-<!--Delete me October 2026-->
-
 <!--
-I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this is still working, so I made the note available again
+
+### Login Attempt {#login-attempt}
+
+this filter was removed, no longer visible in the UI; however this information is still visible if you choose "All Log Types", so I moved what Garnik Nersisyan told me to update here to that section instead - see slack - https://workfront.slack.com/archives/CK10D8X53/p1795437469739109?thread_ts=1795162441.606009&cid=CK10D8X53
 -->
 
-Il sistema genera una voce del registro di controllo Tentativo di accesso quando un utente esegue una delle seguenti operazioni:
+<!--
+Old note for this section:
+Delete me October 2026
+-->
 
-* Effettua l’accesso, esce o non riesce dopo un tentativo di accesso in Workfront (in un browser e nell’app mobile).
-* Effettua l’accesso, si disconnette o non riesce dopo un tentativo di accesso nell’integrazione con Workfront (ad esempio, Workfront per Slack)
-* Accedi o esce dall’API Workfront
+<!--
+Old text, Garnik asked me to replace it with the below text instead:
 
-I registri dei tentativi di accesso non vengono registrati quando un amministratore di Workfront utilizza la funzione Accedi come.
+The system generates a Login Attempt audit log entry when a user does one of the following actions:
+
+* Logs in, logs out, or fails a login attempt in Workfront (in a browser and in the mobile app)
+* Logs in, logs out, or fails a login attempt in any Workfront integration (such as Workfront for Slack)
+* Logs in or logs out of the Workfront API
+
+Login Attempt Logs do not record when a Workfront administrator uses the Log In As feature.
+-->
 
 <!--
 
@@ -301,6 +324,23 @@ I got a slack from Miyuki Hazeyama and Garnik Nersisyan on Dec 2 that said this 
 >
 >Because all organizations have been onboarded to the Adobe Admin Console, this feature is no longer available.See your network or IT administrator if you need more information.
 -->
+
+<!-- 
+this info is valid, per Garnik, but needs to be under All Log Types; I moved it there: 
+
+The audit logs record the following: 
+
+* A successful login
+* An explicit logout
+* A failed-login event processed by Workfront, including events received from its authentication service after Adobe Admin Console onboarding.
+
+Coverage depends on the authentication flow. These logs are not a complete record of failed Adobe IMS or external identity-provider authentication attempts, and not every session expiration or termination is necessarily recorded. 
+
+Entries do not distinguish browser from mobile activity and do not necessarily represent a fresh interactive login.
+
+When a Workfront administrator uses Log In As, the resulting login audit entry displays System in the User Name field rather than an individual user's name. System attribution is also used for other system-context events and does not, by itself, identify a Log In As action.
+-->
+
 
 ### Priorità {#priority}
 
