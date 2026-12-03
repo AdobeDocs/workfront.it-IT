@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fb5bc6f0563c8009b4b4496ffceef621c89c660c
+source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
 workflow-type: tm+mt
-source-wordcount: '598'
+source-wordcount: '653'
 ht-degree: 4%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
@@ -51,9 +51,10 @@ Nella tabella seguente vengono illustrati i limiti per il numero di oggetti che 
 | Numero di aree di lavoro per un’istanza Workfront | Senza limiti* |
 | Numero di sezioni per un’area di lavoro | 50 |
 | Numero di tipi di record per un&#39;area di lavoro | 100 (sono inclusi i tipi di record di tutte le sezioni e quelli creati quando si utilizza un modello workspace) |
-| Numero di record per un tipo di record | 25.000 |
-| Numero di record per un&#39;area di lavoro | Selezione pianificazione: 25.000 <br> Prime pianificazione: 500.000 <br> Ultimate pianificazione: 1.000.000 |
-| Numero di record totali per un&#39;istanza di Workfront Planning | Selezione pianificazione: 500.000 <br> Pianificazione Prime: 2.000.000 <br> Pianificazione Ultimate: Unlimited |
+| Numero di record per un tipo di record in produzione | 25,000 |
+| <span class="preview">Numero di record per un tipo di record nell&#39;anteprima</span> | <span class="preview">Select di pianificazione: 25.000 <br> Prime di pianificazione: 50.000 <br> Ultimate di pianificazione: 100.000</span> |
+| Numero di record per un&#39;area di lavoro | Select di pianificazione: 25.000 <br> Prime di pianificazione: 500.000 <br> Ultimate di pianificazione: 1.000.000 |
+| Numero di record totali per un&#39;istanza di Workfront Planning | Select di pianificazione: 500.000 <br> Prime di pianificazione: 2.000.000 <br> Ultimate di pianificazione: illimitato |
 | Numero di campi per un tipo di record o una tassonomia | 500 |
 | Numero di caratteri per un campo di testo a riga singola | 1.000 caratteri |
 | Numero di caratteri per un campo paragrafo | 10.000 caratteri |
@@ -78,6 +79,10 @@ Nella tabella seguente vengono illustrati i limiti per il numero di oggetti che 
 | <span class="preview">Numero di campi di ricerca per tipo di record</span> | 40 |
 | <span class="preview">Numero di campi di ricerca di testo lungo per tipo di record</span> | 5 |
 | <span class="preview">Numero di caratteri nel valore di una singola cella di un campo di ricerca a testo lungo (nella vista tabella)</span> | 50.000 caratteri |
+| <span class="preview">Numero di aree di lavoro in cui è possibile importare un tipo di record globale in </span> | 100 |
+| <span class="preview">Numero di campi che un tipo di record globale può avere </span> | <span class="preview">500 nell&#39;area di lavoro originale principale <br> 100 campi locali in tutte le altre aree di lavoro secondarie</span> |
+
+
 
 *Si consiglia di non disporre di troppe aree di lavoro, in quanto potrebbero diventare difficili da gestire e i flussi di lavoro potrebbero essere troppo frammentati.
 

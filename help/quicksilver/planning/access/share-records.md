@@ -30,19 +30,19 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0bcb6ef2abbf3789339af27119422ef413cd6eef
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '1735'
+source-wordcount: '2139'
 ht-degree: 2%
 ---
 <!--update metadata with real information at release-->
 
 # Condividere i record
 
-<!--
-<span class="preview">The highlighted information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
-<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
--->
+
+<span class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo il rilascio in anteprima, le stesse funzioni sono disponibili mensilmente nell’ambiente di produzione per i clienti che hanno abilitato i rilasci rapidi. </span>\
+<span class="preview">Per informazioni sulle versioni rapide, vedere [Abilitare o disabilitare le versioni rapide per l&#39;organizzazione](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+
 
 {{planning-important-intro}}
 
@@ -151,18 +151,17 @@ Quando gli utenti dispongono delle autorizzazioni Contribute per un&#39;area di 
 * Non è possibile condividere un record con un utente che non dispone di autorizzazioni per l&#39;area di lavoro o il tipo di record.
 
   Se si condivide un record con un utente che non si trova nell&#39;area di lavoro, questi verranno aggiunti automaticamente all&#39;area di lavoro.
+* Quando un utente condivide il collegamento a un record con un altro utente e quest&#39;ultimo non dispone delle autorizzazioni necessarie per visualizzare il record, può richiedere le autorizzazioni necessarie per visualizzarlo. Se l&#39;utente è un membro dell&#39;area di lavoro in cui si trova il record, la richiesta viene inviata al proprietario del record. Se l’utente non è un membro dell’area di lavoro su cui si trova il record, la richiesta di autorizzazione viene inviata al gestore dell’area di lavoro.
+* Gli utenti ricevono notifiche e-mail e in-app quando modificano le loro autorizzazioni per un record, non solo quando un record viene condiviso per la prima volta con loro.
 * L’accesso di un utente al record è determinato dalla combinazione delle tre impostazioni seguenti:
 
   * Le relative autorizzazioni ereditate dal tipo di record e dall’area di lavoro
   * Autorizzazioni aggiunte singolarmente nella casella di condivisione dei record
-  * L&#39;impostazione **Everyone nell&#39;area di lavoro può visualizzare**.
+  * L&#39;impostazione **Everyone in the workspace can view** (selezionata per impostazione predefinita) rende il record visualizzabile da tutti gli utenti dell&#39;area di lavoro
 
-    In questo modo il record sarà visibile a tutti gli utenti dell&#39;area di lavoro
+    Oppure
 
-    <!--
-      Cannot do this on a record: 
-      * **Only invited people can access**: This is selected by default and allows restricting access to the record to specific people. 
-      -->
+    <span class="preview">Solo le **persone invitate possono accedere**, il che consente di limitare l&#39;accesso al record a persone specifiche. Gli utenti devono trovarsi nell&#39;area di lavoro per essere invitati a condividere i record.  </span>
 
 * Per impostazione predefinita, quando si condivide un record con un utente, questi vengono aggiunti con la stessa autorizzazione disponibile per il tipo di record.
 
@@ -180,6 +179,14 @@ Quando gli utenti dispongono delle autorizzazioni Contribute per un&#39;area di 
   Ad esempio, se un record viene condiviso con un utente con autorizzazioni di visualizzazione e il relativo gruppo con l&#39;accesso Gestisci, questi riceveranno le autorizzazioni di gestione per il record.
 
 * Se un campo formula o un campo di ricerca di un record connesso è basato su un campo di un record per il quale non si dispone di autorizzazioni, verrà visualizzato il calcolo corretto per i fattori del record ai quali non è possibile accedere in altro modo.
+
+* Quando gli utenti non dispongono delle autorizzazioni per un record, si verificano anche le seguenti situazioni:
+
+  * <span class="preview">Se l&#39;ereditarietà delle autorizzazioni è disattivata per il record e l&#39;impostazione **Accesso consentito solo alle persone invitate** è selezionata e l&#39;utente non viene aggiunto singolarmente, non dispone dell&#39;accesso.</span>
+  * Nei campi di connessione, i record con restrizioni non vengono visualizzati nel selettore e vengono elencati solo i record che l&#39;utente può visualizzare.
+  * Se un altro utente ha già connesso un record con restrizioni, l&#39;utente non lo visualizza. Facendo clic sul campo viene visualizzata un&#39;icona con un messaggio che informa che gli elementi con restrizioni sono connessi.
+  * Un filtro che utilizza un record con restrizioni visualizza &quot;Record con restrizioni&quot; invece del nome.
+  * Il raggruppamento in base a un campo di connessione mostra &quot;Record con restrizioni&quot; nell’intestazione del gruppo.
 
   <!--
    Not possible: 
@@ -234,15 +241,10 @@ In qualità di manager dell&#39;area di lavoro, è possibile modificare le autor
    >
    >Non è possibile condividere le autorizzazioni con record aggiunti in aree di lavoro diverse. Quando si condividono record in blocco, tutti i record devono essere creati nella stessa area di lavoro.
 
-1. (Facoltativo) L&#39;opzione **Everyone in the workspace can view** è selezionata per impostazione predefinita.  Tutti gli utenti con autorizzazioni **View** o superiori per l&#39;area di lavoro e il tipo di record dispongono delle stesse autorizzazioni per il record. Non è possibile limitare le autorizzazioni per tutti gli utenti con accesso all&#39;area di lavoro.
-
-   <!--
-   Replace the point above with this at record-level permissions re-release: 
-   1. (Optional and conditional) In the Production environment, the **Everyone in the workspace can view** option is selected by default.  All users that have **View** or higher permissions to the workspace and record type have the same permissions to the record. You cannot restrict permissions for all users with access to the workspace.
-   1. <span class="preview">(Optional and conditional) In the Preview environment, expand the **Everyone in the workspace can view** drop-down menu (which is selected by default), and select **Only invited people can access**, then add the names of people, teams, roles, groups, or companies in the **Grant access to this record** box  and specify the level of access. </span>
-      <span class="preview">No one in the workspace will have access the record by default, and only the people you specify here will have access to the record. </span>
-      <span class="preview">Users you share a record with must have permissions to the workspace and the record type. </span>
-   -->
+1. (Facoltativo e condizionale) Nell&#39;ambiente di produzione, l&#39;opzione **Tutti nell&#39;area di lavoro possono visualizzare** è selezionata per impostazione predefinita.  Tutti gli utenti con autorizzazioni **View** o superiori per l&#39;area di lavoro e il tipo di record dispongono delle stesse autorizzazioni per il record. Non è possibile limitare le autorizzazioni per tutti gli utenti con accesso all&#39;area di lavoro.
+1. <span class="preview">(Facoltativo e condizionale) Nell&#39;ambiente di anteprima, espandere il menu a discesa **Tutti nell&#39;area di lavoro possono visualizzare** (che è selezionato per impostazione predefinita) e selezionare **Solo le persone invitate possono accedere**, quindi aggiungere i nomi di persone, team, ruoli, gruppi o società nella casella **Concedi l&#39;accesso a questo record** e specificare il livello di accesso. </span>
+   <span class="preview">Per impostazione predefinita, nessuno nell&#39;area di lavoro potrà accedere al record e solo le persone specificate qui potranno accedere al record. </span>
+   <span class="preview">Gli utenti con cui condividi un record devono disporre delle autorizzazioni per l&#39;area di lavoro e il tipo di record. </span>
 
 1. (Facoltativo) Fai clic sugli avatar degli utenti nell&#39;opzione **Autorizzazioni ereditate da** per visualizzare utenti, team, gruppi, aziende o ruoli che ereditano le autorizzazioni dall&#39;area di lavoro. <!--logged bug to move "Permissions" to lowercase-->
 

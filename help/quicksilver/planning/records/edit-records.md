@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
 workflow-type: tm+mt
-source-wordcount: '3174'
+source-wordcount: '3191'
 ht-degree: 1%
 ---
 # Modificare i record
@@ -84,6 +84,12 @@ Oppure
 <tr> 
    <td role="rowheader"><p>Licenza Adobe Planning</p></td> 
    <td><p>Standard di pianificazione</p>
+   </td> 
+  </tr>
+
+<tr> 
+   <td role="rowheader"><p>Configurazione della licenza di Adobe Workfront</p></td> 
+   <td><p><span class="preview">Per modificare i campi di tipo valuta è necessario disporre dell'accesso di modifica ai dati finanziari</span></p>
    </td> 
   </tr> 
   <tr> 
