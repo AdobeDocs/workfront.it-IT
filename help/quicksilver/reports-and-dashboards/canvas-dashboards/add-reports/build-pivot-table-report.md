@@ -5,12 +5,14 @@ title: Creare un rapporto di tabella pivot in un dashboard Canvas
 description: È possibile aggiungere un rapporto di tabella pivot a un dashboard di Canvas per visualizzare i totali aggregati per i dati in formato tabella.
 author: Courtney
 feature: Reports and Dashboards
-source-git-commit: 63ee9b3bd23d0715909018835adbc60739ab45c2
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1481'
+source-wordcount: '1588'
 ht-degree: 7%
 ---
 # Creare un rapporto di tabella pivot in un dashboard Canvas
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -136,6 +138,12 @@ Sono disponibili molte opzioni di configurazione per la creazione di un rapporto
 
    1. Fare clic su **Aggiungi colonna** e quindi selezionare il campo che si desidera visualizzare come colonna nella tabella di espansione. Ripetere questo processo per ogni colonna che si desidera aggiungere.
 
+   1. <span class="preview">Configurare le opzioni di ordinamento predefinite:</span>
+
+      1. <span class="preview">Per abilitare l&#39;ordinamento per una colonna, nella scheda **Colonne** fare clic sull&#39;icona **Ordina** ![Ordina](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Per impostare l&#39;ordinamento crescente o decrescente come predefinito, fare clic sulla scheda **Ordinamento** nella parte superiore della pagina, quindi fare clic sull&#39;icona di ordinamento **Ascendente** ![Ascendente](assets/ascending-icon.png) o **Decrescente** ![Decrescente](assets/descending-icon.png) accanto alla colonna desiderata. L&#39;anteprima della tabella viene aggiornata in base al nuovo ordinamento.</span>
+      1. <span class="preview">Per rimuovere la possibilità di ordinare in base a una colonna, fare clic sulla scheda **Ordina** nella parte superiore della pagina, quindi fare clic sull&#39;icona **Elimina** ![Crescente](assets/delete.png) accanto alla colonna desiderata. L&#39;anteprima della tabella viene aggiornata in base al nuovo ordinamento.</span>
+
 1. Fai clic su **Salva** per creare il report e aggiungerlo al dashboard.
 
 ## Creare un esempio di rapporto di tabella pivot
@@ -176,9 +184,9 @@ In questa sezione verranno descritti i passaggi necessari per creare un rapporto
 1. Segui i passaggi seguenti per configurare la sezione **Filtro**:
 
    1. Nel pannello a sinistra, fai clic sull&#39;icona **Filtro** ![Filtro](assets/filter-icon.png).
-   1. Seleziona **Modifica filtro**, quindi **Aggiungi condizione**.
+   1. Select **Modifica filtro**, quindi **Aggiungi condizione**.
    1. Fai clic sul filtro delle condizioni vuoto, quindi fai clic su **Scegli un campo**.
-   1. Seleziona **Stato**.
+   1. Select **Stato**.
    1. Cambia l&#39;operatore in **Equal**, quindi scegli *in corso*.
 
 1. Segui i passaggi seguenti per configurare la sezione **Impostazioni colonna di espansione**:

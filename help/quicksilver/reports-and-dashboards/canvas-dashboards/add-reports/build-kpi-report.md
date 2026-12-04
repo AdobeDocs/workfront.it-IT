@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1318'
-ht-degree: 10%
+source-wordcount: '1425'
+ht-degree: 9%
 ---
 # Generare un rapporto KPI in una dashboard dell’area di lavoro
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -117,7 +119,7 @@ Sono disponibili molte opzioni di configurazione per la creazione di un rapporto
 
    1. Nel pannello a sinistra, fai clic sull&#39;icona **Genera KPI** ![Genera KPI](assets/build-kpi-icon.png).
 
-   1. Fare clic su **Seleziona campo** e quindi specificare il campo che si desidera aggiungere al report.
+   1. Fare clic su **Campo Select** e quindi specificare il campo che si desidera aggiungere al report.
 
    1. Nell&#39;elenco a discesa **Tipo di aggregazione** selezionare la modalità di rollup dei dati per produrre l&#39;output KPI. Le opzioni in questo campo variano a seconda del tipo di campo selezionato nel passaggio precedente.
 
@@ -132,6 +134,12 @@ Sono disponibili molte opzioni di configurazione per la creazione di un rapporto
    1. (Facoltativo) Per aggiornare una delle configurazioni di colonna esistenti, seleziona la colonna da aggiornare nella sezione **Colonne correnti** e quindi aggiorna le informazioni desiderate (ad esempio etichetta, stato del collegamento e regole di formattazione).
 
    1. Fare clic su **Aggiungi colonna** e quindi selezionare il campo che si desidera visualizzare come colonna nella tabella. Ripetere questo processo per ogni colonna che si desidera aggiungere.
+
+   1. <span class="preview">Configurare le opzioni di ordinamento predefinite:</span>
+
+      1. <span class="preview">Per abilitare l&#39;ordinamento per una colonna, nella scheda **Colonne** fare clic sull&#39;icona **Ordina** ![Ordina](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Per impostare l&#39;ordinamento crescente o decrescente come predefinito, fare clic sulla scheda **Ordinamento** nella parte superiore della pagina, quindi fare clic sull&#39;icona di ordinamento **Ascendente** ![Ascendente](assets/ascending-icon.png) o **Decrescente** ![Decrescente](assets/descending-icon.png) accanto alla colonna desiderata. L&#39;anteprima della tabella viene aggiornata in base al nuovo ordinamento.</span>
+      1. <span class="preview">Per rimuovere la possibilità di ordinare in base a una colonna, fare clic sulla scheda **Ordina** nella parte superiore della pagina, quindi fare clic sull&#39;icona **Elimina** ![Crescente](assets/delete.png) accanto alla colonna desiderata. L&#39;anteprima della tabella viene aggiornata in base al nuovo ordinamento.</span>
 
 1. Nel pannello a sinistra, fai clic sull&#39;icona **Impostazioni gruppo di espansione** ![Icona gruppo di espansione](assets/drilldown-group-icon.png), quindi aggiungi i raggruppamenti per la tabella di espansione.
 
@@ -166,11 +174,11 @@ Per ulteriori informazioni sugli esempi di report KPI, vedere [Creare un dashboa
 
    1. Nel pannello a sinistra, fai clic sull&#39;icona **Genera KPI** ![Genera KPI](assets/build-kpi-icon.png).
 
-   1. Fare clic su **Seleziona campo**.
+   1. Fare clic su **Campo Select**.
 
    1. Individua e seleziona la cartella **Approvazione documento**.
 
-   1. Seleziona **Stato**.
+   1. Select **Stato**.
 
    1. Nel menu a discesa **Tipo di aggregazione**, selezionare **Conteggio**.
 
@@ -178,7 +186,7 @@ Per ulteriori informazioni sugli esempi di report KPI, vedere [Creare un dashboa
 
    1. Nel pannello a sinistra, fai clic sull&#39;icona **Filtro** ![Filtro](assets/filter-icon.png).
 
-   1. Selezionare **Modifica filtro**.
+   1. **Modifica filtro** di Select.
 
    1. Fai clic su **Aggiungi condizione**.
 
