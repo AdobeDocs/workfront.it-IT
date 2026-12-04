@@ -26,10 +26,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9405aecd5043a8e626e5999461c28f08f81ae249
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 11%
+source-wordcount: '651'
+ht-degree: 10%
 ---
 # Creare una bozza per un documento
 
@@ -88,7 +88,8 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
    >[!TIP]
    >
-   >Puoi abilitare l&#39;impostazione **Genera automaticamente bozze durante il caricamento dei documenti** nel tuo profilo utente per automatizzare questo processo. Per ulteriori informazioni, vedere [Configurare le impostazioni personali](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md).
+   >Puoi abilitare l&#39;impostazione **Genera automaticamente bozze durante il caricamento dei documenti** nel tuo profilo utente per automatizzare questo processo. Per ulteriori informazioni, vedere [Configurare le impostazioni personali](../../../workfront-basics/manage-your-account-and-profile/configuring-your-user-profile/configure-my-settings.md). <br>
+   >Questa impostazione non funziona se il documento viene caricato in una cartella collegata ad Adobe Experience Manager Assets. Per ulteriori informazioni, consulta [Verifica di una risorsa collegata per Experience Manager Assets o Assets Essentials](/help/quicksilver/documents/adobe-workfront-for-experience-manager-assets-essentials/proof-linked-asset-aem.md).
 
 1. Nella pagina **Nuova bozza** visualizzata è possibile:
 
@@ -99,7 +100,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 1. Vai al progetto, all’attività o al problema in cui desideri creare una nuova versione di una bozza esistente.
 1. Fare clic sulla scheda **Documenti**.
-1. Selezionare il documento in cui si desidera aggiungere una nuova versione.
+1. Select il documento in cui si desidera aggiungere una nuova versione.
 1. Fai clic su **Aggiungi nuovo** > **Versione** > **Bozza**.
 1. Nella pagina **Nuova versione bozza** visualizzata è possibile:
 
