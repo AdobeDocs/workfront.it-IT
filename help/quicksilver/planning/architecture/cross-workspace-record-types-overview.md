@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '2078'
 ht-degree: 0%
@@ -194,6 +194,10 @@ Il tipo di record configurato come globale presenta le seguenti proprietà:
   * Creare e gestire le regole di business
 
     Le regole business aggiunte a un tipo di record nell&#39;area di lavoro secondaria si applicano solo ai record in questa area di lavoro.
+
+  </div>
+
+  <div class="preview">
 
   * Aggiungi nuovi campi
 

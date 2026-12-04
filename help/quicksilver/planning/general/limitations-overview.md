@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: f8667931-f646-4dd3-af2a-b9d0cb8098ad
     internal-label: Taxonomy
-source-git-commit: fa658b5cb085e16da5c92763a0b5d5dcc778ea13
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '653'
+source-wordcount: '652'
 ht-degree: 4%
 ---
 <!--keep the 30 connection limit in yellow till Jan 2026-->
@@ -80,7 +80,7 @@ Nella tabella seguente vengono illustrati i limiti per il numero di oggetti che 
 | <span class="preview">Numero di campi di ricerca di testo lungo per tipo di record</span> | 5 |
 | <span class="preview">Numero di caratteri nel valore di una singola cella di un campo di ricerca a testo lungo (nella vista tabella)</span> | 50.000 caratteri |
 | <span class="preview">Numero di aree di lavoro in cui è possibile importare un tipo di record globale in </span> | 100 |
-| <span class="preview">Numero di campi che un tipo di record globale può avere </span> | <span class="preview">500 nell&#39;area di lavoro originale principale <br> 100 campi locali in tutte le altre aree di lavoro secondarie</span> |
+| <span class="preview">Numero di campi che un tipo di record globale può avere </span> | <span class="preview">500 nell&#39;area di lavoro originale principale <br> 100 campi locali in un&#39;area di lavoro secondaria</span> |
 
 
 

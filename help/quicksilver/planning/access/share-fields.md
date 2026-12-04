@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '1654'
+source-wordcount: '1551'
 ht-degree: 2%
 ---
 
@@ -135,12 +135,7 @@ Per ulteriori informazioni sui requisiti di accesso a Workfront, vedere [Requisi
 
 * Prima di poter accedere a un campo di tipo valuta, è possibile richiedere agli utenti l&#39;accesso ai dati finanziari nel proprio livello di accesso.
 
-  Di seguito è riportato un elenco dei requisiti di accesso ai dati finanziari e delle autorizzazioni che verranno ricevuti sul campo:
-
-  * **Non sono richieste autorizzazioni**: per accedere al campo non sarà necessario alcun accesso ai dati finanziari.
-  * **Generale**: se dispongono dell&#39;accesso **Visualizza contabilità generale**, possono visualizzare il campo; se dispongono di **Modifica contabilità generale**, possono modificare i valori dei campi.
-  * **Fatturazione**: se dispongono dell&#39;accesso **Visualizza tariffe di fatturazione**, possono visualizzare il campo; se dispongono di **Modifica tariffe di fatturazione**, possono modificare i valori dei campi.
-  * **Costo**: se dispongono dell&#39;accesso **Visualizza tariffe**, possono visualizzare il campo; se dispongono di **Modifica tariffe**, possono modificare i valori dei campi.
+  Per informazioni, vedere la sezione &quot;Valuta&quot; nell&#39;articolo [Crea campi](/help/quicksilver/planning/fields/create-fields.md).
 
   >[!NOTE]
   >

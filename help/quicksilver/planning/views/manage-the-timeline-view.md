@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 57c4c4bfe458a186975bed0ef048e4001ee54f83
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
 source-wordcount: '5209'
 ht-degree: 2%
@@ -689,8 +689,12 @@ Aggiornate le impostazioni della vista timeline per indicare cosa e come vengono
 
 1. <span class="preview">(Condizionale e facoltativo) Se si è un amministratore di sistema, fare clic su una delle opzioni seguenti per accedere all&#39;area Configurazione e configurare eventi o calendari festivi:</span>
 
-   * <span class="preview">**Modifica calendari eventi**</span>
-   * <span class="preview">**Modifica calendari festivi**</span>
+   <div class="preview">
+
+   * **Modifica calendari eventi**
+   * **Modifica calendari festivi**
+
+   </div>
 
    Per informazioni, vedere [Configurare i trimestri personalizzati per Adobe Workfront Planning](/help/quicksilver/planning/architecture/configure-dates-and-events-for-planning.md).
 

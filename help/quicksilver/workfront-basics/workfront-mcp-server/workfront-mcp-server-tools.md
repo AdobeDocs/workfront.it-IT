@@ -11,9 +11,9 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 11925c0d9486b2714e0e33b99866fcdd45a536c3
+source-git-commit: b0fe98167b8547ff05fc964e5d21593560b6e7bd
 workflow-type: tm+mt
-source-wordcount: '3776'
+source-wordcount: '3755'
 ht-degree: 3%
 ---
 
@@ -252,24 +252,22 @@ Fabbisogno prodotto: Workfront Planning
 
 <div class="preview">
 
-### Calendario di pianificazione
-
-Gli strumenti fanno riferimento alle festività regionali e agli eventi personalizzati di Planning nella sezione Date e ore di Configurazione.
+### Calendari di date e ore per la pianificazione di festività regionali ed eventi personalizzati
 
 | Titolo | Nome strumento | Funzionamento | Azione |
 | ------- | ----------- | -------------- | -------- |
-| Elenco calendari | planning_get_calendar_list | Restituisce l&#39;elenco dei calendari. | Leggi |
-| Trovare i paesi con un calendario festivo | planning_get_Holiday_countries | Restituisce i paesi disponibili per i calendari festivi. | Leggi |
-| Anteprima festività | planning_preview_idays | Visualizza in anteprima le festività prima che vengano aggiunte a un calendario. | Leggi |
-| Trova festività | planning_get_calendar_Holiday | Restituisce le festività in un calendario. | Leggi |
-| Trova sequenza temporale calendario | planning_get_calendar_timeline | Restituisce la sequenza temporale di un calendario. | Leggi |
-| Cerca eventi calendario | planning_search_calendar_events | Cerca gli eventi in un calendario. | Leggi |
-| Creare un calendario | planning_create_calendar | Crea un calendario. | Scrittura |
-| Aggiornare un calendario | planning_update_calendar | Aggiorna un calendario. | Scrittura |
-| Eliminare un calendario | planning_delete_calendar | Elimina un calendario. | Scrittura |
-| Creare eventi calendario | planning_create_calendar_events | Crea uno o più eventi calendario. | Scrittura |
-| Aggiornare gli eventi calendario | planning_update_calendar_event | Aggiorna un evento calendario. | Scrittura |
-| Elimina eventi calendario | planning_delete_calendar_events | Elimina uno o più eventi di calendario. | Scrittura |
+| Elenco calendari | `planning_get_calendar_list` | Restituisce l&#39;elenco dei calendari. | Leggi |
+| Trovare i paesi con un calendario festivo | `planning_get_holiday_countries` | Restituisce i paesi disponibili per i calendari festivi. | Leggi |
+| Anteprima festività | `planning_preview_holidays` | Visualizza in anteprima le festività prima che vengano aggiunte a un calendario. | Leggi |
+| Trova festività | `planning_get_calendar_holidays` | Restituisce le festività in un calendario. | Leggi |
+| Trova sequenza temporale calendario | `planning_get_calendar_timeline` | Restituisce la sequenza temporale di un calendario. | Leggi |
+| Cerca eventi calendario | `planning_search_calendar_events` | Cerca gli eventi in un calendario. | Leggi |
+| Creare un calendario | `planning_create_calendar` | Crea un calendario. | Scrittura |
+| Aggiornare un calendario | `planning_update_calendar` | Aggiorna un calendario. | Scrittura |
+| Eliminare un calendario | `planning_delete_calendar` | Elimina un calendario. | Scrittura |
+| Creare eventi calendario | `planning_create_calendar_events` | Crea uno o più eventi calendario. | Scrittura |
+| Aggiornare gli eventi calendario | `planning_update_calendar_event` | Aggiorna un evento calendario. | Scrittura |
+| Elimina eventi calendario | `planning_delete_calendar_events` | Elimina uno o più eventi di calendario. | Scrittura |
 
 </div>
 

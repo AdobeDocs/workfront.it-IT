@@ -5,9 +5,9 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a7d78f5d4d248a7335e9ae53e72c42b5eb2a9f0
+source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
 workflow-type: tm+mt
-source-wordcount: '2682'
+source-wordcount: '2723'
 ht-degree: 9%
 ---
 
@@ -211,8 +211,8 @@ I miglioramenti in questa pagina sono disponibili nell’ambiente di anteprima. 
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Pianificazione di calendari ed eventi della sequenza temporale ora disponibili tramite il server Workfront MCP</a></p>
-                <p>È ora possibile creare e gestire calendari, festività ed eventi personalizzati di Workfront Planning utilizzando gli strumenti di calendario di Planning nel server MCP di Workfront.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Nuova pagina Aggiungi collaboratore per i collaboratori IA</a></p>
+                <p>Quando si aggiunge un collaboratore AI, la nuova pagina Aggiungi collaboratore organizza i collaboratori personalizzati, nativi di Adobe e pronti all’uso e aggiunge un’area Triggers.</p>
             </td>
             <td><p>3 dicembre 2026</p></td>
             <td><p>17 dicembre 2026</p></td>
@@ -220,8 +220,17 @@ I miglioramenti in questa pagina sono disponibili nell’ambiente di anteprima. 
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configurare il collaboratore AI precompilato dello specialista di produzione</a></p>
-                <p>Gli amministratori possono ora configurare lo specialista della produzione, un collaboratore AI predefinito, come agente di lavoro che produce immagini in tutte le dimensioni necessarie.</p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Nuovi collaboratori di IA pregenerati pronti all’uso</a></p>
+                <p>Dalla pagina Aggiungi collaboratore è ora possibile attivare i collaboratori AI pregenerati di Gestione metadati, Specialista produzione, Confronto versioni e Context Summarizer.</p>
+            </td>
+            <td><p>3 dicembre 2026</p></td>
+            <td><p>17 dicembre 2026</p></td>
+            <td><p>21 gennaio 2027</p></td>
+        </tr>
+        <tr>
+            <td>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Pianificazione di calendari ed eventi della sequenza temporale ora disponibili tramite il server Workfront MCP</a></p>
+                <p>È ora possibile creare e gestire calendari, festività ed eventi personalizzati di Workfront Planning utilizzando gli strumenti di calendario di Planning nel server MCP di Workfront.</p>
             </td>
             <td><p>3 dicembre 2026</p></td>
             <td><p>17 dicembre 2026</p></td>
