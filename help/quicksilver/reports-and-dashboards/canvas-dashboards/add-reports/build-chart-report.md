@@ -23,12 +23,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '1831'
+source-wordcount: '1957'
 ht-degree: 7%
 ---
 # Generare un rapporto del grafico in una dashboard dell’area di lavoro
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -139,7 +141,7 @@ Sono disponibili molte opzioni di configurazione per la creazione di un rapporto
 1. (Facoltativo) Attiva **Nascondi asse**.
 1. (Facoltativo) Immettere un **valore riga di riferimento** per impostare una destinazione o una soglia nel grafico.
 1. Scegliere un tipo di **riga** dal menu a discesa.
-1. Seleziona il pulsante **Aggiorna campo** sotto la seconda sezione, quindi individua e seleziona il secondo campo da visualizzare nel grafico.
+1. Select il pulsante **Aggiorna campo** sotto la seconda sezione, quindi individuare e selezionare il secondo campo che si desidera visualizzare nel grafico.
 
 
 ### Grafico a torta
@@ -188,13 +190,21 @@ Segui i passaggi seguenti per configurare la sezione **Impostazioni colonna di e
 
 1. Fare clic su **Aggiungi colonna** e quindi selezionare il campo che si desidera visualizzare come colonna nella tabella. Ripetere questo processo per ogni colonna che si desidera aggiungere.
 
+1. <span class="preview">Configurare le opzioni di ordinamento predefinite:</span>
+
+   1. <span class="preview">Per abilitare l&#39;ordinamento per una colonna, nella scheda **Colonne** fare clic sull&#39;icona **Ordina** ![Ordina](assets/add-sort-icon.png).</span>
+   1. <span class="preview">Per impostare l&#39;ordinamento crescente o decrescente come predefinito, fare clic sulla scheda **Ordinamento** nella parte superiore della pagina, quindi fare clic sull&#39;icona di ordinamento **Ascendente** ![Ascendente](assets/ascending-icon.png) o **Decrescente** ![Decrescente](assets/descending-icon.png) accanto alla colonna desiderata. L&#39;anteprima della tabella viene aggiornata in base al nuovo ordinamento.</span>
+   1. <span class="preview">Per rimuovere la possibilità di ordinare in base a una colonna, fare clic sulla scheda **Ordina** nella parte superiore della pagina, quindi fare clic sull&#39;icona **Elimina** ![Crescente](assets/delete.png) accanto alla colonna desiderata. L&#39;anteprima della tabella viene aggiornata in base al nuovo ordinamento.</span>
+
 ### Impostazioni del gruppo di espansione
 
-Nel pannello a sinistra, fai clic sull&#39;icona **Impostazioni gruppo di espansione** ![Impostazioni gruppo](assets/drilldown-group-icon.png), quindi aggiungi i raggruppamenti per la tabella di espansione.
+1. Nel pannello a sinistra, fai clic sull&#39;icona **Impostazioni gruppo di espansione** ![Impostazioni gruppo](assets/drilldown-group-icon.png), quindi aggiungi i raggruppamenti per la tabella di espansione.
 
-Per ulteriori informazioni, vedere [Configurare i raggruppamenti di espansione nei report grafico e KPI](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) in [Raggruppare i dati dei report in un dashboard Canvas](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+1. <span class="preview">(Facoltativo) Per raggruppare un campo data in base a un periodo di tempo specifico, fare clic su **Raggruppa per** e selezionare l&#39;opzione desiderata.</span>
 
-Fai clic su **Salva** per creare il report e aggiungerlo al dashboard.
+   Per ulteriori informazioni, vedere [Configurare i raggruppamenti di espansione nei report grafico e KPI](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md#configure-drilldown-groupings-in-chart-and-kpi-reports) in [Raggruppare i dati dei report in un dashboard Canvas](/help/quicksilver/reports-and-dashboards/canvas-dashboards/manage-reports/group-report-data.md).
+
+1. Fai clic su **Salva** per creare il report e aggiungerlo al dashboard.
 
 ## Creare un esempio di rapporto di grafico
 
@@ -226,11 +236,11 @@ In questa sezione verranno descritti i passaggi necessari per creare un istogram
 
    1. Nel menu a discesa **Tipo colonna**, selezionare **Semplice**.
 
-   1. Seleziona il pulsante **Aggiorna campo** nella sezione **Asse inferiore (X)**, quindi individua e seleziona il campo **Attività** > **Progetto** > **Proprietario** > **Nome**.
+   1. Select il pulsante **Aggiorna campo** sotto la sezione **Asse inferiore (X)**, quindi individua e seleziona il campo **Attività** > **Progetto** > **Proprietario** > **Nome**.
 
       ![Aggiorna campo](assets/bottom-x-axis.png)
 
-   1. Fai clic sul pulsante **Seleziona campo** sotto la sezione **Asse sinistro (Y)**, quindi individua e seleziona il campo **Attività** > **Nome**.
+   1. Fai clic sul pulsante **Campo Select** sotto la sezione **Asse sinistro (Y)**, quindi individua e seleziona il campo **Attività** > **Nome**.
 
    1. Nel menu a discesa **Tipo di aggregazione**, selezionare **Conteggio**.
 
@@ -240,19 +250,19 @@ In questa sezione verranno descritti i passaggi necessari per creare un istogram
 
    1. Nel pannello a sinistra, fai clic sull&#39;icona **Filtro**.
 
-   1. Selezionare **Modifica filtro**.
+   1. **Modifica filtro** di Select.
 
    1. Fai clic su **Aggiungi condizione**.
 
    1. Fare clic nell&#39;area delle condizioni vuota, quindi selezionare **Scegli campo**.
 
-   1. Selezionare il campo **Percentuale completata**.
+   1. Select il campo **Percentuale completata**.
 
    1. Nel menu a discesa **Operatori**, seleziona **Minore di**, quindi immetti *100* nel campo valutatore.
 
    1. Fai clic su **Aggiungi condizione**, quindi su **Scegli campo**.
 
-   1. Seleziona il campo **Data di completamento pianificata**.
+   1. Select il campo **Data di completamento pianificata**.
 
    1. Nel menu a discesa **Operatori**, seleziona **Minore di**.
 

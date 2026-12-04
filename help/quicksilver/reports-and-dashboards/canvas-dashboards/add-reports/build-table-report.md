@@ -26,12 +26,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 94d3b68729b0fec6c53a30a478a9177f5f813a3e
 workflow-type: tm+mt
-source-wordcount: '1179'
-ht-degree: 12%
+source-wordcount: '1290'
+ht-degree: 11%
 ---
 # Generare un rapporto della tabella in una dashboard dell’area di lavoro
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -113,13 +115,18 @@ Sono disponibili molte opzioni di configurazione per la creazione di un rapporto
 
 1. Segui i passaggi seguenti per configurare la sezione **Tabella di compilazione**:
 
-   1. Nel pannello a sinistra, fai clic sull&#39;icona **Colonne tabella** ![Icona Genera tabella](assets/drilldown-column.png).
+1. Nel pannello a sinistra, fai clic sull&#39;icona **Colonne tabella** ![Icona Genera tabella](assets/drilldown-column.png).
 
-   1. Fare clic su **Aggiungi colonna** e quindi selezionare il campo che si desidera visualizzare come colonna nella tabella. La colonna viene visualizzata nella sezione di anteprima a destra.
+   1. Aggiungi o rimuovi colonne:
 
+      1. Fare clic su **Aggiungi colonna** e quindi selezionare il campo che si desidera visualizzare come colonna nella tabella. La colonna viene visualizzata nella sezione di anteprima a destra.
+      1. Ripetere il passaggio precedente per ogni colonna da aggiungere.
 
+   1. <span class="preview">Configurare le opzioni di ordinamento predefinite:</span>
 
-   1. Ripetere il passaggio precedente per ogni colonna da aggiungere.
+      1. <span class="preview">Per abilitare l&#39;ordinamento per una colonna, nella scheda **Colonne** fare clic sull&#39;icona **Ordina** ![Ordina](assets/add-sort-icon.png).</span>
+      1. <span class="preview">Per impostare l&#39;ordinamento crescente o decrescente come predefinito, fare clic sulla scheda **Ordinamento** nella parte superiore della pagina, quindi fare clic sull&#39;icona di ordinamento **Ascendente** ![Ascendente](assets/ascending-icon.png) o **Decrescente** ![Decrescente](assets/descending-icon.png) accanto alla colonna desiderata. L&#39;anteprima della tabella viene aggiornata in base al nuovo ordinamento.</span>
+      1. <span class="preview">Per rimuovere la possibilità di ordinare in base a una colonna, fare clic sulla scheda **Ordina** nella parte superiore della pagina, quindi fare clic sull&#39;icona **Elimina** ![Crescente](assets/delete.png) accanto alla colonna desiderata. L&#39;anteprima della tabella viene aggiornata in base al nuovo ordinamento.</span>
 
 1. Nel pannello a sinistra, fai clic sull&#39;icona **Filtro** ![Filtro](assets/filter-icon.png), quindi configura le condizioni che determinano quali dati visualizzare.
 
@@ -200,7 +207,7 @@ Per ulteriori informazioni sugli esempi di report di tabella, vedere [Creare un 
    1. Nel pannello a sinistra, fai clic sull&#39;icona **Filtro** ![scheda filtro](assets/filter-tab.png).
    1. Fai clic su **Modifica filtro**, quindi su **Aggiungi condizione**.
    1. Fai clic sul filtro delle condizioni vuoto, quindi fai clic su **Scegli un campo**.
-   1. Seleziona **Stato**.
+   1. Select **Stato**.
    1. Cambia l&#39;operatore in **Equal**, quindi digita _in attesa di approvazione_ nella casella di testo.
       ![esempio di filtro della tabella di approvazione in sospeso](assets/pending-approval-table-filter.png)
    1. (Facoltativo) Aggiungi altri filtri come descritto nella sezione **Filtri opzionali** di seguito.

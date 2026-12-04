@@ -21,12 +21,14 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: f619f55cb5df1c0aabbf9bc9137b506e39882e1d
+source-git-commit: 67b9e51f20f9f585ff259c68977b45d4bb1e1305
 workflow-type: tm+mt
-source-wordcount: '455'
-ht-degree: 9%
+source-wordcount: '493'
+ht-degree: 8%
 ---
 # Raggruppare i dati dei rapporti in un dashboard Area di lavoro
+
+{{highlighted-preview}}
 
 >[!IMPORTANT]
 >
@@ -88,6 +90,8 @@ In un rapporto di tabella, il raggruppamento organizza le righe del rapporto ste
 
 1. Fai clic su **Aggiungi raggruppamento**, quindi seleziona il campo in base al quale desideri eseguire il raggruppamento. Il raggruppamento viene visualizzato nell’anteprima a destra.
 
+1. <span class="preview">(Facoltativo) Per raggruppare un campo data in base a un periodo di tempo specifico, fare clic su **Raggruppa per** e selezionare l&#39;opzione desiderata.</span>
+
 1. (Facoltativo) Ripeti per aggiungere altri raggruppamenti.
 
 ## Configurare i raggruppamenti di espansione nei rapporti grafico e KPI
@@ -97,6 +101,8 @@ Nei rapporti con grafici e KPI non puoi raggruppare la visualizzazione principal
 1. Nella finestra di dialogo **Configura**, fai clic sull&#39;icona **Impostazioni gruppo di espansione** nel pannello a sinistra.
 
 1. Fai clic su **Aggiungi raggruppamento**, quindi seleziona il campo in base al quale raggruppare la tabella di espansione.
+
+1. <span class="preview">(Facoltativo) Per raggruppare un campo data in base a un periodo di tempo specifico, fare clic su **Raggruppa per** e selezionare l&#39;opzione desiderata.</span>
 
 ## Configurare i segmenti in un rapporto di tabella pivot
 
