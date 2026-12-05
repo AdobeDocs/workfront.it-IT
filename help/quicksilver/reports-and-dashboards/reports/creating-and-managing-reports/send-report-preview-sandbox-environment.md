@@ -25,10 +25,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 53a9b4426d38c1fb512933f2f027d3258735d88c
 workflow-type: tm+mt
-source-wordcount: '617'
-ht-degree: 9%
+source-wordcount: '520'
+ht-degree: 11%
 ---
 # Inviare un rapporto nell’ambiente sandbox di anteprima
 
@@ -88,22 +88,13 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 
 ## Pianificare i rapporti nell’ambiente di anteprima
 
-* [Pianificare i rapporti nell’ambiente di anteprima](#schedule-reports-in-the-preview-environment)
-
-### Pianificare i rapporti nell’ambiente di anteprima
-
-Il fatto che un report consegnato venga prodotto o meno nell&#39;ambiente di anteprima dipende dal fatto che **Ricevi e-mail da questo ambiente di test** sia abilitato o meno.
-
-Per informazioni sull&#39;abilitazione delle e-mail dall&#39;ambiente Sandbox, vedere [Abilitare la consegna di e-mail dall&#39;ambiente Sandbox di anteprima](../../../workfront-basics/using-notifications/enable-delivery-emails-from-preview-sandbox-environment.md).
-
-![Ricevi e-mail dall&#39;opzione sandbox](assets/receive-emails-from-sandbox-setting-edit-350x223.png)
 
 La pianificazione dei rapporti da consegnare nell’ambiente di anteprima è identica alla pianificazione dei rapporti nell’ambiente di produzione. Per informazioni sulla pianificazione di un report per la consegna, vedere [Panoramica sulla consegna del report](../../../reports-and-dashboards/reports/creating-and-managing-reports/set-up-report-deliveries.md).
 
-Quando pianifichi un rapporto da consegnare nell’ambiente di anteprima, si verificano i seguenti scenari:
+>[!IMPORTANT]
+>
+>Quando pianifichi un rapporto da consegnare nell’ambiente di anteprima, il sistema non invia un’e-mail all’utente che riceve il rapporto e non viene prodotto alcun file, anche se l’impostazione Ricevi e-mail da questo ambiente di test è abilitata.
 
-* Quando **Ricevi e-mail da questo ambiente di test** è disabilitato per l&#39;utente che riceve il report, non viene prodotto alcun file durante la pianificazione del report per la consegna.
-* Quando **Ricevi e-mail da questo ambiente di test** è abilitato per l&#39;utente che riceve il report, il file prodotto durante la pianificazione del report per la consegna viene aggiunto alla scheda Documenti dell&#39;utente.
 
 ## Pianificazione dei rapporti nell’ambiente Sandbox di aggiornamento personalizzato
 
