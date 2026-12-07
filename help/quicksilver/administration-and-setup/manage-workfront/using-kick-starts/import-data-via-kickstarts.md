@@ -331,8 +331,8 @@ Ciascuna riga del foglio corrisponde a un oggetto univoco.
 
 1. Aggiungi informazioni nella colonna **isNew**:
 
-   * Se l’oggetto che stai importando è nuovo, digita **TRUE** per importare i dati nella riga. Questo valore fa distinzione tra maiuscole e minuscole e deve essere sempre in lettere maiuscole
-   * Se l’oggetto è già in Workfront, digita **FALSE** nella colonna **isNew** per ignorare la riga. Questo valore fa distinzione tra maiuscole e minuscole e deve essere sempre in lettere maiuscole
+   * Se l’oggetto che stai importando è nuovo, digita **TRUE** per importare i dati nella riga. Questo valore è soggetto a distinzione maiuscole/minuscole e deve essere sempre in lettere maiuscole
+   * Se l’oggetto è già in Workfront, digita **FALSE** nella colonna **isNew** per ignorare la riga. Questo valore è soggetto a distinzione maiuscole/minuscole e deve essere sempre in lettere maiuscole
 
      * I record già esistenti in Workfront non vengono aggiornati.
      * Se hai scaricato un modello con dati da Workfront, gli oggetti esistenti sono già contrassegnati con **FALSE**.

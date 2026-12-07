@@ -128,8 +128,8 @@ Puoi anche designare la proprietà del modello prima di installare la blueprint.
     </tr>
    </table>
 
-1. Seleziona se il modello deve essere installato come attivo o inattivo.
-1. Seleziona se desideri utilizzare le preferenze definite per i nuovi problemi, se le preferenze sono disponibili.
+1. Select indica se il modello è installato come attivo o inattivo.
+1. Select se desideri utilizzare le preferenze definite per i nuovi problemi, se sono disponibili preferenze.
 
    Fai clic su **[!UICONTROL Visualizza preferenze problema]** per esaminare le preferenze specifiche che verranno installate con la blueprint. I progetti creati dal modello importato utilizzano queste preferenze per i nuovi problemi aggiunti nella sezione [!UICONTROL Problemi].
 
@@ -287,8 +287,8 @@ La blueprint esegue una ricerca in base al nome del gruppo per vedere se alcuni 
 1. Se un gruppo non esiste, è possibile:
 
    1. Modificare il nome del gruppo suggerito digitandolo nella casella di testo.
-   1. Seleziona **[!UICONTROL Gruppo di rimappatura]** e scegli [!UICONTROL Sostituisci con gruppo esistente], quindi cerca e seleziona un gruppo nella casella di selezione.
-   1. Seleziona **[!UICONTROL Gruppo di rimappatura]** e scegli **[!UICONTROL Inserisci in un gruppo esistente]**, quindi cerca e seleziona un gruppo nella casella di selezione. Questa opzione crea un nuovo sottogruppo nel gruppo esistente.
+   1. Select **[!UICONTROL Rimappi gruppo]** e scegli [!UICONTROL Sostituisci con gruppo esistente], quindi cerca e seleziona un gruppo nella casella di selezione.
+   1. Select **[!UICONTROL Rimappi gruppo]** e scegli **[!UICONTROL Inserisci in un gruppo esistente]**, quindi cerca e seleziona un gruppo nella casella di selezione. Questa opzione crea un nuovo sottogruppo nel gruppo esistente.
 
 >[!NOTE]
 >

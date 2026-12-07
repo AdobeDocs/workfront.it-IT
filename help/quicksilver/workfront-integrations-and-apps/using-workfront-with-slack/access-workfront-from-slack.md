@@ -134,7 +134,7 @@ Per accedere a [!DNL Workfront] da [!DNL Slack]:
 
    `/wf help`
 
-1. Selezionare uno dei seguenti comandi:
+1. Select dai seguenti comandi:
 
    * `/wf home`
 

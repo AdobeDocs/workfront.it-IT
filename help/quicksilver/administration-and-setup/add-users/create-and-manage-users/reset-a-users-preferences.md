@@ -130,9 +130,9 @@ Quando si reimpostano le preferenze utente, alcune vengono ripristinate ai valor
 
 {{step-1-to-setup}}
 
-1. Selezionare **Accedi Come**.
+1. Select **Accedi Come**.
 1. Inizia a digitare il nome dell’utente di cui desideri reimpostare le preferenze, quindi fai clic sul nome quando viene visualizzato nell’elenco a discesa.
-1. Seleziona **Accedi**.
+1. Select **Accesso**.
 1. Nel campo URL nella parte superiore del browser Web, aggiungi `/resetUser` dopo `workfront`.
 
    >[!NOTE]

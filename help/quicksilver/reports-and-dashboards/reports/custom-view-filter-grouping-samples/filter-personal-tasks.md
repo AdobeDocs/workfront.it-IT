@@ -83,7 +83,7 @@ Per creare questo filtro:
 1. Consente di passare a un elenco di attività o a un report di attività.
 1. Dal menu a discesa **Filtro**, fare clic su **Nuovo filtro**.
 1. (Condizionale) Fai clic su **Aggiungi una regola di filtro** per accedere al filtro da un report oppure inizia a selezionare i criteri di filtro nel primo campo, se accedi al filtro da un elenco.
-1. (Condizionale) Seleziona i seguenti criteri di filtro:
+1. (Condizionale) Select i seguenti criteri di filtro:
 
    * Da un filtro elenco: **Attività** > **Personali** **È true**
    * Da un filtro report: **Attività** > **Personali** > **Uguali (distinzione maiuscole/minuscole)** > **Vero**.
