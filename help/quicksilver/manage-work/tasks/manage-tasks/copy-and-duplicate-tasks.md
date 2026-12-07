@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1756
+source-wordcount: '1781'
 ht-degree: 3%
-
 ---
-
 # Copiare e duplicare le attività
 
 È possibile copiare un&#39;attività da un progetto a un altro oppure duplicarla all&#39;interno dello stesso progetto.
@@ -119,13 +117,13 @@ Quando copi un’attività, tieni presente quanto segue:
 * Quando si copia un&#39;attività da un progetto a un altro, le date dell&#39;attività potrebbero essere ricalcolate. Il ricalcolo terrà conto della pianificazione utilizzata dal nuovo progetto e delle informazioni di Schedule From del progetto.
 * I moduli personalizzati vengono copiati con l’attività. Le informazioni contenute nei campi personalizzati vengono trasferite alle attività copiate solo quando si seleziona di copiare i dati personalizzati durante la copia dell&#39;attività.
 * È possibile scegliere di copiare alcuni elementi associati all&#39;attività nell&#39;attività copiata durante il processo di copia. Tuttavia, per impostazione predefinita, i seguenti oggetti non vengono trasferiti all&#39;attività copiata:
-   * Problemi
-   * Ore registrate
-   * Commenti utente <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
+  * Problemi
+  * Ore registrate
+  * Commenti utente <!--not sure about this, enable only if requested by users and verified by Product: System activity comments transfer to the new task if they relate to information that you specifically select to be copied. For example, if you select to copy Expenses to the new task, system comments that identify adding expenses to the task will transfer to the copied task. -->
 * Gli elementi seguenti vengono spostati nell&#39;attività copiata per impostazione predefinita:
 
-   * Le attività cardine vengono trasferite all&#39;attività copiata e rimosse dall&#39;attività originale.
-   * Le sottoattività vengono trasferite alla nuova attività.
+  * Le attività cardine vengono trasferite all&#39;attività copiata e rimosse dall&#39;attività originale.
+  * Le sottoattività vengono trasferite alla nuova attività.
 
 * È possibile copiare un&#39;attività alla volta oppure più attività contemporaneamente quando si modificano le attività in un elenco.
 
@@ -150,7 +148,7 @@ Quando copi un’attività, tieni presente quanto segue:
    >
    >È possibile copiare le attività in un elenco solo quando si salvano automaticamente le modifiche. Per informazioni sul salvataggio delle opzioni durante la modifica delle attività, vedere [Modificare le attività in un elenco](../../../manage-work/tasks/manage-tasks/edit-tasks-in-a-list.md).
 
-1. Selezionare l&#39;attività o le attività che si desidera copiare ed effettuare una delle seguenti operazioni:
+1. Select l&#39;attività o le attività che si desidera copiare ed eseguire una delle operazioni seguenti:
 
    * Fai clic sul **menu Altro** nella parte superiore dell&#39;elenco delle attività, quindi fai clic su **Copia in**.
    * Fare clic con il pulsante destro del mouse sulle attività selezionate, quindi scegliere **Copia in**.
@@ -184,7 +182,7 @@ Oltre a copiare le attività in un elenco di attività, è possibile copiare un&
    >
    >![Copia l&#39;attività in una casella di più attività](assets/copy-task-multiple-tasks-box-with-list-of-task-names-nwe-350x130.png)
 
-1. Digitare il nome del **progetto di destinazione** in cui si desidera copiare l&#39;attività nel campo **Seleziona progetto di destinazione**.
+1. Digitare il nome del **progetto di destinazione** in cui si desidera copiare l&#39;attività nel campo **progetto di destinazione Select**.
 
    >[!TIP]
    >
@@ -207,7 +205,7 @@ Oltre a copiare le attività in un elenco di attività, è possibile copiare un&
 
    >[!TIP]
    >
-   >Selezionando e deselezionando **Seleziona tutto**, vengono deselezionate tutte le opzioni.
+   >Se si seleziona e si deseleziona **Select all**, verranno deselezionate tutte le opzioni.
 
    Deseleziona le seguenti opzioni per non trasferirle all’attività copiata. La tabella seguente descrive cosa accade quando le opzioni vengono deselezionate:
 
@@ -262,22 +260,22 @@ Oltre a copiare le attività in un elenco di attività, è possibile copiare un&
     </tbody> 
    </table>
 
-1. (Facoltativo) Fai clic su **Seleziona elemento principale** nel pannello a sinistra, quindi seleziona l&#39;attività nel progetto di destinazione che desideri diventi l&#39;elemento principale dell&#39;attività copiata.
+1. (Facoltativo) Fai clic su **Elemento padre Select** nel pannello a sinistra, quindi seleziona l&#39;attività nel progetto di destinazione che desideri diventi l&#39;elemento padre dell&#39;attività copiata.
 
    >[!TIP]
    >
    >Quando si seleziona per copiare più attività in un elenco, tutte le attività selezionate diventano gli elementi figlio dell&#39;elemento padre selezionato.
 
-   Selezionare un elemento padre eseguendo una delle operazioni seguenti:
+   Select un elemento padre eseguendo una delle operazioni seguenti:
 
    * Nell&#39;elenco delle attività selezionare uno dei padri nel piano di progetto.
    * Fare clic sull&#39;icona di ricerca ![Icona di ricerca](assets/search-icon.png) e cercare un&#39;attività padre per nome.
 
    L’attività viene visualizzata nell’elenco.
 
-   ![Selezionare l&#39;attività padre durante lo spostamento di un&#39;attività con funzionalità di ricerca &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Attività padre di Select durante lo spostamento di un&#39;attività con funzionalità di ricerca &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
-1. Dopo averlo trovato, seleziona il pulsante di opzione relativo al genitore.
+1. Select il pulsante di scelta per l&#39;elemento padre, dopo averlo trovato.
 
    Se non si seleziona un&#39;attività padre, le attività vengono copiate come attività principali anziché come attività secondarie e si trovano alla fine dell&#39;elenco delle attività nel progetto di destinazione.
 
@@ -286,7 +284,7 @@ Oltre a copiare le attività in un elenco di attività, è possibile copiare un&
    Oppure
 
    Fare clic su **Copia attività** quando si selezionano più attività in un elenco.
-Le attività copiate si trovano ora nel progetto specificato e sono sottoattività dell&#39;attività padre selezionata o delle ultime attività del progetto.
+   Le attività copiate si trovano ora nel progetto specificato e sono sottoattività dell&#39;attività padre selezionata o delle ultime attività del progetto.
 
 ## Duplica attività
 
@@ -302,14 +300,14 @@ Le attività copiate si trovano ora nel progetto specificato e sono sottoattivit
 * Impossibile selezionare le informazioni da duplicare nella nuova attività. Per impostazione predefinita, quasi tutte le informazioni dell&#39;attività originale vengono trasferite all&#39;attività duplicata, inclusa la relazione padre.
 * I seguenti elementi non vengono trasferiti alla nuova attività:
 
-   * Ore registrate
-   * Note
-   * Problemi
-   * Solo i predecessori che fanno parte dello stesso gruppo di attività copiate vengono copiati con le attività successori.
+  * Ore registrate
+  * Note
+  * Problemi
+  * Solo i predecessori che fanno parte dello stesso gruppo di attività copiate vengono copiati con le attività successori.
 
-     **ESEMPIO**
+    **ESEMPIO**
 
-     Ad esempio, se si copia contemporaneamente l&#39;Attività 2 e il suo predecessore, l&#39;Attività 1, si disporrà di una copia dell&#39;Attività 2 e di una copia dell&#39;Attività 1. La copia dell&#39;attività 1 sarà la copia precedente dell&#39;attività 2. Ma se copi solo l&#39;Attività 2 senza copiare il suo predecessore, allora la sua copia non avrà alcun predecessore.
+    Ad esempio, se si copia contemporaneamente l&#39;Attività 2 e il suo predecessore, l&#39;Attività 1, si disporrà di una copia dell&#39;Attività 2 e di una copia dell&#39;Attività 1. La copia dell&#39;attività 1 sarà la copia precedente dell&#39;attività 2. Ma se copi solo l&#39;Attività 2 senza copiare il suo predecessore, allora la sua copia non avrà alcun predecessore.
 
 * Quando si duplica un&#39;attività padre, vengono duplicate anche tutte le attività figlio, anche quando le attività figlio non sono selezionate.
 * È possibile duplicare una o più attività contemporaneamente.
@@ -330,10 +328,10 @@ Le attività copiate si trovano ora nel progetto specificato e sono sottoattivit
 
    * (Condizionale) Fai clic sull&#39;icona **Modalità pianificazione** ![Modalità elenco o modalità salvataggio icona piccola](assets/qs-list-mode-or-save-mode-icon-small.png) > **Salvataggio manuale** > **Standard** o **Pianificazione sequenza temporale**, quindi effettua le seguenti operazioni:
 
-      1. Selezionare l&#39;attività o le attività da duplicare e fare clic su **Duplica**.
-      1. (Facoltativo) Fai clic su **Annulla** per annullare le modifiche e non duplicare le attività.
-      1. (Facoltativo e condizionale) Fare clic su **Ripeti** se in precedenza si è fatto clic su **Annulla**, per mantenere le modifiche e duplicare le attività.
+     1. Select l&#39;attività o le attività da duplicare e fare clic su **Duplica**.
+     1. (Facoltativo) Fai clic su **Annulla** per annullare le modifiche e non duplicare le attività.
+     1. (Facoltativo e condizionale) Fare clic su **Ripeti** se in precedenza si è fatto clic su **Annulla**, per mantenere le modifiche e duplicare le attività.
 
-      1. Fai clic su **Salva** per salvare le modifiche.
+     1. Fai clic su **Salva** per salvare le modifiche.
 
-         Le attività vengono duplicate e aggiunte allo stesso progetto delle attività originali.
+        Le attività vengono duplicate e aggiunte allo stesso progetto delle attività originali.

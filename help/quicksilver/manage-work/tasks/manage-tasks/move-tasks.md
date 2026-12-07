@@ -36,11 +36,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
 workflow-type: tm+mt
-source-wordcount: 1417
+source-wordcount: '1417'
 ht-degree: 4%
-
 ---
-
 # Sposta attività
 
 <!--Audited: 5/2025-->
@@ -135,15 +133,15 @@ Quando si sposta un&#39;attività, tenere presente quanto segue:
 
 * È possibile spostare alcuni elementi associati all&#39;attività nell&#39;attività spostata durante il processo di spostamento. Tuttavia, per impostazione predefinita, i seguenti oggetti vengono trasferiti all&#39;attività spostata:
 
-   * Problemi
-   * Ore registrate
-   * Commenti utente
-   * Moduli personalizzati e informazioni sui campi personalizzati
-   * Sottoattività
+  * Problemi
+  * Ore registrate
+  * Commenti utente
+  * Moduli personalizzati e informazioni sui campi personalizzati
+  * Sottoattività
 
 * Per impostazione predefinita, i seguenti elementi non vengono spostati con l&#39;attività:
 
-   * Le Milestone
+  * Le Milestone
 
 * Quando la tua organizzazione utilizza sia l’archiviazione cloud legacy di Workfront che Adobe, non puoi spostare attività tra progetti che utilizzano tipi di archiviazione diversi.
 
@@ -165,7 +163,7 @@ Quando si sposta un&#39;attività, tenere presente quanto segue:
 
 1. (Facoltativo e condizionale) Se si desidera spostare le attività selezionate all&#39;interno dello stesso progetto, fare clic sulle attività selezionate, quindi trascinarle nella posizione in cui si desidera spostarle nel progetto. Le modifiche apportate alla gerarchia delle attività vengono salvate immediatamente e le informazioni associate a ogni attività vengono spostate insieme alle attività.
 
-1. (Condizionale) Seleziona l’attività o le attività da spostare ed effettua una delle seguenti operazioni:
+1. (Facoltativo) Select l&#39;attività o le attività che desideri spostare ed effettua una delle seguenti operazioni:
 
    * Fai clic sul menu **Altro** ![Icona Altro](assets/main-more-icon.png) nella parte superiore dell&#39;elenco delle attività, quindi fai clic su **Sposta in**.
    * Fare clic con il pulsante destro del mouse sulle attività selezionate, quindi scegliere **Sposta in**.
@@ -196,7 +194,7 @@ Oltre a spostare le attività da un elenco di attività, è possibile spostare u
    >
    >![Visualizza nomi attività](assets/move-task-multiple-tasks-box-with-list-of-task-names-nwe-350x142.png)
 
-1. Nel campo **Seleziona progetto di destinazione** digitare il nome del progetto in cui si desidera spostare l&#39;attività. Se si desidera spostare l&#39;attività nello stesso progetto, digitare il nome del progetto corrente.
+1. Nel campo **Progetto di destinazione Select** digitare il nome del progetto in cui si desidera spostare l&#39;attività. Se si desidera spostare l&#39;attività nello stesso progetto, digitare il nome del progetto corrente.
 
    >[!TIP]
    >
@@ -288,20 +286,20 @@ Oltre a spostare le attività da un elenco di attività, è possibile spostare u
 
 
 
-1. (Facoltativo) Nella sezione **Seleziona elemento padre**, seleziona l&#39;attività nel progetto di destinazione che diventerà l&#39;elemento padre dell&#39;attività spostata.
+1. (Facoltativo) Nella sezione **Select Parent**, seleziona l&#39;attività nel progetto di destinazione che diventerà l&#39;attività padre dell&#39;attività spostata.
 
    >[!TIP]
    >
    >Quando si seleziona per spostare più attività in un elenco, tutte le attività selezionate diventano gli elementi figlio dell&#39;elemento padre selezionato.
 
-   Selezionare un elemento padre eseguendo una delle operazioni seguenti:
+   Select un elemento padre eseguendo una delle operazioni seguenti:
 
    * Nell&#39;elenco delle attività selezionare uno dei padri nel piano di progetto.
    * Fare clic sull&#39;icona di ricerca ![Icona di ricerca](assets/search-icon.png) e cercare un&#39;attività padre per nome.
 
    L’attività viene visualizzata nell’elenco.
 
-   ![Selezionare l&#39;attività padre durante lo spostamento di un&#39;attività con funzionalità di ricerca &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Attività padre di Select durante lo spostamento di un&#39;attività con funzionalità di ricerca &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
    >[!NOTE]
    >

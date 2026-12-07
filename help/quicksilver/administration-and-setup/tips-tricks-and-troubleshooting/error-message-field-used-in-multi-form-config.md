@@ -75,7 +75,7 @@ Questo articolo spiega come trovare l’oggetto e quindi risolvere il problema i
 1. Fai clic sull&#39;elenco a discesa **[!UICONTROL Filtro]**, quindi **[!UICONTROL Nuovo filtro]**.
 
 1. Fai clic su **[!UICONTROL Aggiungi regola filtro]**, quindi inizia a digitare &quot;nome modulo personalizzato&quot; e seleziona questo valore quando viene visualizzato nell&#39;elenco.
-1. Selezionare **[!UICONTROL Uguale]** per il modificatore di filtro, iniziare a digitare il nome di ogni modulo di cui si è preso nota al passaggio 1, quindi selezionarlo quando viene visualizzato.
+1. Select **[!UICONTROL Equal]** per il modificatore di filtro, inizia a digitare il nome di ogni modulo di cui hai preso nota al passaggio 1, quindi selezionalo quando viene visualizzato.
 
    **Esempio:** Nome Modulo Personalizzato È Uguale A Modulo 1, Modulo 2, Modulo 3.
 

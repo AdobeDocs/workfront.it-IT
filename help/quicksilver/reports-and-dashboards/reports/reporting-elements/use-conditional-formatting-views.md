@@ -126,7 +126,7 @@ Per informazioni sulla creazione di un report, vedere [Creare un report](../../.
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Mostra questa colonna quando in un dashboard</strong></td> 
-      <td>Seleziona questo campo se desideri che la colonna venga visualizzata quando il rapporto viene inserito in un dashboard. La colonna viene sempre visualizzata quando si esamina il rapporto all’esterno di un dashboard.</td> 
+      <td>Select questo campo se desideri che la colonna venga visualizzata quando il rapporto viene inserito in un dashboard. La colonna viene sempre visualizzata quando si esamina il rapporto all’esterno di un dashboard.</td> 
      </tr> 
     </tbody> 
    </table>
@@ -152,31 +152,31 @@ Per informazioni sulla creazione di un report, vedere [Creare un report](../../.
     <tbody> 
      <tr> 
       <td role="rowheader"><strong>Colore testo</strong></td> 
-      <td> <p>Selezionare il colore in cui il testo viene visualizzato utilizzando il selettore colore.</p> <p><b>NOTA</b></p> <p> Se il campo contiene un collegamento ipertestuale, le selezioni del colore del testo non vengono applicate al campo.</p> </td> 
+      <td> <p>Select il colore in cui il testo viene visualizzato utilizzando il selettore colore.</p> <p><b>NOTA</b></p> <p> Se il campo contiene un collegamento ipertestuale, le selezioni del colore del testo non vengono applicate al campo.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Formato testo</strong></td> 
-      <td>Seleziona se visualizzare il testo in grassetto o corsivo.</td> 
+      <td>Select indica se visualizzare il testo in grassetto o corsivo.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Allineamento testo</strong></td> 
-      <td>Selezionare se allineare il testo a destra, al centro o a sinistra all'interno della colonna.</td> 
+      <td>Select indica se allineare il testo a destra, al centro o a sinistra all'interno della colonna.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Informazioni di base</strong></td> 
-      <td>Selezionare il colore dello sfondo per il testo utilizzando il selettore colore.</td> 
+      <td>Select il colore dello sfondo del testo utilizzando il selettore colore.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Mostra icona</strong></td> 
-      <td>Se desideri visualizzare un’icona invece del valore effettivo di questa colonna, selezionala da una delle 16 icone.</td> 
+      <td>Select da una delle 16 icone, se desideri visualizzare un’icona invece del valore effettivo per questa colonna.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Mostra testo</strong></td> 
-      <td> <p>Selezionare questa opzione per visualizzare un'etichetta personalizzata per la colonna anziché il valore effettivo. Specifica il testo da visualizzare al posto del valore nel campo fornito.</p> <p><b>IMPORTANTE</b></p> <p>Se si seleziona <strong>Mostra testo</strong>, non sarà possibile modificare il testo in linea in questa colonna.<br>Inoltre, non sarà possibile modificare il valore di una colonna Predecessore perché contiene una logica incorporata.</p> </td> 
+      <td> <p>Select questa opzione consente di visualizzare un'etichetta personalizzata per la colonna anziché il valore effettivo. Specifica il testo da visualizzare al posto del valore nel campo fornito.</p> <p><b>IMPORTANTE</b></p> <p>Se si seleziona <strong>Mostra testo</strong>, non sarà possibile modificare il testo in linea in questa colonna.<br>Inoltre, non sarà possibile modificare il valore di una colonna Predecessore perché contiene una logica incorporata.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Applica a tutta la riga</strong></td> 
-      <td>Selezionare questa opzione per applicare le impostazioni all'intera riga anziché alla sola colonna selezionata.</td> 
+      <td>Select questa opzione consente di applicare le impostazioni all'intera riga anziché alla sola colonna selezionata.</td> 
      </tr> 
     </tbody> 
    </table>

@@ -83,12 +83,12 @@ Per visualizzare le attività senza elementi secondari, è possibile applicare i
 1. Dall&#39;icona **Main Menu** ![Main Menu](assets/main-menu-icon.png) nell&#39;angolo superiore destro o dalle **Main Menu** ![Main Menu lines](assets/lines-main-menu.png) nell&#39;angolo superiore sinistro, se disponibili, fare clic su **Reports**.
 
 1. Fare clic su **Nuovo report**.
-1. Seleziona un **report attività**.
+1. Select: **Report attività**.
 1. Fare clic su **Filtri**.
 1. Fai clic su **Aggiungi una regola filtro**.
 1. Nella riga **Inizia a digitare il nome del campo ...**, inizia a digitare **Number of Children**, quindi fai clic su **Task >> Number of Children** quando viene visualizzato nell&#39;elenco.
 
-1. Seleziona **Uguale (distinzione maiuscole/minuscole)** per il modificatore, quindi immetti **0** per il numero di elementi figlio.\
+1. Select **Equal (Maiuscole/minuscole)** per il modificatore, quindi immettere **0** per il numero di elementi figlio.\
    ![Filtro attività padre](assets/parent-task-filter-from-the-ui-350x76.png)
 
    Oppure
@@ -112,11 +112,11 @@ Per visualizzare le attività senza elementi secondari, è possibile applicare i
 1. Dall&#39;icona **Main Menu** ![Main Menu](assets/main-menu-icon.png) nell&#39;angolo superiore destro o dalle **Main Menu** ![Main Menu lines](assets/lines-main-menu.png) nell&#39;angolo superiore sinistro, se disponibili, fare clic su **Reports**.
 
 1. Fare clic su **Nuovo report**.
-1. Seleziona un **report attività**.
+1. Select: **Report attività**.
 1. Fare clic su **Filtri**.
 1. Fai clic su **Aggiungi una regola filtro**.
 1. Nella riga **Inizia a digitare il nome del campo ...**, inizia a digitare **ID padre**, quindi seleziona **Attività >> ID padre** quando viene visualizzato nell&#39;elenco.
-1. Seleziona **Non è vuoto** per il modificatore.
+1. Select **Is Not Blank** for your modifier.
 
    ![L&#39;ID padre non è vuoto](assets/filter-parent-id-not-blank-350x100.png)
 
@@ -137,14 +137,14 @@ Per visualizzare le attività senza elementi secondari, è possibile applicare i
 1. Dall&#39;icona **Main Menu** ![Main Menu](assets/main-menu-icon.png) nell&#39;angolo superiore destro o dalle **Main Menu** ![Main Menu lines](assets/lines-main-menu.png) nell&#39;angolo superiore sinistro, se disponibili, fare clic su **Reports**.
 
 1. Fare clic su **Nuovo report**.
-1. Seleziona un **report attività**.
+1. Select: **Report attività**.
 1. Fare clic su **Filtri**.
 1. Fai clic su **Aggiungi una regola filtro**.
 1. In **Inizia a digitare il nome del campo ...** la riga inizia a digitare **Numero di elementi figlio**, quindi seleziona **Attività >> Numero di elementi figlio** dall&#39;elenco.
-1. Seleziona **Uguale (distinzione maiuscole/minuscole)** per il modificatore, quindi immetti **0** per il numero di elementi figlio.
+1. Select **Equal (Maiuscole/minuscole)** per il modificatore, quindi immettere **0** per il numero di elementi figlio.
 1. Fai clic su **Aggiungi un&#39;altra regola filtro**.
 1. In **Inizia a digitare il nome del campo ...** la riga inizia a digitare **ID padre**, quindi seleziona **Attività >> ID padre** dall&#39;elenco.
-1. Selezionare **È vuoto** per il modificatore.
+1. Select **È vuoto** per il modificatore.
 
    ![L&#39;ID padre è vuoto e non sono presenti elementi figlio](assets/filter-parent-id-blank-and-zero-children-350x121.png)
 

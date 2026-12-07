@@ -83,7 +83,7 @@ Per informazioni sulla gestione degli utenti in Adobe Admin Console, vedere l&#3
 
 ## Accedi a [!DNL Workfront]
 
-Dopo aver effettuato l&#39;accesso a [!DNL Adobe CX Enterprise], è possibile visualizzare tutte le organizzazioni e gli ambienti [!DNL Workfront] a cui si ha accesso facendo clic sul selettore organizzazione nell&#39;area di navigazione superiore. Selezionare l&#39;organizzazione o l&#39;ambiente [!DNL Workfront] in cui si desidera lavorare. Gli ambienti possono includere [!UICONTROL Anteprima] e [!UICONTROL Sandbox], se utilizzati dalla tua organizzazione.
+Dopo aver effettuato l&#39;accesso a [!DNL Adobe CX Enterprise], è possibile visualizzare tutte le organizzazioni e gli ambienti [!DNL Workfront] a cui si ha accesso facendo clic sul selettore organizzazione nell&#39;area di navigazione superiore. Select l&#39;organizzazione o l&#39;ambiente [!DNL Workfront] in cui si desidera lavorare. Gli ambienti possono includere [!UICONTROL Anteprima] e [!UICONTROL Sandbox], se utilizzati dalla tua organizzazione.
 
 ![Visualizza [!DNL Workfront] organizzazioni e ambienti](assets/wf-org-instance-switcher-2026.png)
 
@@ -93,7 +93,7 @@ Dopo aver effettuato l&#39;accesso a [!DNL Adobe CX Enterprise], è possibile vi
 
 [!DNL Workfront] viene visualizzato nell&#39;elenco di [!DNL Adobe CX Enterprise] prodotti a cui hai accesso. È possibile scegliere [!DNL Workfront] nel menu di accesso rapido nella home page di [!DNL CX Enterprise] oppure utilizzare il commutatore di prodotto ![Commutatore di prodotto](assets/main-menu-icon.png) per modificare le applicazioni in qualsiasi momento.
 
-![Selezionare [!DNL Workfront] per accedere all&#39;applicazione](assets/cx-enterprise-home-2026.png)
+![Select [!DNL Workfront] per accedere all&#39;applicazione](assets/cx-enterprise-home-2026.png)
 
 ## Passa a [!DNL Workfront]
 

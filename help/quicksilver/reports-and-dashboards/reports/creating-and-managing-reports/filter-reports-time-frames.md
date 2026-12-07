@@ -86,9 +86,9 @@ Per ulteriori informazioni sulla creazione di report, vedere [Creare un report](
 
 1. Nella pagina **Nuovo report** selezionare la scheda **Filtri**.
 
-1. Fai clic su **Aggiungi regola filtro**, quindi su **Seleziona un campo**.
+1. Fai clic su **Aggiungi regola filtro**, quindi su **Select un campo**.
 
-1. Nella finestra di dialogo **Seleziona un campo**, seleziona **Ora**, quindi **Data di ingresso**.
+1. Nella finestra di dialogo **Select a field**, seleziona **Hour**, quindi **Entry Date**.
    ![Filtraggio del report delle ore per intervallo temporale](assets/qs-filtering-hour-report-by-timeframe-350x357.png)
 
 1. Nell’elenco a discesa visualizzato, seleziona una delle opzioni seguenti:
@@ -98,12 +98,12 @@ Per ulteriori informazioni sulla creazione di report, vedere [Creare un report](
     <col> 
     <tbody> 
      <tr> 
-      <td role="rowheader">Equal</td> 
+      <td role="rowheader">Uguale (con distinzione maiuscole/minuscole)</td> 
       <td>Dopo aver selezionato questo modificatore, specifica la data in cui sono state inserite le ore.</td> 
      </tr>
 
    <tr> 
-      <td role="rowheader">Not Equal</td> 
+      <td role="rowheader">Non uguale (con distinzione maiuscole/minuscole)</td> 
       <td>Dopo aver selezionato questo modificatore, specifica la data in cui sono state inserite le ore per escludere questa data dal rapporto. Il rapporto mostra le ore registrate in tutte le date, in base alla data specificata.</td> 
      </tr>
 
@@ -134,12 +134,12 @@ Per ulteriori informazioni sulla creazione di report, vedere [Creare un report](
 
    <tr> 
       <td role="rowheader">Nullo</td> 
-      <td>Selezionare questo modificatore per visualizzare solo le ore in cui manca la data di immissione.</td> 
+      <td>Select questo modificatore consente di visualizzare solo le ore in cui manca la data di immissione.</td> 
      </tr>
 
    <tr> 
       <td role="rowheader">Non nullo</td> 
-      <td>Selezionare questo modificatore per visualizzare solo le ore per le quali la data di immissione ha un valore.</td> 
+      <td>Select questo modificatore per visualizzare solo le ore in cui la Data immissione ha un valore.</td> 
      </tr>
 
    </tbody> 
