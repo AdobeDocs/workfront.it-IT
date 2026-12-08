@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: bc354886dc8c2f1dae24513f1d74e800e19fb3ab
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '722'
+source-wordcount: '718'
 ht-degree: 7%
 ---
 # Concedere l’accesso alle autorizzazioni del brand
@@ -64,7 +64,7 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 * La tua organizzazione deve disporre di GenStudio Foundation.
   * Il revisore di intelligenza artificiale in Workfront fornisce le funzionalità disponibili in GenStudio Foundation per i flussi di lavoro di revisione e approvazione delle risorse. Non è necessario accedere direttamente a GenStudio Foundation per completare il lavoro. L’accesso alle funzionalità GenStudio Foundation tramite IA Reviewer rientra nei termini del contratto Workfront.
 * Adobe deve disporre di un accordo Adobe Gen AI firmato su file.
-Per ulteriori informazioni sulla firma del contratto, consulta [Firmare il contratto di Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement).
+Per ulteriori informazioni sulla firma del contratto, consulta [Firmare il contratto di Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## &#x200B;1. Configurare le autorizzazioni del brand in Admin Console
 
@@ -82,7 +82,7 @@ Per assegnare un profilo:
 1. Fai clic sulla scheda **Profili di prodotto assegnati**.
 1. Fare clic su **Assegna profilo**.
 1. Nel popup, seleziona **Adobe GenStudio** dall&#39;elenco dei prodotti, quindi fai clic su **Applica**.
-1. Seleziona il profilo **Editor di Adobe GenStudio Foundation**.
+1. Select il profilo **editor di Adobe GenStudio Foundation**.
 1. Fai clic su **Applica**.
 1. Fai clic su **Salva**.
 
@@ -97,9 +97,9 @@ Per assegnare agli utenti le autorizzazioni per creare, modificare e pubblicare 
 Per aggiungere utenti:
 
 1. Vai a **Admin Console** > **Utenti** > **Gruppi di utenti**.
-1. Seleziona il gruppo di utenti.
+1. Select il tuo gruppo di utenti.
 1. Aggiungere gli utenti per nome utente o indirizzo e-mail.
-1. Scegli una delle corrispondenze suggerite per gli utenti esistenti.
+1. Select da corrispondenze suggerite per gli utenti esistenti.
 
 ### Passaggio 4: creare un progetto Brands
 
@@ -123,7 +123,7 @@ Per creare un progetto:
 Aggiungi il gruppo di utenti al progetto Brands per consentire loro di accedere e gestire le risorse.
 
 1. Nel popup **Invita al progetto**, aggiungi il gruppo di utenti creato.
-1. Seleziona **Autorizzazioni modificabili**.
+1. Select **Può modificare** le autorizzazioni.
 1. Fai clic su **Invita**.
 
 ### Risultato

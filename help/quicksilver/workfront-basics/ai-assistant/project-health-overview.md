@@ -22,16 +22,16 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2092'
+source-wordcount: '2102'
 ht-degree: 4%
 ---
 # Panoramica dello stato del progetto
 
 >[!IMPORTANT]
 >
->* A partire da settembre 2026, IA Assistant passerà a CX Enterprise Coworker, un’interfaccia di conversazione per il lavoro svolto. Per informazioni su Coworker, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+>* A partire da settembre 2026, IA Assistant passerà a CX Enterprise Coworker, un’interfaccia di conversazione per il lavoro svolto. L’Assistente IA non sarà disponibile dopo il 15 aprile 2027. Per informazioni su Coworker, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 >* La funzione Integrità del progetto è attualmente disponibile solo per gli utenti che partecipano alla fase beta.
 
 La funzione Integrità dei progetti di Adobe Workfront utilizza la potenza di AI Assistant per fornire immediatamente una valutazione delle prestazioni dei progetti, delle aree che richiedono la tua attenzione e di come evitare problemi che possono costarti tempo e denaro.
@@ -55,8 +55,8 @@ Per ulteriori informazioni sull&#39;Assistente di IA, vedere [Panoramica dell&#3
 <tr> 
    <td role="rowheader"><p>Pacchetto Adobe Workfront</p></td> 
    <td> 
-<p>Seleziona o superiore </p> 
-<p>Selezione o successiva flusso di lavoro</p>
+<p>Select o versione successiva </p> 
+<p>Select flusso di lavoro o superiore</p>
    </td> 
 <tr> 
  <tr> 

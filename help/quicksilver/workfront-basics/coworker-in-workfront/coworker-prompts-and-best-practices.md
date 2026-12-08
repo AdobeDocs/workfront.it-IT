@@ -10,18 +10,14 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 58aec1c9c7dc45c5ecb6ad5d070a4e34b29c458c
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '2366'
+source-wordcount: '2332'
 ht-degree: 2%
 ---
 # Suggerimenti e best practice per CX Enterprise Coworker
 
 &lt;!—DO NOT USE THIS—Collegamento invece all&#39;articolo di richiesta di esempio MCP, assicurarsi che sia aggiornato con le versioni recenti di MCP—>
-
->[!IMPORTANT]
->
->CX Enterprise Coworker non è attualmente disponibile per le organizzazioni del settore sanitario, finanziario o di altri settori con dati sensibili. L’Assistente AI è disponibile per queste organizzazioni. Per ulteriori informazioni, vedere [Panoramica dell&#39;Assistente AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
 
 Con CX Enterprise Coworker, è possibile utilizzare il linguaggio naturale per interagire con Workfront Workflow e Workfront Planning.
 
@@ -41,7 +37,7 @@ Per ulteriori informazioni su Agent Orchestrator, vedere [Adobe Experience Platf
  <tbody> 
   <tr> 
    <td role="rowheader">Pacchetto Adobe Workfront</td> 
-   <td> <p>Seleziona, Prime o Ultimate </p> </td> 
+   <td> <p>Select, Prime o Ultimate </p> </td> 
   </tr> 
   <tr> 
    <td role="rowheader">Licenza di Adobe Workfront</td> 

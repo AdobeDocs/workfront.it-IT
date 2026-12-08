@@ -5,10 +5,10 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 08273a42d24aa68533cc5c2034a09e85e61e5627
+source-git-commit: 09f33910db3807bcee5701199224fcd96be6ed71
 workflow-type: tm+mt
-source-wordcount: '2723'
-ht-degree: 9%
+source-wordcount: '2796'
+ht-degree: 8%
 ---
 
 # Panoramica sulla versione del primo trimestre 2027
@@ -705,6 +705,18 @@ Il Visualizzatore bozze desktop è stato aggiornato alla versione 2.3.0. Questo 
 Per informazioni sul download e l&#39;aggiornamento del Visualizzatore bozze desktop, vedere [Aggiornare il Visualizzatore bozze desktop](https://experienceleague.adobe.com/it/docs/workfront/using/review-and-approve-work/proofing/use-the-desktop-proofing-viewer/update-the-desktop-proofing-viewer).
 
 ## Annunci
+
+<!--
+becky check me: Draft announcement for the AI Assistant end of availability, based on the banner text in the AI Assistant articles. Confirm the wording and the date (April 15, 2027). Check whether Workfront Planning is affected and update the note as necessary.
+-->
+
+### L’Assistente IA non sarà disponibile dopo il 15 aprile 2027
+
+A partire da settembre 2026, IA Assistant passerà a CX Enterprise Coworker, un’interfaccia di conversazione per il lavoro svolto. L’Assistente IA non sarà disponibile dopo il 15 aprile 2027.
+
+Se si utilizza l&#39;Assistente AI per riepilogare il lavoro, trovare informazioni o ottenere assistenza, pianificare l&#39;utilizzo di Collaboratore prima di tale data.
+
+Per informazioni su Coworker, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
 
 ### Spazio per le idee per Workfront Planning disponibile in Open Beta
 

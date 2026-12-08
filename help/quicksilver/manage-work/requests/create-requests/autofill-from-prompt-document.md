@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3da69fe6ab5bdb843e17bd5ae2ffa985bf2b5cc4
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '1764'
+source-wordcount: '1758'
 ht-degree: 6%
 ---
 # Utilizzare Compilazione modulo basato su IA per compilare una richiesta utilizzando prompt o documenti
@@ -87,7 +87,7 @@ Per utilizzare il riempimento modulo basato su IA per compilare una richiesta ut
 * La tua organizzazione deve disporre di un pacchetto Select, Prime o Ultimate Workfront o Workflow
 * Adobe deve disporre di un accordo Adobe Gen AI firmato registrato
 
-  Per ulteriori informazioni sulla firma del contratto, consulta [Firmare il contratto di Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#sign-the-adobe-gen-ai-agreement) nell&#39;articolo Panoramica dell&#39;Assistente AI.
+  Per ulteriori informazioni sulla firma del contratto, consulta [Firmare il contratto di Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * L&#39;Assistente AI deve essere abilitato nelle impostazioni di sistema dell&#39;organizzazione. Questa funzione è gestita dall’amministratore di Workfront.
 
   Per ulteriori informazioni sull&#39;abilitazione dell&#39;Assistente di intelligenza artificiale nelle impostazioni di sistema, vedere [Attivare o disattivare l&#39;Assistente di intelligenza artificiale](/help/quicksilver/workfront-basics/ai-assistant/enable-or-disable-assistant.md).
@@ -157,7 +157,7 @@ Per utilizzare i suggerimenti basati su un prompt di testo incollato:
 
    Oppure
 
-   Selezionare **Accetta tutti** o **Rifiuta tutti** nella parte superiore della pagina per accettare o rifiutare tutti i suggerimenti.
+   Select **Accetta tutti** o **Rifiuta tutti** nella parte superiore della pagina per accettare o rifiutare tutti i suggerimenti.
 
    >[!NOTE]
    >
@@ -295,7 +295,7 @@ I tipi di campo di Workfront determinano se un determinato campo può essere com
 <li>Campo data</li>
 <li>Casella di controllo</li>
 <li>Pulsanti di scelta</li>
-<li>Menu a discesa a selezione singola e multipla</li>
+<li>Menu a discesa per singolo e più Select</li>
 <li>Ricerca esterna</li>
 <li>Ricerca interna</li>
 <li>Riferimenti</li>
@@ -345,7 +345,7 @@ Quando si carica un documento in AI Form Fill (Compila modulo IA), considera qua
 
    Oppure
 
-   Selezionare **Accetta tutti** o **Rifiuta tutti** nella parte superiore della pagina per accettare o rifiutare tutti i suggerimenti.
+   Select **Accetta tutti** o **Rifiuta tutti** nella parte superiore della pagina per accettare o rifiutare tutti i suggerimenti.
 
    >[!NOTE]
    >
@@ -381,7 +381,7 @@ Quando si carica un documento in AI Form Fill (Compila modulo IA), considera qua
 
    Oppure
 
-   Selezionare **Accetta tutti** o **Rifiuta tutti** nella parte superiore della pagina per accettare o rifiutare tutti i suggerimenti.
+   Select **Accetta tutti** o **Rifiuta tutti** nella parte superiore della pagina per accettare o rifiutare tutti i suggerimenti.
 
    >[!NOTE]
    >
