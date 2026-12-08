@@ -26,7 +26,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '428'
 ht-degree: 8%
@@ -104,7 +104,7 @@ Per creare un&#39;attività predecessore per un&#39;attività di progetto:
 
 1. Nel campo **Attività** digitare il nome dell&#39;attività o delle attività che si desidera designare come predecessori, quindi selezionarle quando vengono visualizzate nel menu a discesa.
 
-1. Selezionare un **tipo di dipendenza**.
+1. Select: **Tipo di dipendenza**.
 
    Per informazioni, vedere [Panoramica dei tipi di relazione tra attività](../../../manage-work/tasks/use-prdcssrs/task-dependency-types.md).
 
@@ -114,7 +114,7 @@ Per creare un&#39;attività predecessore per un&#39;attività di progetto:
 
    ![Finestra di dialogo Aggiungi predecessore](assets/add-predecessor-dialog-box.png)
 
-1. Selezionare la casella di controllo **Imposto** se si desidera applicare la relazione predecessore tra le due attività.
+1. Select la casella di controllo **Enforced** se si desidera applicare la relazione predecessore tra le due attività.
 
    Per informazioni, vedere [Imponi predecessori](../../../manage-work/tasks/use-prdcssrs/enforced-predecessors.md).
 

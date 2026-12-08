@@ -26,19 +26,18 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: a0ba955b089480c01b187e39ed5a8a8226b23ea7
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: 2462
+source-wordcount: '2393'
 ht-degree: 1%
-
 ---
-
 # Crea e modifica piani in [!DNL Scenario Planner]
 
-<span class="preview">Le informazioni contenute in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo il rilascio in anteprima, le stesse funzioni sono disponibili mensilmente nell’ambiente di produzione per i clienti che hanno abilitato i rilasci rapidi. </span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">Per informazioni sulle versioni rapide, vedere [Abilitare o disabilitare le versioni rapide per l&#39;organizzazione](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
-
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 È possibile creare piani nell&#39;ambito dell&#39;utilizzo di [!DNL Workfront Scenario Planner], quando si assegna la priorità alla strategia di livello superiore della propria azienda. Per ulteriori informazioni sui piani, vedere [Panoramica dei piani in [!DNL Scenario Planner]](../scenario-planner/plans-overview.md).
 
@@ -147,7 +146,7 @@ Per creare o modificare un piano:
 
 Un elenco dei piani esistenti creati viene visualizzato in [!DNL Workfront Scenario Planner].
 
-1. (Facoltativo) Fai clic sull&#39;icona **[!UICONTROL Filtro]** ![Icona Filtro](assets/filter-icon-34x37.png), <span class="preview">o sull&#39;icona **Tabella** ![Icona Tabella](assets/table-icon.png)</span> nella parte superiore dell&#39;elenco e seleziona una delle seguenti opzioni:
+1. (Facoltativo) Dal menu a discesa **Tabella** icona ![Icona tabella](assets/table-icon.png), seleziona una delle opzioni seguenti:
 
    | Filtro | Descrizione |
    |---|---|
@@ -184,7 +183,7 @@ Un elenco dei piani esistenti creati viene visualizzato in [!DNL Workfront Scena
      </tr> 
      <tr data-mc-conditions=""> 
       <td role="rowheader"><span>FTE ([!UICONTROL Equivalente Tempo Pieno]) o [!UICONTROL Ore]</span> </td> 
-      <td> <p><span>Selezionare una delle opzioni seguenti per indicare come si desidera stimare le informazioni sul ruolo per questo piano:</span> </p> 
+      <td> <p><span>Select una delle seguenti opzioni per indicare come si desidera stimare le informazioni sul ruolo per questo piano:</span> </p> 
        <ul> 
       <li> <p><span><strong>FTE</strong>. </span> predefinito </p> 
       <p><b>IMPORTANTE</b></p>  
@@ -196,7 +195,7 @@ Un elenco dei piani esistenti creati viene visualizzato in [!DNL Workfront Scena
    </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Data di inizio]</td> 
-      <td> <p>Selezionare il mese e l'anno in cui si desidera che inizi il piano. In questo campo è possibile selezionare solo mesi. [!DNL Workfront] presuppone che la data di inizio del piano sia il primo giorno del mese selezionato e che la data di fine sia l'ultimo giorno della fine del mese nella sua durata. </p> </td> 
+      <td> <p>Select il mese e l’anno in cui desideri che inizi il piano. In questo campo è possibile selezionare solo mesi. [!DNL Workfront] presuppone che la data di inizio del piano sia il primo giorno del mese selezionato e che la data di fine sia l'ultimo giorno della fine del mese nella sua durata. </p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Durata]</td> 

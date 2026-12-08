@@ -36,7 +36,7 @@ topic_v2:
     internal-label: Metadata
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
 source-wordcount: '1184'
 ht-degree: 6%
@@ -108,7 +108,7 @@ Puoi configurare le seguenti integrazioni per la gestione dei documenti:
 
 * [!DNL Microsoft SharePoint]
 
-  Per informazioni sull&#39;integrazione con [!DNL SharePoint], vedere [Configurare l&#39;integrazione [!DNL SharePoint] &#x200B;](../../administration-and-setup/configure-integrations/configure-sharepoint-integration.md).
+  Per informazioni sull&#39;integrazione con [!DNL SharePoint], vedere [Configurare l&#39;integrazione [!DNL SharePoint] ](../../administration-and-setup/configure-integrations/configure-sharepoint-integration.md).
 
 * Provider di documenti cloud di terze parti:
 
@@ -137,7 +137,7 @@ Inoltre, è possibile migliorare l&#39;esperienza dei documenti [!DNL Workfront]
 
 1. (Facoltativo) Per archiviare i documenti in un&#39;applicazione Document Services e non in [!DNL Workfront], selezionare **[!UICONTROL Impedisci agli utenti di archiviare i documenti in [!DNL Workfront]].**
 
-1. Seleziona le integrazioni da abilitare.
+1. Select le integrazioni che desideri abilitare.
 1. Fai clic su **[!UICONTROL Salva]**.
 
 Se si impostano integrazioni con [!DNL Workfront DAM], è possibile abilitare [!DNL Workfront] per includere metadati con i documenti. Per informazioni sulla mappatura dei metadati, vedere [Configurare la mappatura dei metadati](../../administration-and-setup/configure-integrations/set-up-metadata-mapping.md).
@@ -158,7 +158,7 @@ Dopo aver creato l&#39;integrazione del documento personalizzato, è possibile r
 
 1. Nel pannello a sinistra, fai clic su **[!UICONTROL Documenti]** > **[!UICONTROL Integrazione personalizzata]**.
 
-1. Fare clic su **[!UICONTROL Aggiungi integrazione personalizzata]**.
+1. Fai clic su **[!UICONTROL Aggiungi integrazione personalizzata]**.
 1. Immetti le seguenti informazioni per configurare l’integrazione:
 
    <table style="table-layout:auto"> 
@@ -255,8 +255,8 @@ Per configurare [!DNL Workfront] per l&#39;invio di metadati a [!DNL Workfront D
 
 1. Fare clic su **[!UICONTROL Documenti]** > **[!UICONTROL Mappatura metadati]**.
 
-1. Nel campo **[!UICONTROL Seleziona campo Source per mappatura]**, inizia a digitare il nome del campo Workfront che desideri mappare a [!DNL Workfront DAM], quindi selezionalo quando lo visualizzi nell&#39;elenco.
-1. In **[!UICONTROL Seleziona campo di destinazione per mappatura]**, selezionare il campo [!DNL Workfront DAM] che si desidera compilare con le informazioni nel campo [!DNL Workfront] selezionato.
+1. Nel campo **[!UICONTROL Campo Source Select per mappatura]**, iniziare a digitare il nome del campo Workfront che si desidera mappare a [!DNL Workfront DAM], quindi selezionarlo quando viene visualizzato nell&#39;elenco.
+1. Nel campo di destinazione **[!UICONTROL Select per la mappatura]**, selezionare il campo [!DNL Workfront DAM] da compilare con le informazioni nel campo [!DNL Workfront] selezionato.
 
    >[!NOTE]
    >

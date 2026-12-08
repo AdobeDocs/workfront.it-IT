@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '1032'
+source-wordcount: '1036'
 ht-degree: 9%
 ---
 # Configurare gli aggiornamenti del sistema
@@ -135,17 +135,17 @@ Old:
 {{step-1-to-setup}}
 
 1. Nel pannello a sinistra, fai clic su **[!UICONTROL Interfaccia]**, quindi su **[!UICONTROL Aggiorna feed]**.
-1. (Facoltativo) Nella scheda **Campi tracciati**, fai clic su una delle seguenti schede secondarie, a seconda dei tipi di campi che desideri tracciare nel feed di aggiornamento:
+1. (Facoltativo) Nella scheda **Campi tracciati**, a seconda dei tipi di campi che si desidera tracciare nel feed di aggiornamento, selezionare una delle seguenti opzioni nel menu a discesa:
 
+   * **Tutti i campi**: visualizza un elenco di campi predefiniti e personalizzati.
    * **Campi predefiniti**: visualizza un elenco di campi predefiniti.
    * **Campi personalizzati**: visualizza un elenco di campi personalizzati. È necessario creare i campi personalizzati prima che siano disponibili nell’elenco.
-   * **Tutti i campi**: visualizza un elenco di campi predefiniti e personalizzati.
 
 1. Fai clic su **[!UICONTROL Aggiungi campi]**, quindi seleziona dall&#39;elenco a discesa l&#39;oggetto di cui desideri tenere traccia.
 
    La selezione manuale dei campi non è disponibile per tutti gli oggetti con un&#39;area Aggiornamenti.
 
-   Selezionare i campi per i seguenti oggetti:
+   Select dai campi per i seguenti oggetti:
 
    * Progetto
    * Attività
@@ -175,7 +175,7 @@ La scheda secondaria **[!UICONTROL Tutti i campi]** mostra sia i campi incorpora
 
 1. Nella scheda **[!UICONTROL Campi tracciati]**, selezionare la scheda secondaria **[!UICONTROL Tutti i campi]**. Vengono visualizzati sia i campi incorporati che quelli personalizzati attualmente tracciati.
 
-1. Seleziona il campo di cui vuoi interrompere il tracciamento, quindi fai clic sull&#39;icona **[!UICONTROL Rimuovi]** ![Rimuovi icona](assets/remove-icon.png).
+1. Select il campo di cui vuoi interrompere il tracciamento, quindi fai clic sull&#39;icona **[!UICONTROL Rimuovi]** ![Rimuovi icona](assets/remove-icon.png).
 
 1. Nella casella **[!UICONTROL Rimuovi campo]** visualizzata fare clic su **[!UICONTROL Sì, rimuovi]** per confermare.
 
@@ -266,7 +266,7 @@ Per configurare le azioni di cui tenere traccia [!DNL Workfront]:
 
 1. Fare clic sulla scheda **[!UICONTROL Azioni]**.
 
-1. Seleziona la casella di controllo di un’azione per abilitarla o deselezionala per disabilitarla.
+1. Select la casella di controllo di un’azione per abilitarla o deselezionarla per disabilitarla.
 1. Fai clic su **[!UICONTROL Salva]**.
 
    <span class="preview">Il pulsante **Salva** è stato rimosso dall&#39;ambiente di anteprima e le modifiche vengono salvate automaticamente. </span>

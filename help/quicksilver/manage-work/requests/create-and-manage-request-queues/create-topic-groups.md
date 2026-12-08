@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '483'
+source-wordcount: '514'
 ht-degree: 9%
 ---
 # Creare gruppi di argomenti
@@ -100,6 +100,8 @@ Per creare un Topic Group:
 1. Fai clic su **Gruppi di argomenti** nel pannello a sinistra.
 1. Fare clic su **Nuovo gruppo di argomenti**.
 
+   Viene visualizzata la casella **Nuovo gruppo di argomenti**.
+
    <!--   ![New topic group box](assets/new-topic-group-box-nwe-350x306.png) -->
 
 1. Specifica le seguenti informazioni:
@@ -113,3 +115,8 @@ Per creare un Topic Group:
    Per ulteriori informazioni sull&#39;invio di richieste, vedere [Creare e inviare richieste Adobe Workfront](../../../manage-work/requests/create-requests/create-submit-requests.md).
 
 1. Per modificare un Gruppo di argomenti esistente, seleziona la casella di controllo accanto al Gruppo di argomenti nell&#39;elenco Gruppi di argomenti, fai clic su **Modifica** nella barra delle azioni nella parte inferiore della schermata, quindi modifica i dettagli nella finestra visualizzata. Fai clic su **Salva** per salvare le modifiche.
+
+1. (Facoltativo) Fai clic su **Esporta** nell&#39;angolo superiore destro di un elenco di gruppi di argomenti per esportare l&#39;elenco nei seguenti tipi di file:
+
+   * CSV
+   * XLSX
