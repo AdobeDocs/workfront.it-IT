@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
+source-git-commit: fc4a98977aa187128daed5091bce6982d5978c32
 workflow-type: tm+mt
-source-wordcount: 1221
+source-wordcount: '1248'
 ht-degree: 3%
-
 ---
-
 # Comprendere la metriche del progetto
 
 Le metriche di progetto forniscono una visualizzazione generale in formato grafico delle prestazioni di un progetto.
@@ -123,7 +121,9 @@ Nell’area Metriche puoi vedere lo stato complessivo di un progetto e:
 * A chi sono assegnati elementi di lavoro aperti
 * Dettagli sulle attività o sui problemi scaduti o prossimi alla Data di completamento pianificata
 
-È inoltre possibile espandere ogni grafico per esaminare più da vicino le attività o i problemi relativi a una categoria specifica.
+Attività completate, incomplete e scadute, il grafico a barre delle attività, il grafico ad anello, il grafico a barre assegnatario e gli elenchi vengono aperti quando si fa clic su di essi.
+
+<!--old: You can also drill in to each chart to look more closely at tasks or issues in a specific category.-->
 
 Per ulteriori informazioni su come esaminare queste attività o questi problemi, consulta [Visualizza dettagli metriche](#view-metrics-details).
 
@@ -143,11 +143,12 @@ Gli indicatori di prestazioni chiave (KPI, Key Performance Indicators) vengono v
 
 Questi KPI sono suddivisi nelle seguenti categorie:
 
-| Attività completate | **Attività completate** mostra il numero di attività in stato Completato. Questo numero include anche le attività con uno stato personalizzato che equivale a Completato. |
+| Categorie KPI | Definizione |
 |---|---|
+| Attività completate | **Attività completate** mostra il numero di attività in stato Completato. Questo numero include anche le attività con uno stato personalizzato che equivale a Completato. |
 | Attività non completate | **Attività non completate** mostra il numero di attività che non sono in stato Completato o Chiuso o che sono in stato Completato. |
 | Attività in ritardo | **Attività scadute** mostra il numero di attività che hanno superato la data di completamento pianificata e che non sono in stato Completato o Chiuso o che sono in uno stato che equivale a Completato o Chiuso. |
-| Attività totali | **Attività totali** mostra il numero totale di attività nel progetto. |
+| Attività totali | **Attività totali** mostra il numero di attività nel progetto che non hanno sottoattività. Le attività padre non vengono conteggiate. <!--old: shows the total number of tasks in the project--> |
 
 >[!TIP]
 >
@@ -179,10 +180,11 @@ Il grafico ad anello sotto i KPI del progetto consente di esaminare il rapporto 
 
 ![Attività o problemi per stato completato](assets/tasks-issues-by-complete-status-350x250.png)
 
-Nel menu a discesa sopra il grafico, puoi selezionare:
+Nel menu a discesa sopra il grafico, è possibile selezionare i seguenti oggetti:
 
-| Tutte le attività | Selezionando **attività** puoi visualizzare il numero totale di attività nel progetto e il rapporto tra le attività completate e quelle incomplete. |
+| Oggetto | Descrizione |
 |---|---|
+| Tutte le attività | Se si seleziona **attività**, verranno visualizzate le attività del progetto che non hanno sottoattività <!--old: shows you the total number of tasks in the project--> e il rapporto tra le attività completate e quelle incomplete. Le attività padre non vengono conteggiate. |
 | Tutti i problemi | Selezionando **problemi** puoi vedere il numero totale di problemi nel progetto e il rapporto tra problemi completati e incompleti. |
 
 >[!TIP]
@@ -235,11 +237,11 @@ Il grafico a barre assegnatario mostra il numero di attività assegnate a ogni p
 
       Oppure
 
-      Selezionare un numero specifico per visualizzare le attività o i problemi relativi a una pagina specifica.
+      Select un numero specifico per visualizzare le attività o i problemi relativi a una pagina specifica.
 
       ![Paginazione](assets/pagination-300x152.png)
 
-   1. Seleziona un’attività o un problema per visualizzare ulteriori dettagli.
+   1. Select un&#39;attività o un problema per visualizzare ulteriori dettagli.
 
       L’attività o il problema viene aperto in una nuova scheda.
 
