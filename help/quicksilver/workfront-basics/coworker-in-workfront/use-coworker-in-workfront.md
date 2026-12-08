@@ -10,16 +10,12 @@ product_v2:
 feature_v2:
   - id: c042179c-157b-516d-b27c-e3bf303e8567
     internal-label: Get Started with Workfront
-source-git-commit: 4ce90527f9255cab318f64d6a489d0e81822bf4b
+source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
 workflow-type: tm+mt
-source-wordcount: '532'
+source-wordcount: '518'
 ht-degree: 8%
 ---
 # Utilizzare CX Enterprise Coworker in Workfront
-
->[!IMPORTANT]
->
->CX Enterprise Coworker non è attualmente disponibile per le organizzazioni del settore sanitario, finanziario o di altri settori con dati sensibili. L’Assistente AI è disponibile per queste organizzazioni. Per ulteriori informazioni, vedere [Panoramica dell&#39;Assistente AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
 
 Puoi accedere a CX Enterprise Coworker all’interno di Workfront.
 
@@ -30,7 +26,7 @@ Quando si utilizza Coworker in Workfront, è possibile utilizzare informazioni e
 
 Poiché Coworker fa parte di un ecosistema Adobe CX Enterprise più ampio, puoi utilizzare Coworker per lavorare con informazioni e oggetti in altri prodotti Adobe, nella barra a destra in Workfront oppure puoi passare da Workfront all’interfaccia di Adobe Coworker.
 
-Per ulteriori informazioni su Coworker e sulle sue funzionalità al di fuori di Workfront, consulta [Panoramica di Adobe CX Enterprise Coworker Chat](https://experienceleague.adobe.com/it/docs/coworker/content/chat/overview).
+Per ulteriori informazioni su Coworker e sulle sue funzionalità al di fuori di Workfront, consulta [Panoramica di Adobe CX Enterprise Coworker Chat](https://experienceleague.adobe.com/en/docs/coworker/content/chat/overview).
 
 
 ## Requisiti di accesso
@@ -80,14 +76,14 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
      * Fare riferimento a un oggetto
    * **Modalità pianificazione**: chiedi a Chat collaboratore di proporre un piano dettagliato e di sospendere l&#39;approvazione prima che venga eseguita l&#39;azione. Disattivala per consentire a Chat di Coworker di agire direttamente.
    * **Visualizzazione trascrizione**: controlla la quantità di attività interna di Chat collaboratori visualizzata: Normale, Attiva o Dettagliata.
-   * **Microfono**: dettare il messaggio con input vocale. Selezionare di nuovo per interrompere la registrazione.
+   * **Microfono**: dettare il messaggio con input vocale. Select per interrompere la registrazione.
    * **Invia**: invia il messaggio. Mentre Chat collaboratore risponde, questo diventa un controllo Stop che puoi utilizzare per interrompere.
 
-   Per informazioni dettagliate su queste azioni, consulta [La casella di input della chat](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box) nella documentazione di Adobe CX Enterprise Coworker.
+   Per informazioni dettagliate su queste azioni, consulta [La casella di input della chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#the-chat-input-box) nella documentazione di Adobe CX Enterprise Coworker.
 
 1. Per visualizzare e gestire le chat precedenti, fai clic sull&#39;icona Chat ![icona Chat](assets/ai-icon.png) nel pannello Collaboratore.
 
-   Per informazioni dettagliate sulle chat, consulta [Gestire le chat](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) nella documentazione di Adobe CX Enterprise Coworker.
+   Per informazioni dettagliate sulle chat, consulta [Gestire le chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) nella documentazione di Adobe CX Enterprise Coworker.
 1. Per espandere il pannello Collaboratore, fare clic sull&#39;icona Espandi ![icona Espandi](assets/coworker-expand-icon.png).
 1. Per accedere all&#39;interfaccia di Adobe CX Enterprise Coworker, fai clic sull&#39;icona App ![icona App](assets/apps-icon.png) nell&#39;angolo superiore destro della pagina e seleziona Collaboratore dall&#39;elenco delle app disponibili.
 
