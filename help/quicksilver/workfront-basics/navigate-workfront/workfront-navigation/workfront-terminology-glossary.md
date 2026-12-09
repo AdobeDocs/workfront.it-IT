@@ -62,9 +62,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '22039'
+source-wordcount: '22041'
 ht-degree: 97%
 ---
 # Glossario della terminologia di [!DNL Adobe Workfront]
@@ -985,7 +985,7 @@ La tabella seguente è un elenco dei termini comunemente utilizzati in Adobe Wor
    <p> È importante utilizzare il campo così come viene visualizzato nel database durante la scrittura di un raggruppamento, un filtro, una vista o un rapporto in modalità testo o durante la creazione di un campo calcolato.</p>
    <p>Per ulteriori informazioni, consulta <a href="../../../wf-api/general/api-explorer.md">API Explorer</a> e <a href="../../../reports-and-dashboards/reports/text-mode/understand-text-mode.md">Panoramica della modalità di testo</a>.</p>  
    <p>Per impostazione predefinita, Workfront include un set di campi che definiscono sia gli oggetti che le relative informazioni. Inoltre puoi creare campi personalizzati per definire gli oggetti, ma non puoi creare oggetti personalizzati.</p> 
-   <p>In Pianificazione di Workfront puoi creare campi personalizzati per tutti i tipi di record. I tipi di record Workfront sono disponibili con un numero molto limitato di campi. Dovrai creare tutti i campi da zero e associarli ai tipi di record. Per informazioni, consulta <a href="/help/quicksilver/planning/fields/fields-overview.md">Panoramica del campo</a>. </p> <p>Pianificazione di Workfront richiede una licenza aggiuntiva. </p>   
+   <p>In Pianificazione di Workfront puoi creare campi personalizzati per tutti i tipi di record. I tipi di record Workfront sono disponibili con un numero molto limitato di campi. Dovrai creare tutti i campi da zero e associarli ai tipi di record. Per informazioni, vedere <a href="/help/quicksilver/planning/fields/fields-overview.md">Panoramica dei campi di Workfront Planning</a>. </p> <p>Pianificazione di Workfront richiede una licenza aggiuntiva. </p>   
   </tr>
   <tr data-mc-conditions="SnippetConitions_MaturityModel.Ad hoc"> 
    <td>[!UICONTROL Filtro]</td> 
@@ -1710,7 +1710,7 @@ The designated full time equivalency for users. A full-time user should have 100
      <li> <p>Per i problemi, puoi aggiornare manualmente questo campo. Le ore pianificate del problema non vengono aggiunte alle ore pianificate del progetto. </p> <p><b>SUGGERIMENTO</b></p> <p>In un rapporto sui problemi, uno dei campi [!UICONTROL Ore pianificate] viene sostituito dal campo [!UICONTROL Lavoro]. Nel campo viene visualizzato il numero di ore pianificate per il problema. Per ulteriori informazioni, consulta i campi “lavoro” o “[!UICONTROL Lavoro]” in questa tabella. </p> </li> 
     </ul> 
     <ul> 
-     <li> <p>Per le attività, puoi aggiornare manualmente questo campo quando il [!UICONTROL Tipo di durata] dell’attività è [!UICONTROL Assegnazione calcolata] o [!UICONTROL Semplice]. Questo campo viene calcolato da [!DNL Workfront] quando il tipo di durata  dell'attività è [!UICONTROL Lavoro calcolato] o [!UICONTROL Impegno guidato].<br>Per informazioni su [!UICONTROL Durata attività], vedere l'articolo <a href="../../../manage-work/tasks/taskdurtn/task-duration-and-duration-type.md" class="MCXref xref">Panoramica sull'attività [!UICONTROL Durata] e [!UICONTROL Tipo di durata]</a>.</p> </li> 
+     <li> <p>Per le attività, puoi aggiornare manualmente questo campo quando il [!UICONTROL Tipo di durata] dell’attività è [!UICONTROL Assegnazione calcolata] o [!UICONTROL Semplice]. Questo campo viene calcolato da [!DNL Workfront] quando il tipo di durata [!UICONTROL] dell'attività è [!UICONTROL Lavoro calcolato] o [!UICONTROL Impegno guidato].<br>Per informazioni su [!UICONTROL Durata attività], vedere l'articolo <a href="../../../manage-work/tasks/taskdurtn/task-duration-and-duration-type.md" class="MCXref xref">Panoramica sull'attività [!UICONTROL Durata] e [!UICONTROL Tipo di durata]</a>.</p> </li> 
     </ul> 
     <ul> 
      <li> <p>Per i progetti, [!DNL Workfront] calcola le ore pianificate aggiungendo tutte le ore pianificate da tutte le attività del progetto. </p> </li> 

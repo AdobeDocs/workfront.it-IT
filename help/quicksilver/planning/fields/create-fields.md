@@ -6,7 +6,7 @@ role: User, Admin
 author: Alina
 recommendations: noDisplay, noCatalog
 exl-id: 7e2bb0ee-5f25-4307-9fec-876590c0ae1a
-last-update: 2026-04-01T18:23:03.000Z
+last-update: '2026-04-01T18:23:03.000Z'
 git-commit-file: c04fc32836179ccbd80a7de3978493caf8ba8670
 TQID: 'https://experienceleague.adobe.com/S5Cb-wdfeCKuogJgIlfVZ-J3rUn0ca0NG1-SSD2SPJA'
 product_v2:
@@ -17,13 +17,9 @@ feature_v2:
     internal-label: Administration
   - id: f48b5020-b9cd-4d99-bc6e-42c35e90c1f8
     internal-label: Integrations
-  - id: a0dacc9f-0e23-495b-8e9f-a77c2e60b40c
-    internal-label: Work management
 subfeature_v2:
   - id: e147ce9d-7675-49bd-8a32-44f27d865560
     internal-label: Get started
-  - id: eb361af2-3e4f-4a79-b5f3-7a344ac5794c
-    internal-label: Workfront Planning
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
@@ -32,13 +28,13 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '6327'
+source-wordcount: '6329'
 ht-degree: 1%
 ---
 <!--
-Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=it ??
+Should the structure of this article be like this other one: https://experienceleague.adobe.com/docs/workfront/using/administration-and-setup/customize/custom-forms/custom-form-builder/use-the-custom-form-builder/add-a-custom-field-to-a-custom-form.html?lang=en ??
 -->
 
 <!--
@@ -72,7 +68,7 @@ In Workfront Planning è possibile creare i campi nei modi seguenti:
 * [Importando i tipi di record utilizzando un file Excel o CSV](#create-fields-when-importing-record-types-from-a-csv-or-excel-file)
 * [Importando copie dei campi Workfront esistenti](#create-fields-by-importing-them-from-workfront)
 
-Per ulteriori informazioni sui campi di Workfront Planning, vedere [Panoramica campo](/help/quicksilver/planning/fields/fields-overview.md).
+Per ulteriori informazioni sui campi di Workfront Planning, vedere [Panoramica dei campi di Workfront Planning](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Requisiti di accesso
 
@@ -496,7 +492,7 @@ I campi a selezione singola acquisiscono informazioni aggiuntive in qualsiasi fo
    * **Nome**: il nome del campo, come verrà visualizzato in una tabella o nella pagina record. <!--ensure they updated this; and update the screen shot: it used to be "Label"-->
    * **Descrizione**: informazioni aggiuntive sul campo. La descrizione di un campo viene visualizzata quando si passa il puntatore del mouse sulla colonna del campo in una tabella o quando si fa clic sull&#39;icona delle informazioni accanto al nome del campo nella pagina dei dettagli del record.
    * **Formato data**: tipo di formato data che si desidera visualizzare in questo campo. <!--update this casing - submitted bug for it-->
-   * Selezionare uno dei formati seguenti:
+   * Select dai seguenti formati:
      * **Breve**: 6/9/26
      * **Medium**: 9 giugno 2026
      * **Lungo** 9 giugno 2026
@@ -506,7 +502,7 @@ I campi a selezione singola acquisiscono informazioni aggiuntive in qualsiasi fo
 
      * **24ore**: ad esempio: 18:00
      * **12hr**: ad esempio: 18:00
-     * **Mostra lo stesso fuso orario a tutti gli utenti**, quindi seleziona un **fuso orario**: seleziona questa opzione se desideri mostrare lo stesso timestamp per tutte le persone che visualizzano il campo, indipendentemente dal fuso orario dell&#39;utente. Il fuso orario selezionato viene aggiunto all’intestazione della colonna per questo campo.
+     * **Mostra lo stesso fuso orario a tutti gli utenti**, quindi seleziona un **fuso orario**: Select se vuoi mostrare lo stesso timestamp per tutte le persone che visualizzano il campo, indipendentemente dal fuso orario dell&#39;utente. Il fuso orario selezionato viene aggiunto all’intestazione della colonna per questo campo.
    * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
 1. Fai clic su **Crea**.
@@ -625,7 +621,7 @@ I tipi di campo Valuta acquisiscono le informazioni in un formato numerico prece
    ><span class="preview">Solo i campi di tipo Valuta richiedono autorizzazioni per i dati finanziari. Per informazioni, vedere [Concedere l&#39;accesso ai dati finanziari](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).</span>
 
 
-   * **Consenti numeri negativi**: selezionare questa opzione se si desidera consentire valori di valuta negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
+   * **Consenti numeri negativi**: Select questa opzione per consentire valori di valuta negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
    * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
    >[!NOTE]
@@ -692,7 +688,7 @@ Per ulteriori informazioni, vedere [Panoramica dei campi formula](/help/quicksil
    >
    >* È possibile fare riferimento a un campo che si trova a una distanza massima di 4 campi (e oggetti) dal tipo di record corrente. Ad esempio, se si crea un campo formula per un tipo di record Attività (1) e l&#39;Attività è connessa al tipo di record Campagna (2) che è connesso a un progetto Workfront (3), è possibile fare riferimento al campo Budget del progetto (4) nella formula che si sta creando per il tipo di record Attività.
    >
-   >![Esempio di formula budget progetto quattro campi rimossi &#x200B;](assets/formula-example-project-budget-four-fields-removed.png)
+   >![Esempio di formula budget progetto quattro campi rimossi ](assets/formula-example-project-budget-four-fields-removed.png)
    >
 
 1. (Facoltativo) Fare clic su **Ingrandisci** per aprire la casella Formula in un&#39;area più ampia.
@@ -722,7 +718,7 @@ Per ulteriori informazioni, vedere [Panoramica dei campi formula](/help/quicksil
      >
      >Se il risultato della formula non corrisponde al formato selezionato, il campo visualizza un messaggio di errore.
 
-1. &#x200B;
+1. 
    * Aggiorna il campo **Accesso al campo** per indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
 1. Fai clic su **Crea**.
@@ -750,7 +746,7 @@ Per ulteriori informazioni, vedere [Panoramica dei campi formula](/help/quicksil
 1. Aggiungi le seguenti informazioni nella scheda **Nuovo campo**:
    * **Nome**: il nome del campo, come verrà visualizzato in una tabella o nella pagina record.
    * **Descrizione**: informazioni aggiuntive sul campo. La descrizione di un campo viene visualizzata quando si passa il puntatore del mouse sulla colonna del campo in una tabella o quando si fa clic sull&#39;icona delle informazioni accanto al nome del campo nella pagina dei dettagli del record.
-   * **Consenti più valori**: selezionare questa opzione se si desidera consentire agli utenti di aggiungere più utenti in questo campo. Questa opzione è deselezionata per impostazione predefinita.
+   * **Consenti più valori**: Select questa opzione se si desidera consentire agli utenti di aggiungere più utenti in questo campo. Questa opzione è deselezionata per impostazione predefinita.
 
    >[!NOTE]
    >
