@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 21c508e2d95c9b73d1ffeaf2f5c701b9e3ef7a9b
+source-git-commit: ca8fd07ac9e45dcb79983bf0278a18a0c3b86550
 workflow-type: tm+mt
 source-wordcount: '481'
 ht-degree: 93%
@@ -71,19 +71,6 @@ Benvenuti nella pagina Home della documentazione tecnica e del prodotto Adobe Wo
 * [Panoramica sul rilascio del primo trimestre 2025](/help/quicksilver/product-announcements/product-releases/25-q1-release-activity/25-q1-release-overview.md)
 * [Attività sulla versione di Pianificazione di Adobe Workfront](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)
 * [Attività sulla versione di Adobe Workfront Fusion](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md)
-
-<!--
-
->[!TAB 2024 releases]
-
-* [First Quarter 2024 release overview](/help/quicksilver/product-announcements/product-releases/24-q1-release-activity/24-q1-release-overview.md)
-* [Second Quarter 2024 release overview](/help/quicksilver/product-announcements/product-releases/24-q2-release-activity/24-q2-release-overview.md)
-* [Third Quarter 2024 release overview](/help/quicksilver/product-announcements/product-releases/24-q3-release-activity/24-q3-release-overview.md)
-* [Fourth Quarter 2024 release overview](/help/quicksilver/product-announcements/product-releases/24-q4-release-activity/24-q4-release-overview.md)
-* [Adobe Workfront Fusion release activity](https://experienceleague.adobe.com/it/docs/workfront-fusion/using/fusion-release-activity/fusion-release-activity)
-* [Adobe Workfront Planning Fourth Quarter 2025 release activity](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-24-q4.md)
-
--->
 
 >[!TAB Beta]
 
@@ -152,7 +139,7 @@ La ricerca della documentazione può essere più efficiente con alcuni approcci 
 ### Esplorare le sezioni di apprendimento e formazione
 
 * **Materiale per la formazione**: vai alla pagina [Formazione Workfront](https://experienceleague.adobe.com/it/browse/workfront) per una libreria di video e articoli di formazione progettati per aiutarti a comprendere meglio le funzioni e le impostazioni di Workfront. Puoi anche accedere ai materiali di formazione a pagamento all’indirizzo [learning.adobe.com](https://learning.adobe.com/).
-* **Corsi**: trova [corsi di apprendimento strutturati](https://experienceleague.adobe.com/home?lang=it&Solution=Workfront#courses) che ti guidano attraverso l’utilizzo di varie funzioni di Workfront in una sequenza logica.
+* **Corsi**: trova [corsi di apprendimento strutturati](https://experienceleague.adobe.com/home?Solution=Workfront#courses) che ti guidano attraverso l’utilizzo di varie funzioni di Workfront in una sequenza logica.
 
 ### Trovare risposte nei forum della community
 
