@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '4290'
+source-wordcount: '4276'
 ht-degree: 1%
 ---
 # Utilizzare gli elenchi avanzati
@@ -99,8 +99,9 @@ Di seguito sono riportati alcuni tipi di elenchi di oggetti di Workfront che uti
 | Visualizzazione amministrazione bacheche | Bacheche > Visualizzazione amministratore |
 | Documenti sull’archiviazione cloud di Adobe | Progetto, attività, problema, portfolio, programma, modello, attività modello > Documenti |
 | Elenchi di piani scenario <!--and initiatives--> | Menu principale > Scenari |
-| Elenchi di obiettivi e indicatori di progresso | <ul><li>Menu principale > Obiettivi</li><li>Menu principale > Obiettivi > Indicatori di avanzamento</li></ul> |
+
 <!--
+| Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
 | <span class="preview">List of iterations</span> | <span class="preview">Team > Iterations</span> |
 | <span class="preview">List of risks on a project</span> | <span class="preview">Project > Risks</span> |
 | <span class="preview">List of schedules</span> | <span class="preview">Setup > Schedules</span> |
@@ -188,7 +189,7 @@ Nell&#39;elenco:
 
 È possibile utilizzare la barra delle azioni di un elenco avanzato per modificare gli elementi dell&#39;elenco. Non tutte le barre delle azioni includono le stesse opzioni. Inoltre, alcuni elenchi potrebbero non consentirti di selezionare elementi e la barra delle azioni non è disponibile.
 
-1. Select la casella di controllo accanto a un elemento in un elenco avanzato.
+1. Selezionare la casella di controllo accanto a un elemento in un elenco avanzato.
 
    La barra delle azioni viene visualizzata nella parte inferiore dello schermo.
 
@@ -249,7 +250,7 @@ Alcune colonne consentono di salvare un nome personalizzato per il titolo della 
 
 1. Passa il puntatore del mouse sulla colonna, quindi fai clic sulla freccia giù e seleziona **Rinomina**.
 
-   ![Seleziona Rinomina nella colonna](assets/glist-rename-or-sort-column.png)
+   ![Rinomina Select nella colonna](assets/glist-rename-or-sort-column.png)
 
 1. Nella finestra di dialogo **Rinomina** digitare il nome della colonna nel campo **Etichetta personalizzata** e fare clic su **Salva**.
 

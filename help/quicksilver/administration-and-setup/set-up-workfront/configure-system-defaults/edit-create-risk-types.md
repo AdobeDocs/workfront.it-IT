@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '645'
-ht-degree: 6%
+source-wordcount: '558'
+ht-degree: 7%
 ---
 # Modificare e creare tipi di rischio
 
@@ -40,9 +40,11 @@ ht-degree: 6%
 
 <!--remove preview and production references-->
 
-<span class="preview">Le informazioni contenute in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti. Dopo il rilascio in anteprima, le stesse funzioni sono disponibili mensilmente nell’ambiente di produzione per i clienti che hanno abilitato i rilasci rapidi. </span>
+<!--
+<span class="preview">The information on this page refers to functionality not yet generally available. It is available only in the Preview environment for all customers. After the release to Preview, the same features are also available monthly in the Production environment for customers who enabled fast releases. </span>   
 
-<span class="preview">Per informazioni sulle versioni rapide, vedere [Abilitare o disabilitare le versioni rapide per l&#39;organizzazione](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+<span class="preview">For information about fast releases, see [Enable or disable fast releases for your organization](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/enable-fast-release-process.md). </span>
+-->
 
 Adobe Workfront dispone di una serie di tipi di rischio predefiniti che è possibile associare ai progetti nella fase di pianificazione per identificare potenziali ostacoli prima dell’approvazione di qualsiasi lavoro.
 
@@ -105,8 +107,8 @@ Per aumentare il numero di tipi di rischio nell’istanza di Workfront, puoi eff
 {{step-1-to-setup}}
 
 1. Fare clic su **[!UICONTROL Tipi di rischio]**.
-1. Seleziona il tipo di rischio da modificare.
-1. Fai clic sull&#39;icona **[!UICONTROL Modifica]**.
+1. Select il tipo di rischio che desideri modificare.
+1. Fai clic sull&#39;icona **[!UICONTROL Modifica]** sulla barra blu nella parte inferiore dell&#39;elenco.
 
    Viene visualizzata la casella [!UICONTROL **Modifica tipo di rischio**].
 
@@ -124,32 +126,37 @@ Per aumentare il numero di tipi di rischio nell’istanza di Workfront, puoi eff
 
 1. (Facoltativo) Per eliminare un tipo di rischio, selezionalo nell&#39;elenco, quindi fai clic sull&#39;icona [!UICONTROL **Elimina**], quindi fai clic su [!UICONTROL **Sì, Elimina**]. Il tipo di rischio viene eliminato e non può essere recuperato.
 
-1. (Facoltativo) Per esportare un elenco di tipi di rischio, fai clic sull&#39;icona [!UICONTROL **Esporta**]. Puoi esportare i seguenti tipi di file:
+1. (Facoltativo) Per esportare un elenco di tipi di rischio, fare clic su [!UICONTROL **Esporta**]. Puoi esportare i seguenti tipi di file:
 
-   <!--* In the Production environment:-->
+* Excel (xlsx)
+* CSV
 
-   * PDF
-   * Excel
-   * Excel (xlsx)
-   * Delimitato in tabella
-   * CSV
-
-   <!--
-    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
-    <div class="preview">
-
-    * In the Preview environment: 
-
-      * CSV
-      * XLSX 
-    </div>
+  <!--
+      * PDF
+      * Excel
+      * Tab Delimited
     -->
 
-   >[!TIP]
-   >
-   >   Nell’ambiente di produzione, puoi selezionare prima un numero limitato di tipi di rischio, quindi esportarli per un elenco più piccolo.
-   >
-   > <span class="preview">Questa funzionalità è stata rimossa dall&#39;ambiente di anteprima.</span> <!--not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??-->
+
+  <!--
+    PM confirmed that these lists should be the same: https://workfront.slack.com/archives/C05DPT67BD3/p1788465805975249?thread_ts=1788436678.273019&cid=C05DPT67BD3 
+      <div class="preview">
+      * In the Preview environment: 
+        * CSV
+        * XLSX 
+      </div>
+    -->
+
+<!--
+  >[!TIP]
+  >
+  >In the Production environment, you can first select a limited number of risk types, and then export them for a smaller list.
+  ><span class="preview">This capability has been removed from the Preview environment.</span> 
+-->
+
+<!--
+not sure if this should be logged as a bug because it's not working with the new Gtable list in Preview??
+-->
 
 ### Creare tipi di rischio {#create-risk-types}
 
@@ -163,13 +170,11 @@ Per aumentare il numero di tipi di rischio nell’istanza di Workfront, puoi eff
 
    Oppure
 
-   Fare clic su [!UICONTROL **Aggiungi altri tipi di rischio**] nell&#39;angolo inferiore sinistro dell&#39;elenco dei tipi di rischio per aggiungere i tipi di rischio in linea.
-
-   Viene visualizzata la casella **Nuovo tipo di rischio**.
+   Fai clic su [!UICONTROL **Nuova riga**] nella parte inferiore dell&#39;elenco dei tipi di rischio per aggiungere i tipi di rischio in linea.
 
    ![Casella nuovo tipo di rischio](assets/new-risk-type-box.png)
 
-1. Aggiungi un **[!UICONTROL Nome]** (obbligatorio) e una **[!UICONTROL Descrizione]** (facoltativo) per il tipo di rischio.
+1. (Condizionale) Se hai aperto la casella **Nuovo tipo di rischio**, aggiungi **[!UICONTROL Nome]** (obbligatorio) e **[!UICONTROL Descrizione]** (facoltativo) per il tipo di rischio.
 
    I campi **[!UICONTROL Nome]** e **[!UICONTROL Descrizione]** contengono un limite di 50 caratteri.
 

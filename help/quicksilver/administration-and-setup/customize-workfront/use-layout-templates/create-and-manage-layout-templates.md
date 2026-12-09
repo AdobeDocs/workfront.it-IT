@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c001918f8b5d59acee1211a5a655ac8b1a478744
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '559'
-ht-degree: 8%
+source-wordcount: '577'
+ht-degree: 9%
 ---
 # Creare e gestire modelli di layout
 
@@ -105,11 +105,11 @@ Per ulteriori informazioni sui modelli layout, vedere [Modelli layout](../../../
    Per modificare un modello di layout:
 
    * Fare clic sul nome del modello di layout che si desidera modificare oppure
-   * <span class="preview">Selezionare la casella di controllo accanto al modello di layout nell&#39;elenco e fare clic su **Modifica** nella barra delle azioni nella parte inferiore dello schermo.</span>
+   * <span class="preview">Select la casella di controllo accanto al modello di layout nell&#39;elenco e fare clic su **Modifica** nella barra delle azioni nella parte inferiore dello schermo.</span>
 
      Per informazioni sulla barra delle azioni e altre funzionalità degli elenchi avanzati, vedere [Utilizzare elenchi avanzati](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
-1. Se si sta creando un nuovo modello di layout, digitare un **Nome modello di layout** e (facoltativo) una **Descrizione**.
+1. Se si sta creando un modello di layout, digitare un **Nome modello di layout** e (facoltativo) una **Descrizione**.
 
 1. Personalizza le aree dell’interfaccia utente, come descritto nei seguenti articoli:
 
@@ -123,6 +123,10 @@ Per ulteriori informazioni sui modelli layout, vedere [Modelli layout](../../../
    * [Personalizzare la pagina di destinazione utilizzando un modello di layout](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-landing-page.md)
    * [Personalizzare filtri, visualizzazioni e raggruppamenti utilizzando un modello di layout](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-fvg-list-controls-layout-template.md)
    * [Personalizzare la terminologia dell’interfaccia utente utilizzando un modello di layout](../../../administration-and-setup/customize-workfront/use-layout-templates/customize-terminology.md)
+1. (Facoltativo) Fare clic su Esporta per esportare un elenco di modelli di layout in un file dei seguenti formati:
+
+   * CSV
+   * XLSX
 
 1. Continua a testare il modello di layout e a renderlo disponibile agli utenti, come descritto negli articoli seguenti:
 

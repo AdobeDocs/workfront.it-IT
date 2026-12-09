@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 00c44bda4c719c94bd974cca133a0d8faf47612a
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '991'
+source-wordcount: '1012'
 ht-degree: 6%
 ---
 # Creare argomenti coda
@@ -156,7 +156,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Moduli personalizzati</strong> </td> 
-      <td>Selezionare i moduli personalizzati da associare all'argomento della coda. È necessario creare moduli personalizzati per i problemi prima di associarli agli argomenti della coda. Per informazioni sulla creazione di moduli personalizzati, vedere <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">Creare un modulo personalizzato</a>.</td> 
+      <td>Select qualsiasi modulo personalizzato che si desidera associare all’argomento della coda. È necessario creare moduli personalizzati per i problemi prima di associarli agli argomenti della coda. Per informazioni sulla creazione di moduli personalizzati, vedere <a href="/help/quicksilver/administration-and-setup/customize-workfront/create-manage-custom-forms/form-designer/design-a-form/design-a-form.md">Creare un modulo personalizzato</a>.</td> 
      </tr> 
      <tr> 
       <td role="rowheader"><strong>Approvazione predefinita</strong></td> 
@@ -182,7 +182,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
       <td role="rowheader"><strong>Tipi di richiesta</strong> </td> 
       <td> <p>Scegliere il tipo di richieste archiviate dall'argomento coda. Le opzioni visibili sono impostate nella scheda <strong>Dettagli coda</strong> del progetto. Questo è un campo obbligatorio. </p> 
        <p><b>NOTA</b>:</p>
-      <p>I tipi vengono visualizzati come selezione nell'area Richieste solo se il tipo di richiesta è selezionato nelle pagine Dettagli coda e Argomento coda. Per informazioni sulla configurazione dell'area Dettagli coda di un progetto, vedere <a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">Creare una coda di richieste</a>. </p> <p>Selezionare uno dei tipi seguenti:</p> 
+      <p>I tipi vengono visualizzati come selezione nell'area Richieste solo se il tipo di richiesta è selezionato nelle pagine Dettagli coda e Argomento coda. Per informazioni sulla configurazione dell'area Dettagli coda di un progetto, vedere <a href="../../../manage-work/requests/create-and-manage-request-queues/create-request-queue.md" class="MCXref xref">Creare una coda di richieste</a>. </p> <p>Select dei seguenti tipi:</p> 
        <ul> 
         <li>Segnalazione Bug</li> 
         <li>Ordine di modifica</li> 
@@ -197,6 +197,10 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 1. Fai clic su **Salva**.\
    L&#39;argomento Coda è ora disponibile ed è visibile nell&#39;area Richieste di Workfront, dopo aver selezionato una coda di richieste e un gruppo di argomenti.
+1. (Facoltativo) Fai clic su **Esporta** in un elenco di argomenti della coda per esportare l&#39;elenco in uno dei seguenti file:
+
+   * CSV
+   * XLSX
 
 ## Modificare un argomento coda
 
@@ -204,7 +208,7 @@ Per modificare un argomento della coda esistente:
 
 1. Passare al progetto o al modello contenente l&#39;argomento coda che si desidera modificare.
 1. Fai clic su **Argomenti coda** nel pannello a sinistra.
-1. Selezionare la casella di controllo accanto all&#39;argomento della coda che si desidera modificare e fare clic su **Modifica** nella barra blu delle azioni nella parte inferiore dello schermo.
+1. Select la casella di controllo accanto all&#39;argomento della coda che si desidera modificare e fare clic su **Modifica** nella barra blu delle azioni nella parte inferiore della schermata.
 
 Per informazioni sulle opzioni di modifica disponibili, vedere [Creare un argomento coda](#create-a-queue-topic) in questo articolo.
 

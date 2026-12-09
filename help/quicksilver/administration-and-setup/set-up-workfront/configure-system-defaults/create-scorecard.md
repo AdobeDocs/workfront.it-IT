@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
 workflow-type: tm+mt
-source-wordcount: '847'
+source-wordcount: '868'
 ht-degree: 4%
 ---
 # Creare una scorecard
@@ -113,12 +113,12 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL punti negativi]</td> 
-      <td>Selezionare questa opzione per indicare che [!DNL Workfront] deve sottrarre dal totale dei punti possibili. Non è possibile aggiungere punteggi negativi al numero massimo di punti possibile di una scorecard.</td> 
+      <td>Select questa opzione per indicare che [!DNL Workfront] deve sottrarre dal totale i punti possibili. Non è possibile aggiungere punteggi negativi al numero massimo di punti possibile di una scorecard.</td> 
      </tr> 
      <tr> 
       <td role="rowheader">Tipo di visualizzazione </td> 
-      <td>Selezionare <strong>[!UICONTROL Value(0-100)]</strong> per visualizzare un campo numerico nella scorecard in cui gli utenti possono specificare un valore compreso tra 0 e 100.<p>In alternativa, selezionare <strong>[!UICONTROL elenco a discesa]</strong> o <strong>[!UICONTROL pulsanti di scelta]</strong> per creare una risposta che gli utenti possono specificare utilizzando tale controllo. Fare clic su <strong>[!UICONTROL Add Answer]</strong>, quindi digitare il <strong>[!UICONTROL Value]</strong> in punti percentuali per questa risposta, nel caso che sia soddisfatta. Se si sceglie 100%, il numero di punti assegnati per questa domanda viene raggiunto completamente. Se si desidera indicare che la risposta contiene solo una parte del totale di punti assegnati a questa domanda, selezionare un valore percentuale inferiore. Ad esempio, se la domanda è valutata a 10 punti e si desidera che la risposta contenga 5 di tali punti, scegliere 50% per il valore.</p>
-      <p>Selezionare <strong>[!UICONTROL Predefinito]</strong> se si desidera indicare che questa risposta è quella predefinita.</strong></p>
+      <td>Select <strong>[!UICONTROL Value(0-100)]</strong> se si desidera visualizzare un campo numerico nella scorecard in cui gli utenti possono specificare un valore compreso tra 0 e 100.<p>In alternativa, selezionare <strong>[!UICONTROL elenco a discesa]</strong> o <strong>[!UICONTROL pulsanti di scelta]</strong> per creare una risposta che gli utenti possono specificare utilizzando tale controllo. Fare clic su <strong>[!UICONTROL Add Answer]</strong>, quindi digitare il <strong>[!UICONTROL Value]</strong> in punti percentuali per questa risposta, nel caso che sia soddisfatta. Se si sceglie 100%, il numero di punti assegnati per questa domanda viene raggiunto completamente. Se si desidera indicare che la risposta contiene solo una parte del totale di punti assegnati a questa domanda, selezionare un valore percentuale inferiore. Ad esempio, se la domanda è valutata a 10 punti e si desidera che la risposta contenga 5 di tali punti, scegliere 50% per il valore.</p>
+      <p>Select <strong>[!UICONTROL Predefinito]</strong> se si desidera indicare che questa risposta è quella predefinita.</strong></p>
      </tr> 
     </tbody> 
    </table>
@@ -145,7 +145,7 @@ Puoi creare una scorecard copiandone e modificandone una esistente.
 {{step-1-to-setup}}
 
 1. Fai clic su **[!UICONTROL Scorecard]** nel pannello a sinistra.
-1. Seleziona una scorecard nell&#39;elenco, quindi fai clic su **Copia** nella parte superiore dell&#39;elenco delle scorecard <span class="preview"> o su **Copia** ![Copia icona scorecard](assets/copy-scorecard-icon.png) nella parte inferiore dell&#39;elenco</span>.
+1. Select una scorecard nell&#39;elenco, quindi fare clic su **Copia** nella parte superiore dell&#39;elenco delle scorecard <span class="preview"> o **Copia** ![Copia l&#39;icona della scorecard](assets/copy-scorecard-icon.png) nella parte inferiore dell&#39;elenco</span>.
 
    Viene visualizzata la casella della scorecard **Copia**.
 
@@ -164,6 +164,7 @@ Puoi creare una scorecard copiandone e modificandone una esistente.
 1. Fai clic su **Salva**.
 
    In questo modo viene creata una nuova scorecard con le stesse informazioni di quella originale. Ora i project manager possono allegarlo al proprio caso aziendale di progetto.
+1. (Facoltativo) Fai clic su **Esporta**, quindi scegli **CSV** o **XLSX** per esportare un elenco di scorecard in un file Excel o separato da virgole.
 
 ## Applicare una scorecard a un progetto
 
