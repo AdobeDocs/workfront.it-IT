@@ -32,13 +32,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 2229
-ht-degree: 5%
-
+source-wordcount: '2554'
+ht-degree: 4%
 ---
-
 # Copiare e spostare le attività modello
 
 <!--Audited: 05/2026-->
@@ -110,33 +108,48 @@ Quando copi le attività modello, tieni presente quanto segue:
 
 * Le seguenti informazioni non vengono trasferite all&#39;attività copiata:
 
-   * Le Milestone
+  * Le Milestone
 
 * È possibile selezionare di copiare alcuni elementi associati all&#39;attività modello nell&#39;attività copiata durante il processo di copia. Tuttavia, per impostazione predefinita, i seguenti oggetti non vengono trasferiti all&#39;attività copiata:
 
-   * Commenti utente
+  * Commenti utente
 
 * I moduli personalizzati vengono copiati con l&#39;attività modello quando si copia un&#39;attività modello. Le informazioni contenute nei campi personalizzati vengono trasferite alla nuova attività modello solo quando si seleziona di copiare i dati personalizzati.
 
 * Per impostazione predefinita, i seguenti elementi vengono trasferiti all&#39;attività modello copiata:
 
-   * Sottoattività
+  * Sottoattività
 
 Quando si spostano le attività modello, considera quanto segue:
 
 * Per impostazione predefinita, le informazioni seguenti vengono trasferite all&#39;attività spostata:
 
-   * Moduli personalizzati e informazioni sui campi personalizzati
-   * Sottoattività
-   * Commenti utente
+  * Moduli personalizzati e informazioni sui campi personalizzati
+  * Sottoattività
+  * Commenti utente
 
 * Le seguenti informazioni non vengono trasferite all&#39;attività spostata:
 
-   * Milestone.
+  * Milestone.
 
-* Non puoi copiare o spostare un’attività modello da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe. Anche il contrario è vero. L&#39;istanza di Workfront potrebbe non disporre di entrambi i tipi di archiviazione dei documenti.
+* È possibile copiare o spostare un&#39;attività modello tra modelli che utilizzano lo stesso modello di archiviazione. Puoi anche copiare o spostare un’attività modello da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe. Non puoi copiare o spostare un’attività modello da un modello di archiviazione cloud Adobe a un modello di archiviazione Workfront legacy. L&#39;istanza di Workfront potrebbe non disporre di entrambi i tipi di archiviazione dei documenti.
 
-  Per informazioni, consulta [Panoramica sulla gestione dei documenti per progetti e oggetti correlati](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Per ulteriori informazioni, vedere [Portabilità dell&#39;oggetto](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Quando copi un’attività modello da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe:
+
+  * Le sottoattività sono incluse nella copia.
+  * Documenti, cartelle di file, bozze e approvazioni di lavoro non vengono copiati.
+  * Gli allegati del documento nei commenti non vengono copiati.
+
+* Quando sposti un’attività modello da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe:
+
+  * Le sottoattività vengono spostate con l&#39;attività modello.
+  * I documenti, le cartelle di file, le bozze e i flussi di lavoro di approvazione rimangono sul modello originale.
+  * Le approvazioni del lavoro e i collegamenti agli oggetti di risoluzione vengono rimossi.
+  * Gli allegati del documento nei commenti vengono rimossi.
+
+* Quando copi o sposti un’attività modello da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe, Workfront rinomina automaticamente l’attività modello e le relative sottoattività se i loro nomi non seguono le regole di denominazione dell’archiviazione cloud Adobe. Per ulteriori informazioni, vedere [Regole di denominazione degli oggetti](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copia attività modello
 
@@ -146,7 +159,7 @@ Quando si spostano le attività modello, considera quanto segue:
 1. Fai clic su **Attività modello** nel pannello a sinistra.
 1. Esegui una delle operazioni seguenti:
    * Fare clic sul nome di un&#39;attività modello per aprirla.
-   * Selezionare una o più attività modello nell&#39;elenco.
+   * Select: una o più attività modello nell&#39;elenco.
 1. (Condizionale) Fai clic sull&#39;icona ![Altro **del menu** Altro](assets/more-icon.png) nella parte superiore dell&#39;elenco delle attività modello o a destra del nome dell&#39;attività modello se hai aperto l&#39;attività, quindi fai clic su **Copia in** o **Copia**, a seconda di dove accedi all&#39;opzione Copia da.
 Viene visualizzata la casella Copia attività modello (Copy Template Task).
    ![Casella attività Copia modello](assets/copy-template-task-box-unshimmed.png)
@@ -156,7 +169,7 @@ Viene visualizzata la casella Copia attività modello (Copy Template Task).
    >
    >Questo campo è inattivo e non è modificabile quando si seleziona per copiare più attività modello in un elenco. Puoi passare il cursore del mouse sul campo Nome attività modello per visualizzare un elenco di tutte le attività modello selezionate.
 
-1. Inizia a digitare il nome del **modello di destinazione** in cui desideri copiare l&#39;attività modello nel campo **Seleziona modello di destinazione**, quindi selezionalo quando viene visualizzato nell&#39;elenco.
+1. Inizia a digitare il nome del **modello di destinazione** in cui desideri copiare l&#39;attività modello nel campo **modello di destinazione Select**, quindi selezionalo quando viene visualizzato nell&#39;elenco.
 
    >[!TIP]
    >
@@ -166,9 +179,9 @@ Viene visualizzata la casella Copia attività modello (Copy Template Task).
 
    >[!TIP]
    >
-   >È necessario scegliere un modello con un tipo di memorizzazione del documento simile. Non è possibile copiare le attività modello in un modello con un tipo di archiviazione diverso da quello del modello originale. L&#39;istanza di Workfront potrebbe non disporre di entrambi i tipi di archiviazione dei documenti.
+   >Puoi copiare le attività modello in un modello con lo stesso modello di archiviazione o da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe. Non puoi copiare le attività modello da un modello di archiviazione cloud Adobe a un modello di archiviazione Workfront legacy. L&#39;istanza di Workfront potrebbe non disporre di entrambi i tipi di archiviazione dei documenti.
    >
-   >Per informazioni, consulta [Panoramica sulla gestione dei documenti per progetti e oggetti correlati](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >Per ulteriori informazioni, vedere [Portabilità dell&#39;oggetto](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 
 1. (Condizionale) Fai clic su **richiedi l&#39;accesso** per richiedere l&#39;accesso al modello di destinazione, se non hai accesso al modello selezionato.
@@ -178,7 +191,7 @@ Viene visualizzata la casella Copia attività modello (Copy Template Task).
 
    >[!TIP]
    >
-   >Deselezionando **Seleziona tutto** tutte le opzioni vengono deselezionate.
+   >Deselezionando **Select all**, tutte le opzioni vengono deselezionate.
 
    Deseleziona tra le seguenti opzioni per non trasferirle all’attività modello copiata. La tabella seguente descrive cosa accade quando le opzioni vengono deselezionate:
 
@@ -212,7 +225,8 @@ Viene visualizzata la casella Copia attività modello (Copy Template Task).
      </tr> 
      <tr> 
       <td role="rowheader">Processo di approvazione</td> 
-      <td>Tutti i processi di approvazione vengono rimossi dall'attività modello.</td> 
+      <td><p>Tutti i processi di approvazione vengono rimossi dall'attività modello.</p>
+      <p>Quando copi un’attività modello da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe, questa opzione viene deselezionata e non è disponibile.</p></td> 
      </tr>
 
    <tr> 
@@ -232,7 +246,8 @@ Viene visualizzata la casella Copia attività modello (Copy Template Task).
       <td role="rowheader">Documenti</td> 
       <td> <p>I documenti allegati all'attività modello non vengono trasferiti all'attività modello copiata. Sono inclusi versioni, bozze e documenti collegati.</p> <p><b>NOTA</b></p>
 
-   <p>Non sono incluse le approvazioni di documenti. Le approvazioni dei documenti non possono mai essere copiate quando un'attività modello viene copiata.</p> </td> 
+   <p>Non sono incluse le approvazioni di documenti. Le approvazioni dei documenti non possono mai essere copiate quando un'attività modello viene copiata.</p>
+      <p>Quando copi un’attività modello da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe, questa opzione viene deselezionata e non è disponibile.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Notifiche promemoria</td> 
@@ -246,20 +261,20 @@ Viene visualizzata la casella Copia attività modello (Copy Template Task).
    </table>
 
 
-1. (Facoltativo) Fai clic su **Seleziona elemento principale** nel pannello a sinistra, quindi seleziona l&#39;attività modello nel modello di destinazione che desideri diventi l&#39;elemento principale dell&#39;attività modello copiata.
+1. (Facoltativo) Fai clic su **Elemento padre Select** nel pannello a sinistra, quindi seleziona l&#39;attività modello nel modello di destinazione che desideri diventi l&#39;elemento padre dell&#39;attività modello copiata.
 
    >[!TIP]
    >
    >Quando si seleziona di copiare più attività modello in un elenco, tutte le attività modello selezionate diventano gli elementi figlio dell&#39;attività padre selezionata e vengono aggiunte dopo le attività figlio esistenti.
 
-   Selezionare un elemento padre eseguendo una delle operazioni seguenti:
+   Select un elemento padre eseguendo una delle operazioni seguenti:
 
    * Nell&#39;elenco delle attività modello selezionare uno dei padri nel piano modello.
    * Fare clic sull&#39;icona di ricerca ![Icona di ricerca](assets/search-icon.png) e cercare un&#39;attività modello padre per nome.
 
    L&#39;attività modello dovrebbe essere visualizzata nell&#39;elenco.
 
-1. Dopo averlo trovato, seleziona il pulsante di opzione relativo al genitore.
+1. Select il pulsante di scelta per l&#39;elemento padre, dopo averlo trovato.
 
    Se non si seleziona un&#39;attività modello padre, le attività modello vengono copiate come attività modello principale anziché come attività secondarie e si trovano alla fine dell&#39;elenco delle attività modello nel modello di destinazione.
 
@@ -276,7 +291,7 @@ Viene visualizzata la casella Copia attività modello (Copy Template Task).
 1. Fai clic su **Attività modello** nel pannello a sinistra.
 1. Esegui una delle operazioni seguenti:
    * Fare clic sul nome di un&#39;attività modello per aprirla.
-   * Selezionare una o più attività modello nell&#39;elenco.
+   * Select: una o più attività modello nell&#39;elenco.
 1. (Facoltativo) Fai clic sull&#39;icona ![Altro **del menu** Altro](assets/more-icon.png) nella parte superiore dell&#39;elenco delle attività modello o a destra del nome dell&#39;attività modello se hai aperto l&#39;attività, quindi fai clic su **Sposta in** o **Sposta**, a seconda di dove accedi all&#39;opzione Sposta da.
 Viene visualizzata la casella Sposta attività modello (Move Template Task).
    ![Sposta casella attività modello](assets/move-template-task-box-unshimmed.png)
@@ -287,15 +302,15 @@ Viene visualizzata la casella Sposta attività modello (Move Template Task).
    >
    >Questo campo è inattivo e non è modificabile quando si seleziona per spostare più attività modello in un elenco. Passa il puntatore del mouse sul campo Nome attività modello per visualizzare un elenco di tutte le attività modello selezionate.
 
-1. Inizia a digitare il nome del **modello di destinazione** in cui desideri spostare l&#39;attività modello nel campo **Seleziona modello di destinazione**, quindi selezionalo quando viene visualizzato nell&#39;elenco.
+1. Inizia a digitare il nome del **modello di destinazione** in cui desideri spostare l&#39;attività modello nel campo **modello di destinazione Select**, quindi selezionala quando viene visualizzata nell&#39;elenco.
 
    >[!TIP]
    >
    >* Puoi anche iniziare a digitare il Numero di riferimento o immettere l’ID del modello. Questo potrebbe aiutarti a distinguere tra modelli con nomi identici.
    >
-   >* È necessario scegliere un modello con un tipo di memorizzazione del documento simile. Non è possibile copiare le attività modello in un modello con un tipo di archiviazione diverso da quello del modello originale. L&#39;istanza di Workfront potrebbe non disporre di entrambi i tipi di archiviazione dei documenti.
+   >* Puoi spostare le attività modello in un modello con lo stesso modello di archiviazione o da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe. Non puoi spostare le attività modello da un modello di archiviazione cloud Adobe a un modello di archiviazione Workfront legacy. L&#39;istanza di Workfront potrebbe non disporre di entrambi i tipi di archiviazione dei documenti.
    >
-   >Per informazioni, consulta [Panoramica sulla gestione dei documenti per progetti e oggetti correlati](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+   >Per ulteriori informazioni, vedere [Portabilità dell&#39;oggetto](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 1. (Condizionale) Fai clic su **richiedi l&#39;accesso** per richiedere l&#39;accesso al modello, se non hai accesso al modello di destinazione.
 1. (Facoltativo) Continua a spostare l’attività modello nel modello di destinazione selezionato senza richiedere l’accesso, se disponi dell’accesso per aggiungere attività modello a una delle attività modello nel modello di destinazione.
@@ -305,7 +320,7 @@ Viene visualizzata la casella Sposta attività modello (Move Template Task).
    >[!TIP]
    >
    >* La sezione Opzioni è disponibile solo dopo aver selezionato un modello di destinazione.
-   >* Deselezionando **Seleziona tutto** tutte le opzioni vengono deselezionate.
+   >* Deselezionando **Select all**, tutte le opzioni vengono deselezionate.
 
    Deseleziona tra le seguenti opzioni per non trasferire le informazioni all’attività modello spostata. La tabella seguente descrive cosa accade quando le opzioni vengono deselezionate:
 
@@ -341,7 +356,8 @@ Viene visualizzata la casella Sposta attività modello (Move Template Task).
      </tr> 
      <tr> 
       <td role="rowheader">Processo di approvazione</td> 
-      <td>Tutti i processi di approvazione vengono rimossi dall'attività modello.</td> 
+      <td><p>Tutti i processi di approvazione vengono rimossi dall'attività modello.</p>
+      <p>Quando sposti un’attività modello da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe, questa opzione viene deselezionata e non è disponibile.</p></td> 
      </tr>
 
    <tr> 
@@ -368,6 +384,8 @@ Viene visualizzata la casella Sposta attività modello (Move Template Task).
 
    Se l&#39;attività modello viene eliminata dopo essere stata spostata, i documenti ripristinati verranno posizionati nell&#39;area Documenti della pagina utente dell&#39;amministratore che li ripristina. </li> </ul>
 
+   <p>Quando sposti un’attività modello da un modello di archiviazione Workfront legacy a un modello di archiviazione cloud Adobe, questa opzione viene deselezionata e non è disponibile. I documenti rimangono sul modello originale.</p>
+
    </td> 
      </tr> 
      <tr> 
@@ -381,20 +399,20 @@ Viene visualizzata la casella Sposta attività modello (Move Template Task).
     </tbody> 
    </table>
 
-1. (Facoltativo) Fai clic su **Seleziona elemento principale** nel pannello a sinistra, quindi seleziona l&#39;attività modello nel modello di destinazione che desideri diventi l&#39;elemento principale dell&#39;attività modello spostata.
+1. (Facoltativo) Fai clic su **Elemento padre Select** nel pannello a sinistra, quindi seleziona l&#39;attività modello nel modello di destinazione che desideri diventi l&#39;elemento padre dell&#39;attività modello spostata.
 
    >[!TIP]
    >
    >Quando si seleziona per spostare più attività modello in un elenco, tutte le attività modello selezionate diventano gli elementi figlio dell&#39;attività padre selezionata e vengono aggiunte dopo le attività figlio esistenti.
 
-   Selezionare un elemento padre eseguendo una delle operazioni seguenti:
+   Select un elemento padre eseguendo una delle operazioni seguenti:
 
    * Nell&#39;elenco delle attività modello selezionare uno dei padri nel piano modello.
    * Fare clic sull&#39;icona di ricerca ![Icona di ricerca](assets/search-icon.png) e cercare un&#39;attività modello padre per nome.
 
    L&#39;attività modello dovrebbe essere visualizzata nell&#39;elenco.
 
-1. Dopo averlo trovato, seleziona il pulsante di opzione relativo al genitore.
+1. Select il pulsante di scelta per l&#39;elemento padre, dopo averlo trovato.
 
    Se non si seleziona un&#39;attività modello padre, le attività modello vengono spostate come attività modello principale anziché come attività secondarie e si trovano alla fine dell&#39;elenco delle attività modello nel modello di destinazione.
 

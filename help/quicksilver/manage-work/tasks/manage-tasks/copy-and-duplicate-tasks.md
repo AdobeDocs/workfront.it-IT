@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1781'
-ht-degree: 3%
+source-wordcount: '1937'
+ht-degree: 2%
 ---
 # Copiare e duplicare le attività
 
@@ -127,9 +127,19 @@ Quando copi un’attività, tieni presente quanto segue:
 
 * È possibile copiare un&#39;attività alla volta oppure più attività contemporaneamente quando si modificano le attività in un elenco.
 
-* Quando l’organizzazione utilizza sia l’archiviazione cloud legacy di Workfront che Adobe, non è possibile copiare attività tra progetti che utilizzano tipi di archiviazione diversi.
+* Quando la tua organizzazione utilizza sia l’archiviazione legacy di Workfront che l’archiviazione cloud di Adobe, puoi copiare le attività tra progetti che utilizzano lo stesso modello di archiviazione. Puoi anche copiare le attività da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe. Non puoi copiare le attività da un progetto di archiviazione cloud Adobe a un progetto di archiviazione Workfront legacy.
 
-  Per informazioni, consulta [Panoramica sulla gestione dei documenti per progetti e oggetti correlati](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Per ulteriori informazioni, vedere [Portabilità dell&#39;oggetto](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Quando copi un’attività da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe:
+
+  * Le sottoattività sono incluse nella copia.
+  * Documenti, cartelle di file, bozze e approvazioni di lavoro non vengono copiati.
+  * I commenti e gli allegati del documento sui commenti non vengono copiati.
+
+  Workfront rinomina automaticamente l’attività copiata e le relative sottoattività se i loro nomi non seguono le regole di denominazione di Adobe cloud storage.
+
+  Per ulteriori informazioni, vedere [Regole di denominazione degli oggetti](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copiare le attività in un elenco {#copy-tasks-in-a-list}
 
@@ -223,7 +233,8 @@ Oltre a copiare le attività in un elenco di attività, è possibile copiare un&
      </tr> 
      <tr> 
       <td role="rowheader">Processo di approvazione</td> 
-      <td>Tutti i processi di approvazione vengono rimossi dall'attività.</td> 
+      <td><p>Tutti i processi di approvazione vengono rimossi dall'attività.</p>
+      <p>Quando copi un’attività da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe, questa opzione viene deselezionata e non è disponibile.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Avanzamento</td> 
@@ -239,7 +250,8 @@ Oltre a copiare le attività in un elenco di attività, è possibile copiare un&
      </tr> 
      <tr> 
       <td role="rowheader">Documenti</td> 
-      <td> <p>I documenti allegati all'attività non vengono trasferiti all'attività copiata. Sono inclusi versioni, bozze e documenti collegati.</p> <p>Non sono incluse le approvazioni di documenti. Le approvazioni dei documenti non possono mai essere copiate quando un'attività viene copiata.</p> </td> 
+      <td> <p>I documenti allegati all'attività non vengono trasferiti all'attività copiata. Sono inclusi versioni, bozze e documenti collegati.</p> <p>Non sono incluse le approvazioni di documenti. Le approvazioni dei documenti non possono mai essere copiate quando un'attività viene copiata.</p>
+      <p>Quando copi un’attività da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe, questa opzione viene deselezionata e non è disponibile.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">Notifiche promemoria</td> 

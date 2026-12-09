@@ -28,13 +28,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9053a824ecec4feb35a612b26aebb91904ef2546
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: 926
+source-wordcount: '952'
 ht-degree: 0%
-
 ---
-
 # Panoramica sulla creazione di attività
 
 È possibile creare le attività di un progetto solo dopo averlo creato.
@@ -95,9 +93,9 @@ Quando definisci le informazioni predefinite da associare alle attività aggiunt
 * È possibile modificare queste impostazioni predefinite quando si aggiungono attività utilizzando la casella Modifica attività, ma non quando si aggiungono attività nella modifica in linea.
 * È possibile definire il processo di approvazione e i moduli personalizzati per le attività in un modello.
 
-   * Quando un progetto viene creato da questo modello, il processo di approvazione e i moduli personalizzati vengono applicati automaticamente al progetto.
-   * Quando un modello viene allegato a un progetto esistente, il progetto mantiene il processo di approvazione dell’attività originale e le impostazioni dei moduli personalizzati, se definiti. Se non sono definite, le impostazioni del modello diventano le impostazioni del progetto.
-   * Quando un modello viene allegato a un progetto esistente, le attività aggiunte al progetto dal modello mantengono le impostazioni del processo di approvazione e dei moduli personalizzati disponibili nel modello, indipendentemente dalle impostazioni delle attività nel progetto.
+  * Quando un progetto viene creato da questo modello, il processo di approvazione e i moduli personalizzati vengono applicati automaticamente al progetto.
+  * Quando un modello viene allegato a un progetto esistente, il progetto mantiene il processo di approvazione dell’attività originale e le impostazioni dei moduli personalizzati, se definiti. Se non sono definite, le impostazioni del modello diventano le impostazioni del progetto.
+  * Quando un modello viene allegato a un progetto esistente, le attività aggiunte al progetto dal modello mantengono le impostazioni del processo di approvazione e dei moduli personalizzati disponibili nel modello, indipendentemente dalle impostazioni delle attività nel progetto.
 
   Per informazioni su come allegare un modello a un progetto, vedere [Allegare un modello a un progetto](../../../manage-work/projects/create-and-manage-templates/attach-template-to-project.md).
 
@@ -114,6 +112,6 @@ Quando definisci le informazioni predefinite da associare alle attività aggiunt
 
   Per informazioni sullo spostamento delle attività, vedere [Sposta attività](../../../manage-work/tasks/manage-tasks/move-tasks.md).
 
-* Quando l’organizzazione utilizza sia l’archiviazione cloud legacy di Workfront che Adobe, non è possibile spostare o copiare attività tra progetti che utilizzano tipi di archiviazione diversi.
+* Quando la tua organizzazione utilizza sia l’archiviazione Workfront legacy che l’archiviazione cloud Adobe, puoi spostare o copiare le attività da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe. Non puoi spostare o copiare attività da un progetto di archiviazione cloud Adobe a un progetto di archiviazione Workfront legacy.
 
-  Per informazioni, consulta [Panoramica sulla gestione dei documenti per progetti e oggetti correlati](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Per ulteriori informazioni, vedere [Portabilità dell&#39;oggetto](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).

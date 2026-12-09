@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 929
+source-wordcount: '1054'
 ht-degree: 4%
-
 ---
-
 # Sposta i problemi
 
 <!--Audited: 12/2024-->
@@ -134,9 +132,20 @@ Quando si spostano problemi che contengono documenti o sono associati a una coda
 * **Quando un problema è associato a una coda di richieste:** Quando si sposta un problema in un altro oggetto e il problema è associato a una coda di richieste, il problema spostato non è più associato alla coda originale da cui ha avuto origine il primo problema.
 * **Quando un documento è allegato al problema:** Quando si sposta un problema in un altro oggetto a cui è associato un documento, anche il documento, le relative versioni e bozze vengono spostati nel nuovo problema. Eventuali approvazioni associate al documento non vengono spostate.
 * **Quando un problema è collegato a un documento o a una cartella:** Quando si sposta un problema che include documenti o cartelle collegati a un servizio di terze parti come Google Drive, i collegamenti ai documenti vengono spostati insieme al problema.
-* **Quando si spostano problemi tra progetti con tipi di archiviazione diversi**: non è possibile copiare un problema da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe. Anche il contrario è vero. L&#39;istanza di Workfront potrebbe non disporre di entrambi i tipi di archiviazione dei documenti.
+* **Quando si spostano problemi tra progetti con tipi di archiviazione diversi**: è possibile spostare un problema da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe. Non puoi spostare un problema da un progetto di archiviazione cloud Adobe a un progetto di archiviazione Workfront legacy. L&#39;istanza di Workfront potrebbe non disporre di entrambi i tipi di archiviazione dei documenti.
 
-  Per informazioni, consulta [Panoramica sulla gestione dei documenti per progetti e oggetti correlati](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Per ulteriori informazioni, vedere [Portabilità dell&#39;oggetto](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* **Quando si sposta un problema da un progetto di archiviazione legacy Workfront a un progetto di archiviazione cloud Adobe**:
+
+  * Commenti, campi personalizzati e assegnazioni si spostano con il problema.
+  * I documenti, le cartelle di file, le bozze e i flussi di lavoro di approvazione rimangono sul progetto originale.
+  * Le approvazioni del lavoro e i collegamenti agli oggetti di risoluzione vengono rimossi.
+  * Gli allegati del documento nei commenti vengono rimossi.
+
+  Workfront rinomina automaticamente il problema se il suo nome non segue le regole di denominazione di Adobe cloud storage.
+
+  Per ulteriori informazioni, vedere [Regole di denominazione degli oggetti](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Sposta i problemi in un elenco
 
@@ -149,7 +158,7 @@ Quando si spostano problemi che contengono documenti o sono associati a una coda
    Passa a un report sui problemi.
 
 1. Se hai selezionato di passare a un progetto, fai clic su **Problemi** nel pannello a sinistra.
-1. Seleziona il problema o i problemi da spostare e fai clic sul **menu Altro** nella parte superiore dell&#39;elenco dei problemi, quindi fai clic su **Sposta in**.
+1. Select il problema o i problemi che desideri spostare e fai clic sul **menu Altro** nella parte superiore dell&#39;elenco dei problemi, quindi fai clic su **Sposta in**.
 
    ![Copia e sposta nei collegamenti](assets/copy-and-move-to-links-for-issue-in-a-list-nwe-350x119.png)
 
@@ -169,7 +178,7 @@ Quando si spostano problemi che contengono documenti o sono associati a una coda
 
    ![Sposta casella problema](assets/move-issue-box-nwe-350x280.png)
 
-1. Nella sezione **Seleziona progetto di destinazione**, specifica il nome del progetto in cui desideri spostare i problemi. Il nome del progetto corrente viene visualizzato per impostazione predefinita.
+1. Nella sezione **Progetto di destinazione Select**, specifica il nome del progetto in cui desideri spostare i problemi. Il nome del progetto corrente viene visualizzato per impostazione predefinita.
 
    >[!TIP]
    >
@@ -215,8 +224,9 @@ Quando si spostano problemi che contengono documenti o sono associati a una coda
    Se si sceglie di non spostare i documenti con il problema, i documenti verranno eliminati e posizionati nel Cestino per 30 giorni. Un amministratore può ripristinarli e saranno ripristinati al momento dello spostamento del problema.
 
    Se il problema viene eliminato dopo lo spostamento, i documenti ripristinati verranno inseriti nell&#39;area Documenti della pagina utente dell&#39;amministratore che li ripristina.
-   <br> </p> </td>
-   </tr> 
+   <br> </p>
+   <p>Quando sposti un problema da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe, questa opzione viene deselezionata e non è disponibile. I documenti rimangono sul progetto originale.</p> </td> 
+     </tr> 
      <tr> 
       <td role="rowheader">Autorizzazioni</td> 
       <td>Rimuove le entità con cui è condiviso il problema. </td> 
@@ -229,7 +239,7 @@ Quando si spostano problemi che contengono documenti o sono associati a una coda
    </table>
 
 
-1. (Facoltativo) Nella sezione **Seleziona attività**, seleziona l&#39;attività in cui desideri spostare il problema.
+1. (Facoltativo) Nella sezione **Attività Select**, seleziona l&#39;attività in cui desideri spostare il problema.
 1. Se hai selezionato più problemi in un elenco, fai clic su **Sposta problema** o **Sposta problemi**.
 
    I problemi spostati vengono aggiunti al progetto specificato.

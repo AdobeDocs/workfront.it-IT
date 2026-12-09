@@ -30,13 +30,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: 1061
-ht-degree: 5%
-
+source-wordcount: '1175'
+ht-degree: 4%
 ---
-
 # Copia i problemi
 
 <!--Audited: 08/2025-->
@@ -141,9 +139,17 @@ Quando copi problemi che contengono documenti o sono associati a una coda di ric
 * **Quando un problema è associato a una coda di richieste:** Quando si copia un problema in un altro oggetto e il problema è associato a una coda di richieste, il problema copiato non è più associato alla coda originale da cui ha avuto origine il primo problema.
 * **Quando un documento è allegato al problema:** Quando si copia un problema in un altro oggetto a cui è associato un documento, anche il documento e le relative versioni passano al nuovo problema. Eventuali bozze o approvazioni associate al documento non vengono spostate.
 * **Quando un problema è collegato a un documento o a una cartella:** Quando si copia un problema che include documenti o cartelle collegati a un servizio di terze parti come Google Drive, i collegamenti ai documenti vengono trasferiti al problema copiato.
-* **Quando si copiano problemi tra progetti con tipi di archiviazione diversi**: non è possibile copiare un problema da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe. Anche il contrario è vero. L&#39;istanza di Workfront potrebbe non disporre di entrambi i tipi di archiviazione dei documenti.
+* **Quando si copiano problemi tra progetti con tipi di archiviazione diversi**: è possibile copiare un problema da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe. Non puoi copiare un problema da un progetto di archiviazione cloud Adobe a un progetto di archiviazione Workfront legacy. L&#39;istanza di Workfront potrebbe non disporre di entrambi i tipi di archiviazione dei documenti.
 
-  Per informazioni, consulta [Panoramica sulla gestione dei documenti per progetti e oggetti correlati](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Per ulteriori informazioni, vedere [Portabilità dell&#39;oggetto](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* **Quando copi un problema da un progetto di archiviazione legacy Workfront a un progetto di archiviazione cloud Adobe**:
+
+  * I campi e le assegnazioni personalizzati vengono copiati.
+  * I commenti vengono copiati selezionando l&#39;opzione Aggiornamenti. Gli allegati del documento nei commenti non vengono copiati.
+  * Documenti, cartelle di file, bozze e approvazioni di lavoro non vengono copiati.
+
+  Workfront rinomina automaticamente il problema copiato se il suo nome non segue le regole di denominazione di Adobe cloud storage. Per ulteriori informazioni, vedere [Regole di denominazione degli oggetti](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Copiare i problemi in un elenco
 
@@ -156,7 +162,7 @@ Quando copi problemi che contengono documenti o sono associati a una coda di ric
    Passa a un report sui problemi.
 
 1. Se hai selezionato di passare a un progetto, fai clic su **Problemi** nel pannello a sinistra.
-1. Seleziona il problema o i problemi da copiare e fai clic sul **menu Altro** nella parte superiore dell&#39;elenco dei problemi, quindi fai clic su **Copia in**.
+1. Select il problema o i problemi da copiare e fai clic sul **menu Altro** nella parte superiore dell&#39;elenco dei problemi, quindi fai clic su **Copia in**.
 
    ![Copia problema nell&#39;elenco](assets/copy-issue-in-list-nwe-350x169.png)
 
@@ -180,7 +186,7 @@ Quando copi problemi che contengono documenti o sono associati a una coda di ric
 
    ![Copia casella problema](assets/copy-issue-box-nwe-350x285.png)
 
-1. Nella sezione **Seleziona progetto di destinazione**, specifica il nome del progetto in cui desideri copiare i problemi. Il nome del progetto corrente viene visualizzato per impostazione predefinita.
+1. Nella sezione **Progetto di destinazione Select**, specifica il nome del progetto in cui desideri copiare i problemi. Il nome del progetto corrente viene visualizzato per impostazione predefinita.
 
    >[!TIP]
    >
@@ -215,7 +221,8 @@ Quando copi problemi che contengono documenti o sono associati a una coda di ric
      </tr> 
      <tr> 
       <td role="rowheader">Documenti</td> 
-      <td><span style="line-height: 1.5;">Rimuove tutti gli elementi presenti nella scheda documenti, incluse le versioni dei documenti, i documenti collegati e le cartelle.</span> <br>Per impostazione predefinita, le bozze e le approvazioni dei documenti non possono essere copiate in un altro problema.</td> 
+      <td><span style="line-height: 1.5;">Rimuove tutti gli elementi presenti nella scheda documenti, incluse le versioni dei documenti, i documenti collegati e le cartelle.</span> <br>Per impostazione predefinita, le bozze e le approvazioni dei documenti non possono essere copiate in un altro problema.
+      <p>Quando copi un problema da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe, questa opzione viene deselezionata e non è disponibile.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Autorizzazioni</td> 
@@ -232,7 +239,7 @@ Quando copi problemi che contengono documenti o sono associati a una coda di ric
     </tbody> 
    </table>
 
-1. (Facoltativo) Nella sezione **Seleziona attività**, seleziona l&#39;attività in cui desideri spostare il problema.
+1. (Facoltativo) Nella sezione **Attività Select**, seleziona l&#39;attività in cui desideri spostare il problema.
 1. Se hai selezionato più problemi in un elenco, fai clic su **Copia problema** o **Copia problemi**.
 
    I problemi copiati vengono aggiunti al progetto specificato.

@@ -16,16 +16,16 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
 workflow-type: tm+mt
-source-wordcount: '358'
+source-wordcount: '357'
 ht-degree: 9%
 ---
 # Conversione di portfolio legacy in Adobe Cloud Storage
 
 In qualità di amministratore di Workfront, puoi convertire i portfolio di archiviazione Workfront legacy esistenti in archiviazione cloud Adobe dall’area Preferenze di archiviazione in Preferenze di sistema. Una volta convertito, il portfolio si comporta come qualsiasi altro portfolio di archiviazione cloud Adobe.
 
-Per ulteriori informazioni sul comportamento dei portfolio convertiti e sugli effetti sugli oggetti figlio, vedere [Portabilità degli oggetti](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability) in [Passare a Workfront nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+Per ulteriori informazioni sul comportamento dei portfolio convertiti e sul modo in cui gli oggetti figlio vengono interessati, vedere [Portabilità degli oggetti](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Requisiti di accesso
 
@@ -72,11 +72,11 @@ Per convertire uno o più portfolio di archiviazione Workfront legacy in Adobe C
 
 {{step-1-to-setup}}
 
-1. Seleziona **Sistema** nel menu di navigazione a sinistra, quindi seleziona **Preferenze**.
+1. Select **System** nell&#39;area di navigazione a sinistra, quindi selezionare **Preferences**.
 
 1. Scorri verso il basso fino alla sezione **Preferenze di archiviazione**.
 
-1. Nel campo **Seleziona i portfolio da convertire in Adobe Cloud Storage**, seleziona uno o più portfolio di archiviazione Workfront legacy.
+1. Nel campo **Portfolio Select da convertire in Adobe Cloud Storage**, seleziona uno o più portfolio di archiviazione Workfront legacy.
 
 1. Fai clic su **Salva**.
 
