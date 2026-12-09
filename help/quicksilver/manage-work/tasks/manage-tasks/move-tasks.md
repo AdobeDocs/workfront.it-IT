@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 37be1f25fa54f3efd4113478496e95db3c8bce1c
+source-git-commit: fed1ff5e6a3993384f8c2e72b5b84865af83f955
 workflow-type: tm+mt
-source-wordcount: '1417'
-ht-degree: 4%
+source-wordcount: '1589'
+ht-degree: 3%
 ---
 # Sposta attività
 
@@ -143,9 +143,20 @@ Quando si sposta un&#39;attività, tenere presente quanto segue:
 
   * Le Milestone
 
-* Quando la tua organizzazione utilizza sia l’archiviazione cloud legacy di Workfront che Adobe, non puoi spostare attività tra progetti che utilizzano tipi di archiviazione diversi.
+* Quando la tua organizzazione utilizza sia l’archiviazione legacy di Workfront che l’archiviazione cloud di Adobe, puoi spostare le attività tra progetti che utilizzano lo stesso modello di archiviazione. Puoi anche spostare le attività da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe. Non puoi spostare le attività da un progetto di archiviazione cloud Adobe a un progetto di archiviazione Workfront legacy.
 
-  Per informazioni, consulta [Panoramica sulla gestione dei documenti per progetti e oggetti correlati](/help/quicksilver/manage-work/projects/manage-projects/manage-documents-on-projects.md).
+  Per ulteriori informazioni, vedere [Portabilità dell&#39;oggetto](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+* Quando sposti un’attività da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe:
+
+  * Le sottoattività e i problemi vengono spostati con l’attività.
+  * I documenti, le cartelle di file, le bozze e i flussi di lavoro di approvazione rimangono sul progetto originale.
+  * Le approvazioni del lavoro e i collegamenti agli oggetti di risoluzione vengono rimossi.
+  * Gli allegati del documento nei commenti vengono rimossi.
+
+  Workfront rinomina automaticamente l’attività e le relative sottoattività se i loro nomi non seguono le regole di denominazione dell’archiviazione cloud di Adobe.
+
+  Per ulteriori informazioni, vedere [Regole di denominazione degli oggetti](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-naming-rules) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
 
 ## Spostare le attività in un elenco
 
@@ -183,7 +194,7 @@ Oltre a spostare le attività da un elenco di attività, è possibile spostare u
 
 1. Cercare un&#39;attività nel sistema Workfront.
 1. Fare clic sul nome dell&#39;attività per aprirla.
-1. Fai clic sull&#39;icona ![&#128279;](assets/main-more-icon.png) del menu a discesa **Altro** accanto al nome dell&#39;attività, quindi fai clic su **Sposta in**. Viene visualizzato il pannello laterale **Sposta attività**.
+1. Fai clic sull&#39;icona ](assets/main-more-icon.png) del menu a discesa **Altro** accanto al nome dell&#39;attività, quindi fai clic su **Sposta in**. ![Viene visualizzato il pannello laterale **Sposta attività**.
 
 1. (Facoltativo) Aggiorna **Nome attività**. L&#39;attività si sposta con il nuovo nome nella nuova posizione.
 
@@ -246,7 +257,8 @@ Oltre a spostare le attività da un elenco di attività, è possibile spostare u
      </tr> 
      <tr> 
       <td role="rowheader">Processo di approvazione</td> 
-      <td>Tutti i processi di approvazione vengono rimossi dall'attività.</td> 
+      <td><p>Tutti i processi di approvazione vengono rimossi dall'attività.</p>
+      <p>Quando sposti un’attività da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe, questa opzione viene deselezionata e non è disponibile.</p></td> 
      </tr> 
      <tr> 
       <td role="rowheader">Avanzamento</td> 
@@ -266,6 +278,8 @@ Oltre a spostare le attività da un elenco di attività, è possibile spostare u
       <p>Nota: se si sceglie di non spostare i documenti con l'attività, i documenti verranno eliminati e posizionati nel Cestino per 30 giorni. Un amministratore può ripristinarli e verranno ripristinati durante l’attività spostata. </p>
 
    <p>Se l'attività viene eliminata dopo essere stata spostata, i documenti ripristinati verranno posizionati nell'area Documenti della pagina utente dell'amministratore che li ripristina.</p>
+
+   <p>Quando sposti un’attività da un progetto di archiviazione Workfront legacy a un progetto di archiviazione cloud Adobe, questa opzione viene deselezionata e non è disponibile. I documenti rimangono sul progetto originale.</p>
 
    </td> 
      </tr> 
@@ -299,7 +313,7 @@ Oltre a spostare le attività da un elenco di attività, è possibile spostare u
 
    L’attività viene visualizzata nell’elenco.
 
-   ![Attività padre di Select durante lo spostamento di un&#39;attività con funzionalità di ricerca &#x200B;](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
+   ![Attività padre di Select durante lo spostamento di un&#39;attività con funzionalità di ricerca ](assets/select-parent-when-moving-tasks-with-search-functionality-nwe-350x110.png)
 
    >[!NOTE]
    >

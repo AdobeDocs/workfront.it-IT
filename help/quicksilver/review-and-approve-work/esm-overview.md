@@ -29,10 +29,10 @@ role_v2:
 topic_v2:
   - id: a004cc84-67b9-4a33-a3a7-8ec7273ef4dc
     internal-label: Metadata
-source-git-commit: f23589e5184ea27347a18084984c6c31939e4090
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1147'
-ht-degree: 0%
+source-wordcount: '1236'
+ht-degree: 3%
 ---
 # Panoramica dell’archiviazione cloud Adobe
 
@@ -111,7 +111,24 @@ Gli oggetti di Workfront includono portfolio, programmi, progetti, modelli, atti
 
 ### Spostare, copiare e convertire gli oggetti
 
-Nella maggior parte degli scenari è possibile spostare, copiare e convertire oggetti Workfront tra modelli di memorizzazione simili. Ad esempio, puoi spostare un’attività da un progetto di archiviazione cloud Adobe a un altro progetto di archiviazione cloud Adobe.
+È possibile spostare, copiare e convertire oggetti tra l’archiviazione cloud di Adobe e l’archiviazione Workfront legacy, con alcune limitazioni.
+
+### Spostare e copiare gli oggetti
+
+Nella tabella seguente viene illustrato dove è possibile spostare o copiare oggetti Workfront in base al modello di archiviazione:
+
+| Da | A | Attività, sottoattività, problemi e attività modello | Progetti e programmi |
+|---|---|---|---|
+| Archiviazione legacy di Workfront | Archiviazione legacy di Workfront | Sì | Sì |
+| Archiviazione cloud Adobe | Archiviazione cloud Adobe | Sì | Sì |
+| Archiviazione legacy di Workfront | Archiviazione cloud Adobe | Sì | No |
+| Archiviazione cloud Adobe | Archiviazione legacy di Workfront | No | No |
+
+>[!NOTE]
+>
+>Quando si sposta o si copia un oggetto di archiviazione Workfront legacy in Adobe Cloud Storage, i relativi documenti, cartelle di file, bozze e flussi di lavoro di approvazione rimangono sul progetto o modello originale. Per ulteriori informazioni, vedere [Portabilità dell&#39;oggetto](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md#object-portability) in [Differenze nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/adobe-cloud-storage-whats-different.md).
+
+### Converti oggetti
 
 In tre casi specifici, puoi convertire un oggetto di archiviazione Workfront legacy in archiviazione cloud Adobe:
 
@@ -121,7 +138,8 @@ In tre casi specifici, puoi convertire un oggetto di archiviazione Workfront leg
 
 Durante queste conversioni, i documenti e le cartelle di documenti non vengono spostati dall’archiviazione legacy di Workfront all’archiviazione cloud di Adobe.
 
-Per ulteriori informazioni, vedere [Portabilità dell&#39;oggetto](/help/quicksilver/review-and-approve-work/workfront-storage.md#object-portability) in [Passare a Workfront nell&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/workfront-storage.md).
+Per ulteriori informazioni, consulta [Convertire oggetti legacy in Adobe Cloud Storage](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
+
 
 ## Abilita archiviazione cloud Adobe
 
@@ -145,7 +163,7 @@ L&#39;archiviazione cloud di Adobe è disponibile in [!DNL Workfront] ambienti s
 >
 >Per testare l’archiviazione cloud di Adobe in una sandbox, crea nuovi progetti di archiviazione cloud di Adobe e carica i documenti direttamente in tale ambiente.
 
-Se disponi di una sandbox di aggiornamento personalizzata, devi aggiornarla dopo l’aggiornamento a una versione di Workfront che supporta l’archiviazione cloud di Adobe per accedere alle funzionalità di archiviazione cloud di Adobe nella sandbox. Per ulteriori informazioni, vedere [L&#39;ambiente Sandbox di aggiornamento personalizzato [!DNL Adobe Workfront] &#x200B;](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-custom-refresh-sandbox-environment.md).
+Se disponi di una sandbox di aggiornamento personalizzata, devi aggiornarla dopo l’aggiornamento a una versione di Workfront che supporta l’archiviazione cloud di Adobe per accedere alle funzionalità di archiviazione cloud di Adobe nella sandbox. Per ulteriori informazioni, vedere [L&#39;ambiente Sandbox di aggiornamento personalizzato [!DNL Adobe Workfront] ](/help/quicksilver/administration-and-setup/set-up-workfront/workfront-testing-environments/wf-custom-refresh-sandbox-environment.md).
 
 ## Considerazioni
 

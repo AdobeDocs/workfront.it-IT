@@ -6,10 +6,10 @@ description: Comprendi le principali differenze sugli oggetti di archiviazione c
 author: Courtney
 feature: System Setup and Administration, Work Management, Digital Content and Documents
 role: Admin
-source-git-commit: cfb774ed82c0d5c0dc8fccd6e64dfd280cf82be3
+source-git-commit: 0b888ca2331d2564924477e02226e08d3ec6ceb0
 workflow-type: tm+mt
-source-wordcount: '1744'
-ht-degree: 0%
+source-wordcount: '1997'
+ht-degree: 2%
 ---
 # Differenze nell’archiviazione cloud di Adobe
 
@@ -40,7 +40,7 @@ La più grande modifica giornaliera con l’archiviazione cloud di Adobe è rapp
 | [Mappatura autorizzazioni oggetto](#object-permissions-mapping) | Le autorizzazioni Gestisci e Contribuisci vengono mappate su Modifica e condividi in Frame.io. Visualizza le mappe solo per commenti. | Puoi gestire le autorizzazioni in Workfront. Sia gli utenti Manage che Contribute acquisiscono la funzionalità di condivisione esterna in Frame.io. |
 | [Visualizzatore recensioni e approvazioni](#review-and-approval-viewer) | Il visualizzatore Frame.io sostituisce il visualizzatore di bozze di Workfront. | È incluso per tutti gli utenti di Workfront, inclusi gli utenti esterni assegnati a una revisione o approvazione. Supporta markup, commenti con marca temporale, cronologia delle versioni, dispositivi mobili, formati 40+ e file fino a 500 GB. |
 | [Regole di denominazione degli oggetti](#object-naming-rules) | Si applicano rigide regole di denominazione: nomi univoci all’interno di un portfolio o progetto, nessun carattere speciale, nessun punto o spazio finale e un limite di 255 caratteri. | Workfront rinomina automaticamente i caratteri non validi nei nomi di portfolio e progetto. Visualizza un errore per programmi, attività, problemi e richieste. Controlla i modelli che generano nuovi nomi e strutture di progetto. |
-| [Portabilità oggetto](#object-portability) | Nella maggior parte degli scenari, è possibile spostare, copiare e convertire oggetti solo tra modelli di memorizzazione simili. | Puoi convertire un oggetto legacy in Adobe Cloud Storage in tre casi specifici. I documenti e le cartelle di documenti non vengono spostati dall&#39;archivio legacy durante la conversione. |
+| [Portabilità oggetto](#object-portability) | È possibile spostare o copiare oggetti tra progetti che utilizzano lo stesso modello di memorizzazione. Puoi anche spostare o copiare alcuni oggetti dall’archiviazione legacy di Workfront all’archiviazione cloud Adobe. | Quando si sposta o si copia un oggetto dall&#39;archiviazione Workfront legacy all&#39;archiviazione cloud Adobe, i documenti, le cartelle di file, le bozze e i flussi di lavoro di approvazione rimangono sul progetto o sul modello originale. Puoi convertire un oggetto legacy in Adobe Cloud Storage in tre casi specifici. |
 | [Funzionalità non disponibili](#capabilities-not-available-on-adobe-cloud-storage-objects) | Workfront Proof, il visualizzatore documenti di Workfront, i documenti preferiti e i documenti di richiesta non fanno parte dell’esperienza. | Gli oggetti legacy mantengono queste funzionalità. Workfront Proof non riceverà un nuovo investimento e verrà ritirato in una versione futura. |
 | [Quota di archiviazione](#storage-quota) | Lo storage viene unito per i progetti Workfront precedenti e i progetti di storage cloud Adobe, a 60 GB per utente con licenza senza alcun limite rigido. | Gli amministratori di sistema possono visualizzare l’utilizzo dello storage nella pagina Informazioni cliente di Configurazione. |
 | [Limite di revisione video annuale](#annual-video-review-cap) | Le richieste di bozze video sono limitate al 10% delle licenze Workfront a pagamento (Standard e Light). | Una volta raggiunto il limite, non puoi creare nuove recensioni video fino al periodo annuale successivo. Ricevi notifiche in-app all’80% e al 100%. Il limite non si applica ai clienti Frame.io Enterprise. |
@@ -113,13 +113,45 @@ Ai progetti di archiviazione cloud Adobe si applicano le seguenti regole:
 
 Se si immettono caratteri non validi nel nome di un portfolio o di un progetto, Workfront rinomina automaticamente il nome. Se si immettono caratteri non validi nel nome di un programma, di un&#39;attività, di un problema o di una richiesta, in Workfront viene visualizzato un errore.
 
+Quando si sposta o si copia un&#39;attività, un problema o un&#39;attività modello dall&#39;archiviazione Workfront legacy all&#39;archiviazione cloud Adobe, Workfront rinomina automaticamente l&#39;oggetto e le relative sottoattività se i nomi non seguono queste regole. Ad esempio, Workfront sostituisce ogni carattere vietato con un trattino (-).
+
 >[!TIP]
 >
 >Se crei progetti Adobe Cloud Storage da modelli, controlla i modelli esistenti in modo che i nomi e la struttura dei progetti generati siano conformi alle regole precedenti.
 
 ## Portabilità degli oggetti
 
-Nella maggior parte degli scenari, è possibile spostare, copiare e convertire oggetti Workfront solo tra modelli di memorizzazione simili. Ad esempio, puoi spostare un’attività da un progetto di archiviazione cloud Adobe a un altro progetto di archiviazione cloud Adobe. In tre casi specifici, puoi convertire un oggetto di archiviazione Workfront legacy in archiviazione cloud Adobe.
+Nella tabella seguente viene illustrato dove è possibile spostare o copiare oggetti Workfront in base al modello di archiviazione:
+
+| Da | A | Attività, sottoattività, problemi e attività modello | Progetti e programmi |
+|---|---|---|---|
+| Archiviazione legacy di Workfront | Archiviazione legacy di Workfront | Sì | Sì |
+| Archiviazione cloud Adobe | Archiviazione cloud Adobe | Sì | Sì |
+| Archiviazione legacy di Workfront | Archiviazione cloud Adobe | Sì | No |
+| Archiviazione cloud Adobe | Archiviazione legacy di Workfront | No | No |
+
+### Spostamento e copia di oggetti di archiviazione Workfront legacy nell’archiviazione cloud Adobe
+
+Quando sposti un’attività, un problema o un’attività modello dallo storage legacy di Workfront allo storage cloud Adobe:
+
+* Le sottoattività e gli altri oggetti figlio, ad esempio commenti, campi personalizzati e assegnazioni, vengono spostati insieme all&#39;oggetto.
+* Documenti, cartelle di file, bozze e flussi di lavoro di approvazione rimangono sul progetto o modello originale.
+* Le approvazioni di lavoro, i collegamenti agli oggetti di risoluzione e gli allegati ai documenti nei commenti vengono rimossi.
+
+Quando copi un’attività, un problema o un’attività modello dallo storage legacy di Workfront allo storage cloud Adobe:
+
+* Le sottoattività sono incluse nella copia.
+* Documenti, cartelle di file, bozze, approvazioni di lavoro e allegati di documenti sui commenti non vengono copiati.
+
+### Conversione di oggetti di archiviazione Workfront legacy in archiviazione cloud Adobe
+
+In tre casi specifici, puoi convertire un oggetto di archiviazione Workfront legacy in archiviazione cloud Adobe:
+
+* Converti un’attività di archiviazione Workfront legacy in un progetto di archiviazione cloud Adobe.
+* Converti un portfolio di archiviazione Workfront legacy in un portfolio di archiviazione cloud Adobe.
+* Crea un progetto di archiviazione cloud Adobe da un modello di archiviazione Workfront legacy.
+
+Per ulteriori informazioni, consulta [Convertire oggetti legacy in Adobe Cloud Storage](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 <!--
 During a group-scoped rollout, only members of the group that has Adobe cloud storage can convert an Adobe cloud storage object, such as a request, into a project. Users outside the group, including Workfront administrators, see the error "User is not eligible for this operation."
@@ -127,7 +159,6 @@ During a group-scoped rollout, only members of the group that has Adobe cloud st
 For more information, see [Plan your Adobe cloud storage rollout](/help/quicksilver/review-and-approve-work/plan-adobe-cloud-storage-rollout.md).
 -->
 
-Per ulteriori informazioni, consulta [Convertire oggetti legacy in Adobe Cloud Storage](/help/quicksilver/review-and-approve-work/convert-objects-to-adobe-cloud-storage.md).
 
 ## Funzionalità non disponibili negli oggetti di archiviazione cloud di Adobe
 
