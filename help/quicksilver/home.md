@@ -139,7 +139,7 @@ La ricerca della documentazione può essere più efficiente con alcuni approcci 
 ### Esplorare le sezioni di apprendimento e formazione
 
 * **Materiale per la formazione**: vai alla pagina [Formazione Workfront](https://experienceleague.adobe.com/it/browse/workfront) per una libreria di video e articoli di formazione progettati per aiutarti a comprendere meglio le funzioni e le impostazioni di Workfront. Puoi anche accedere ai materiali di formazione a pagamento all’indirizzo [learning.adobe.com](https://learning.adobe.com/).
-* **Corsi**: trova [corsi di apprendimento strutturati](https://experienceleague.adobe.com/home?Solution=Workfront#courses) che ti guidano attraverso l’utilizzo di varie funzioni di Workfront in una sequenza logica.
+* **Corsi**: trova [corsi di apprendimento strutturati](https://experienceleague.adobe.com/home?lang=it&Solution=Workfront#courses) che ti guidano attraverso l’utilizzo di varie funzioni di Workfront in una sequenza logica.
 
 ### Trovare risposte nei forum della community
 
