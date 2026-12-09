@@ -4,13 +4,11 @@ description: Utilizza un set di Claude Code per creare app Adobe Workfront App B
 author: Becky
 feature: Digital Content and Documents
 hide: true
-source-git-commit: 366cc4ffea48295b00389b5ee36f2df42b2c8a07
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '566'
 ht-degree: 4%
-
 ---
-
 
 # Creare app App Builder con Claude Code
 
@@ -62,4 +60,4 @@ Prima di iniziare, assicurati di avere:
 
   Per verificare se il server Workfront MCP è già connesso, chiedere a [!DNL Claude]: *&quot;Visualizzare le risorse Workfront MCP?&quot;*
 
-  Per ulteriori informazioni e istruzioni, vedere [Connettere Workfront a Claude](/help/quicksilver/workfront-basics/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)nell&#39;articolo Configurare il server Adobe Workfront MCP.
+  Per ulteriori informazioni e istruzioni, vedere [Connettere Workfront a Claude](/help/quicksilver/ai-in-workfront/workfront-mcp-server/configure-workfront-mcp-server.md#connect-workfront-to-claude)nell&#39;articolo Configurare il server Adobe Workfront MCP.

@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 8a97de33f637a5367cfdfbe5eb1cbd5512021856
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '268'
 ht-degree: 2%
@@ -40,7 +40,7 @@ Le seguenti funzioni sono attualmente disponibili in versione beta:
 
 * Stato del progetto
 
-  Per informazioni, vedere [Panoramica integrità progetto](/help/quicksilver/workfront-basics/ai-assistant/project-health-overview.md).
+  Per informazioni, vedere [Panoramica integrità progetto](/help/quicksilver/ai-in-workfront/ai-assistant/project-health-overview.md).
 
 * Revisore contenuto Workfront
 

@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 2%
@@ -27,7 +27,7 @@ ht-degree: 2%
 
 Gli agenti di lavoro sono collaboratori AI che possono essere assegnati direttamente ad attività, problemi e richieste di Workfront. Come altri collaboratori AI, gli agenti di lavoro sono configurati nell’area Configura e assegnati agli elementi di lavoro proprio come un utente.
 
-È possibile utilizzare un Adobe Native Work Agent pronto all&#39;uso, ad esempio CX Enterprise Coworker Collaborator o un AI Collaborator predefinito come Intake Coordinator (per ulteriori informazioni, vedere [Configurare i collaboratori AI predefiniti](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-prebuilt-ai-collaborators.md)), oppure un Work Agent connesso a una piattaforma esterna. Le funzionalità disponibili e i requisiti di configurazione dipendono dall’origine dell’agente.
+È possibile utilizzare un Adobe Native Work Agent pronto all&#39;uso, ad esempio CX Enterprise Coworker Collaborator o un AI Collaborator predefinito come Intake Coordinator (per ulteriori informazioni, vedere [Configurare i collaboratori AI predefiniti](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)), oppure un Work Agent connesso a una piattaforma esterna. Le funzionalità disponibili e i requisiti di configurazione dipendono dall’origine dell’agente.
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 
@@ -37,7 +37,7 @@ Gli agenti di lavoro sono collaboratori AI che possono essere assegnati direttam
 >
 >Per informazioni sull&#39;elemento deprecato, vedere [Migrazione e deprecazione della libreria agenti](https://support.writer.com/articles/8335689949-migrating-no-code-agents) nella documentazione di Writer.
 
-Per informazioni e istruzioni sulla creazione di un agente di lavoro in Workfront, vedere [Configurare un agente di lavoro](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) nell&#39;articolo Configurare i collaboratori di IA.
+Per informazioni e istruzioni sulla creazione di un agente di lavoro in Workfront, vedere [Configurare un agente di lavoro](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) nell&#39;articolo Configurare i collaboratori di IA.
 
 ## Requisiti di accesso
 
@@ -88,7 +88,7 @@ Alcuni flussi di lavoro di esempio possono includere:
 >* Non è necessario aggiungere il server MCP di Workfront all&#39;agente utilizzato come agente di lavoro e non è necessario connettersi affinché l&#39;agente di lavoro funzioni.
 >* Gli agenti di lavoro supportano attualmente gli agenti creati in Copilot Studio, Claude, OpenAI e IBM.
 >* Durante la configurazione di un agente in Copilot Studio, è necessario impostare la protezione su **Nessuna autenticazione**.
->* Per informazioni e istruzioni sulla creazione di un agente di lavoro in Workfront, vedere [Configurare un agente di lavoro](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) nell&#39;articolo Configurare i collaboratori di IA.
+>* Per informazioni e istruzioni sulla creazione di un agente di lavoro in Workfront, vedere [Configurare un agente di lavoro](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) nell&#39;articolo Configurare i collaboratori di IA.
 
 ## Informazioni lette da un agente di lavoro
 

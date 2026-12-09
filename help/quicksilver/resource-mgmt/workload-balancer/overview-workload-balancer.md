@@ -31,7 +31,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 02a97fd6bb32c285e1bef5d614ea4ca713c83a40
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1256'
 ht-degree: 92%
@@ -139,7 +139,7 @@ Per informazioni sulla creazione e l’utilizzo dei filtri nel bilanciamento dei
 
 * È possibile assegnare il lavoro a un agente di lavoro in tutti gli stessi modi in cui il lavoro viene assegnato a un utente. L’agente di lavoro deve esistere in Workfront prima di poter essere assegnato ad attività.
 
-  Per informazioni sulla creazione di agenti di lavoro, vedere [Configurare un agente di lavoro](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-work-agent) nell&#39;articolo [Configurare i collaboratori di IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+  Per informazioni sulla creazione di agenti di lavoro, vedere [Configurare un agente di lavoro](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-work-agent) nell&#39;articolo [Configurare i collaboratori di IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ### Best practice per la configurazione di attività e problemi {#best-practices-for-setting-up-tasks-and-issues}
 

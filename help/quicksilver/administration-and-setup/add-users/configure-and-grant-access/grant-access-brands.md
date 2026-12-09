@@ -17,9 +17,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '718'
+source-wordcount: '719'
 ht-degree: 7%
 ---
 # Concedere l’accesso alle autorizzazioni del brand
@@ -64,7 +64,7 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 * La tua organizzazione deve disporre di GenStudio Foundation.
   * Il revisore di intelligenza artificiale in Workfront fornisce le funzionalità disponibili in GenStudio Foundation per i flussi di lavoro di revisione e approvazione delle risorse. Non è necessario accedere direttamente a GenStudio Foundation per completare il lavoro. L’accesso alle funzionalità GenStudio Foundation tramite IA Reviewer rientra nei termini del contratto Workfront.
 * Adobe deve disporre di un accordo Adobe Gen AI firmato su file.
-Per ulteriori informazioni sulla firma del contratto, consulta [Firmare il contratto di Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+Per ulteriori informazioni sulla firma del contratto, consulta [Firmare il contratto di Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 
 ## &#x200B;1. Configurare le autorizzazioni del brand in Admin Console
 
@@ -154,4 +154,4 @@ Per concedere l’accesso ai Marchi nei livelli di accesso di Workfront:
    ![consenti l&#39;accesso alle impostazioni dei brand](assets/access-for-brands.png)
 1. Fai clic su **Salva**.
 
-Dopo aver configurato i marchi, puoi creare un revisore di IA per rivedere le risorse in base alle linee guida del marchio nel flusso di lavoro di revisione e approvazione. Per ulteriori informazioni, vedere [Configurare i collaboratori IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Dopo aver configurato i marchi, puoi creare un revisore di IA per rivedere le risorse in base alle linee guida del marchio nel flusso di lavoro di revisione e approvazione. Per ulteriori informazioni, vedere [Configurare i collaboratori IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).

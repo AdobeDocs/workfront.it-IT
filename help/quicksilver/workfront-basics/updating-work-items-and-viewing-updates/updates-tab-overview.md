@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 27060a08f07aea5fb0d5ac18b8f903ad407510e6
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1464'
 ht-degree: 3%
@@ -168,7 +168,7 @@ La sezione Aggiornamenti visualizza le informazioni nelle seguenti schede:
   >
   >Per utilizzare la scheda **Riepiloga commenti**, è necessario firmare il contratto di AI Assistant o abilitare le preferenze di Collaboratore e MCP nella propria area di configurazione. La tua organizzazione potrebbe disporre dell’Assistente AI o di CX Enterprise Coworker per Workfront.
   >
-  >Per informazioni, vedere [Assistente AI in Workfront](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md) e [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-in-workfront.md).
+  >Per informazioni, vedere [Assistente AI in Workfront](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) e [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 
 
 ### Somiglianze e differenze tra le aree Aggiornamenti di oggetti diversi

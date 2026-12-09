@@ -24,7 +24,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '663'
 ht-degree: 11%
@@ -152,7 +152,7 @@ Utilizza il linguaggio naturale per filtrare rapidamente il lavoro.
 
 >[!NOTE]
 >
->Questa funzione è disponibile solo per i clienti dell’esperienza Unified Adobe che utilizzano l’Assistente all’intelligenza artificiale. Per ulteriori informazioni sull&#39;Assistente di IA, vedere [Panoramica dell&#39;Assistente di IA](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Questa funzione è disponibile solo per i clienti dell’esperienza Unified Adobe che utilizzano l’Assistente all’intelligenza artificiale. Per ulteriori informazioni sull&#39;Assistente di IA, vedere [Panoramica dell&#39;Assistente di IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 {{step1-to-priorities}}
 
@@ -171,7 +171,7 @@ Utilizza il linguaggio naturale per filtrare rapidamente il lavoro.
 {{step1-to-priorities}}
 
 1. Fai clic su **Raggruppamento** in alto a sinistra nell&#39;elenco lavori.
-1. Selezionare un raggruppamento per organizzare l&#39;elenco lavori.
+1. Select un raggruppamento per organizzare l’elenco lavori.
 
 ![Gruppi](assets/groupings-060226.png)
 
