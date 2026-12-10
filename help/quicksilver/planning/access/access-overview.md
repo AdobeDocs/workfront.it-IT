@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1272'
+source-wordcount: '1283'
 ht-degree: 2%
 ---
 # Panoramica sull’accesso a Pianificazione di Adobe Workfront
@@ -180,7 +180,7 @@ Per accedere a Workfront Planning, agli utenti devono essere assegnati entrambi 
   >
   >È possibile assegnare a un utente diversi livelli di accesso tra Workflow e Planning, ma la licenza Workflow non può essere inferiore alla licenza Planning.
   >
-  >Ad esempio, è possibile assegnare a un utente una licenza Workflow Standard e una licenza Planning Contributor, ma non una licenza Workflow Contributor e una licenza Planning Standard.
+  >Se ad esempio l&#39;organizzazione ha acquistato licenze di Planning e Workflow in quantità non corrispondenti, è possibile assegnare a un utente una licenza di Workflow Standard e una licenza di Planning Contributor, ma non una licenza di Workflow Contributor e una licenza di Planning Standard.
   >
   >Il tipo di licenza Flusso di lavoro non può essere vuoto se l&#39;utente deve accedere a Workflow o Planning.
 

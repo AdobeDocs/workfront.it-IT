@@ -23,7 +23,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
 source-wordcount: '958'
 ht-degree: 1%
@@ -83,9 +83,9 @@ La tua organizzazione può acquistare Workfront Planning in diversi modi:
 La tabella seguente descrive la relazione tra il flusso di lavoro e i tipi di licenza Planning e le funzionalità degli utenti basate su queste licenze:
 
 | Pacchetto Workfront | Tipi di licenze Planning | Tipi di licenze flusso di lavoro | Funzionalità di gestione licenze |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Pianificazione e flusso di lavoro: numero di licenze uguale | Standard, Collaboratore, Nessun accesso | Standard, Light, Collaboratore | - I tipi di licenza di Planning e Workflow sono impostazioni separate nei livelli di accesso<br>- Il tipo di licenza di Planning consente le opzioni Standard, Collaboratore e Vuoto<br>- Il tipo di licenza di Planning può essere lasciato vuoto in qualsiasi livello di accesso - gli utenti con questo livello di accesso non hanno accesso a Planning<br>- Il tipo di licenza del flusso di lavoro non può essere lasciato vuoto<br>- La combinazione di Planning Standard con la licenza di Workflow Contributor non è consentita<br>- Planning Standard può essere selezionato solo con le licenze Workflow Light e Standard |
-| Pianificazione e flusso di lavoro - Numero di licenze non uniforme | Standard, nessun accesso | Standard, Light, Collaboratore | - I tipi di licenza di Planning e Workflow sono impostazioni separate nei livelli di accesso<br>- Il tipo di licenza di Planning consente solo le opzioni Standard o Nessun accesso<br> - Planning Standard può essere selezionato con qualsiasi tipo di licenza Workflow<br> - Il tipo di licenza di Planning può essere Nessuno - Gli utenti con questo livello di accesso non potranno accedere ai dati di Planning in alcun modo<br>- Il tipo di licenza del flusso di lavoro non può essere lasciato vuoto in alcun livello di accesso<br>- Gli utenti con la licenza di Planning Contributor possono visualizzare gli oggetti del flusso di lavoro connessi in Planning, ma non possono connettersi o disconnettersi |
+| Pianificazione e flusso di lavoro - Numero di licenze non uniforme | Standard, nessun accesso | Standard, Light, Collaboratore | - I tipi di licenza di Planning e Workflow sono impostazioni separate nei livelli di accesso<br>- Il tipo di licenza di Planning consente solo le opzioni Standard o Nessun accesso<br> - Planning Standard può essere selezionato con qualsiasi tipo di licenza Workflow<br> - Il tipo di licenza di Planning può essere Nessuno - Gli utenti con questo livello di accesso non potranno accedere ai dati di Planning in alcun modo<br>- Il tipo di licenza del flusso di lavoro non può essere lasciato vuoto in alcun livello di accesso<br>- Gli utenti con la licenza di Planning Standard possono visualizzare gli oggetti del flusso di lavoro connessi in Planning, ma non possono connettersi o disconnettersi |
 
 Per ulteriori informazioni sulle licenze in Workfront Planning, vedere [Panoramica dell&#39;accesso ad Adobe Workfront Planning](/help/quicksilver/planning/access/access-overview.md).
 

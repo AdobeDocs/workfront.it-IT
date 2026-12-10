@@ -23,10 +23,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '389'
-ht-degree: 12%
+source-wordcount: '506'
+ht-degree: 9%
 ---
 # Riepilogare gli aggiornamenti con l’Assistente IA
 
@@ -34,11 +34,18 @@ L’Assistente AI di Workfront può riepilogare il contenuto del flusso di aggio
 
 È possibile utilizzare il pulsante Riepiloga contenuto per generare un riepilogo oppure immettere un prompt nell&#39;Assistente IA.
 
->[!NOTE]
+
+>[!IMPORTANT]
 >
->La funzionalità di riepilogo dell’Assistente AI è diversa da quella del pannello Riepilogo.
+>A partire da settembre 2026, IA Assistant passerà a CX Enterprise Coworker, un’interfaccia di conversazione per il lavoro svolto.
+>Attualmente coworking non è disponibile per le organizzazioni del settore sanitario, finanziario o di altri settori con dati sensibili.
 >
->Per informazioni sul pannello Riepilogo in Workfront, vedi [Panoramica di riepilogo](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
+>L’Assistente IA è disponibile per queste organizzazioni, se hanno accettato il contratto di intelligenza artificiale prima del lancio di CX Enterprise Coworker.
+>
+>L’Assistente IA non sarà disponibile dopo il 15 aprile 2027.
+>
+>Per informazioni su Coworker, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
 
 ## Requisiti di accesso
 
@@ -96,6 +103,8 @@ Old:
 
 ## Prerequisiti
 
+Le seguenti impostazioni devono essere state abilitate prima del lancio di CX Coworker nel settembre 2026. Le impostazioni seguenti non sono più disponibili. Se desideri abilitarli per la tua organizzazione, contatta il rappresentante del tuo account Workfront:
+
 * L’amministratore di Workfront deve abilitare l’Assistente AI per la tua organizzazione.
 
   Per ulteriori informazioni, vedere [Prerequisiti per l&#39;Assistente IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) nell&#39;articolo Panoramica dell&#39;Assistente IA.
@@ -104,6 +113,12 @@ Old:
   Per ulteriori informazioni, consulta [Abilitare o disabilitare l’Assistente IA](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 ## Riepiloga utilizzando il pulsante Riepiloga commenti
+
+>[!NOTE]
+>
+>La funzionalità di riepilogo dell’Assistente AI è diversa da quella del pannello Riepilogo.
+>
+>Per informazioni sul pannello Riepilogo in Workfront, vedi [Panoramica di riepilogo](/help/quicksilver/workfront-basics/the-new-workfront-experience/summary-overview.md).
 
 1. Passare all&#39;oggetto di cui si desidera riepilogare gli aggiornamenti.
 1. Fai clic su **Aggiornamenti** nel pannello a sinistra.

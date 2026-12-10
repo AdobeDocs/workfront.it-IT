@@ -26,16 +26,26 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1758'
-ht-degree: 6%
+source-wordcount: '1875'
+ht-degree: 5%
 ---
 # Utilizzare Compilazione modulo basato su IA per compilare una richiesta utilizzando prompt o documenti
 
->[!NOTE]
+>[!IMPORTANT]
 >
 >Per utilizzare questa funzionalità, l’organizzazione deve soddisfare i requisiti per utilizzare l’Assistente di intelligenza artificiale di Workfront. Per informazioni dettagliate, vedere [Prerequisiti per l&#39;Assistente IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+>
+>A partire da settembre 2026, IA Assistant passerà a CX Enterprise Coworker, un’interfaccia di conversazione per il lavoro svolto.
+>
+>Attualmente coworking non è disponibile per le organizzazioni del settore sanitario, finanziario o di altri settori con dati sensibili.
+>
+>L’Assistente IA è disponibile per queste organizzazioni, se hanno accettato il contratto di intelligenza artificiale prima del lancio di CX Enterprise Coworker.
+>
+>L’Assistente IA non sarà disponibile dopo il 15 aprile 2027.
+>
+>Per informazioni su Coworker, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 Il riempimento del modulo AI può essere utile per compilare automaticamente i campi della richiesta in base a un prompt inserito. Può anche compilare i campi in base alle seguenti informazioni aggiunte al prompt:
 
@@ -85,12 +95,13 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 Per utilizzare il riempimento modulo basato su IA per compilare una richiesta utilizzando un prompt o un documento, **tutti** i seguenti elementi devono essere applicati:
 
 * La tua organizzazione deve disporre di un pacchetto Select, Prime o Ultimate Workfront o Workflow
-* Adobe deve disporre di un accordo Adobe Gen AI firmato registrato
+* Le seguenti impostazioni devono essere state abilitate prima del lancio di CX Coworker nel settembre 2026. Le impostazioni seguenti non sono più disponibili. Se desideri abilitarli per la tua organizzazione, contatta il rappresentante del tuo account Workfront:
+  * L’amministratore di Workfront deve aver firmato il contratto Adobe Gen AI per la tua organizzazione
 
-  Per ulteriori informazioni sulla firma del contratto, consulta [Firmare il contratto di Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
-* L&#39;Assistente AI deve essere abilitato nelle impostazioni di sistema dell&#39;organizzazione. Questa funzione è gestita dall’amministratore di Workfront.
+    Per ulteriori informazioni sulla firma del contratto, consulta [Firmare il contratto di Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
+  * L’amministratore di Workfront deve aver abilitato l’Assistente AI nelle impostazioni di sistema della tua organizzazione
 
-  Per ulteriori informazioni sull&#39;abilitazione dell&#39;Assistente di intelligenza artificiale nelle impostazioni di sistema, vedere [Attivare o disattivare l&#39;Assistente di intelligenza artificiale](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
+    Per ulteriori informazioni sull&#39;abilitazione dell&#39;Assistente di intelligenza artificiale nelle impostazioni di sistema, vedere [Attivare o disattivare l&#39;Assistente di intelligenza artificiale](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
 
 ## Considerazioni durante l’utilizzo del riempimento del modulo basato sull’intelligenza artificiale
 
