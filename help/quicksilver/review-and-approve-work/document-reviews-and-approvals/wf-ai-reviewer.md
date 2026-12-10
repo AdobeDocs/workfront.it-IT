@@ -30,9 +30,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 0de9444072216df04c81e0fe669a9ae2a19d6404
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
-source-wordcount: '954'
+source-wordcount: '955'
 ht-degree: 4%
 ---
 # Guida introduttiva a Workfront AI Reviewer
@@ -53,7 +53,7 @@ Qualsiasi utente può aggiungere il revisore IA a una richiesta di revisione e a
 * La tua organizzazione deve disporre di GenStudio Foundation.
   * Il revisore di intelligenza artificiale in Workfront fornisce le funzionalità disponibili in GenStudio Foundation per i flussi di lavoro di revisione e approvazione delle risorse. Non è necessario accedere direttamente a GenStudio Foundation per completare il lavoro. L’accesso alle funzionalità GenStudio Foundation tramite IA Reviewer rientra nei termini del contratto Workfront.
 * Adobe deve disporre di un accordo Adobe Gen AI firmato su file.
-Per ulteriori informazioni sulla firma del contratto, consulta [Firmare il contratto di Adobe Gen AI](/help/quicksilver/workfront-basics/ai-assistant/sign-adobe-gen-ai-agreement.md).
+Per ulteriori informazioni sulla firma del contratto, consulta [Firmare il contratto di Adobe Gen AI](/help/quicksilver/ai-in-workfront/ai-assistant/sign-adobe-gen-ai-agreement.md).
 * Il revisore IA non è disponibile negli ambienti sandbox.
 
 
@@ -96,7 +96,7 @@ Una volta configurato almeno un brand, gli amministratori di Workfront possono i
 
 I revisori AI possono quindi essere assegnati a modelli di approvazione e a singole richieste di revisione e approvazione.
 
-Per ulteriori informazioni, vedere [Configurare i collaboratori IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Per ulteriori informazioni, vedere [Configurare i collaboratori IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Cosa valuta il revisore di IA {#what-ai-reviewer-evaluates}
 

@@ -19,7 +19,7 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 215b8f1bf28e8df2b95c4f0519ffebcbcaa8df16
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '1097'
 ht-degree: 4%
@@ -43,13 +43,13 @@ Coworker conserva tutte le attività di AI Assistant e aggiunge funzionalità en
 
 Funziona all’interno dei controlli di accesso a livello di prodotto esistenti nella tua organizzazione, consentendo agli utenti di intraprendere solo le azioni a cui sono già autorizzati in Workfront, con accesso in sola lettura per impostazione predefinita e accesso in scrittura controllato dagli amministratori di Workfront.
 
-Collaboratore utilizza le funzionalità del server MCP di Workfront per eseguire azioni per tuo conto. Per informazioni, vedere [Competenze Workfront in CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md).
+Collaboratore utilizza le funzionalità del server MCP di Workfront per eseguire azioni per tuo conto. Per informazioni, vedere [Competenze Workfront in CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 >[!IMPORTANT]
 >
 >Attualmente coworking non è disponibile per le organizzazioni del settore sanitario, finanziario o di altri settori con dati sensibili. L’Assistente AI è disponibile per queste organizzazioni.
 >
->Per ulteriori informazioni, vedere [Panoramica dell&#39;Assistente AI](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md).
+>Per ulteriori informazioni, vedere [Panoramica dell&#39;Assistente AI](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md).
 
 
 ## Requisiti di accesso
@@ -110,7 +110,7 @@ Per ulteriori informazioni sui requisiti di accesso a Workfront, vedere [Requisi
 
 * Il collaboratore deve essere abilitato per la tua organizzazione prima di essere disponibile per gli utenti della tua azienda.
 
-  Per informazioni, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-overview.md).
+  Per informazioni, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 * Dopo che Workfront ha abilitato l’agente per l’istanza Workfront, questo è disponibile per l’amministratore principale di Workfront e può essere abilitato per la tua organizzazione. Per informazioni, vedere [Configurare le preferenze di sistema](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
@@ -131,7 +131,7 @@ Per ulteriori informazioni sui requisiti di accesso a Workfront, vedere [Requisi
 
 ## Funzionalità attualmente disponibile per il collaboratore in Workfront Planning
 
-Attualmente, Collaboratore è disponibile nell&#39;area Planning di Workfront e utilizza una serie di competenze per accedere e manipolare le informazioni per gli oggetti Planning. Per ulteriori informazioni, vedere [Competenze Workfront in CX Enterprise Coworker](/help/quicksilver/workfront-basics/coworker-in-workfront/coworker-skills.md).
+Attualmente, Collaboratore è disponibile nell&#39;area Planning di Workfront e utilizza una serie di competenze per accedere e manipolare le informazioni per gli oggetti Planning. Per ulteriori informazioni, vedere [Competenze Workfront in CX Enterprise Coworker](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-skills.md).
 
 Puoi utilizzare Collaboratore per eseguire le seguenti azioni:
 

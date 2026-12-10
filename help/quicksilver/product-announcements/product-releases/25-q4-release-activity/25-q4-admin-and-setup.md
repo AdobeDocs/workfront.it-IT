@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 4%
@@ -91,7 +91,7 @@ In precedenza, gli amministratori di sistema non potevano abilitare le funzioni 
 
 Per ulteriori informazioni sull&#39;impostazione delle preferenze di sistema, vedere [Configurare le preferenze di sistema](/help/quicksilver/administration-and-setup/manage-workfront/security/configure-security-preferences.md).
 
-Per i prerequisiti per abilitare le funzionalità di intelligenza artificiale, vedi [Prerequisiti per l&#39;Assistente di intelligenza artificiale](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
+Per i prerequisiti per abilitare le funzionalità di intelligenza artificiale, vedi [Prerequisiti per l&#39;Assistente di intelligenza artificiale](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant).
 
 
 

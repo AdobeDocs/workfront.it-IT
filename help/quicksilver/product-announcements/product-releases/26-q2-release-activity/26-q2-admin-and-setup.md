@@ -27,7 +27,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ccfa144db57972aa6a43f169964ea3c792d782bc
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '665'
 ht-degree: 1%
@@ -50,7 +50,7 @@ Per semplificare l’utilizzo dell’intelligenza artificiale nelle attività qu
 
 Attualmente, la revisione del contenuto è l’unico collaboratore AI disponibile. In futuro saranno disponibili più funzionalità di AI Collaborator.
 
-Per ulteriori informazioni, vedere [Configurare i collaboratori IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Per ulteriori informazioni, vedere [Configurare i collaboratori IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Nomi di fuso orario aggiornati
 

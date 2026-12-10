@@ -4,7 +4,7 @@ content-type: reference
 description: Scopri come utilizzare Project Coordinator, un collaboratore AI pronto all’uso che monitora lo stato del progetto e dà seguito alle attività scadute.
 author: Becky
 feature: Work Management, Projects
-source-git-commit: ee344fe88ba7e4fb78a6d80ccbfe5cfa1ecbec47
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '513'
 ht-degree: 6%
@@ -16,9 +16,9 @@ Il coordinatore del progetto è un collaboratore AI pronto all’uso che monitor
 
 L’utilizzo di un coordinatore di progetto non richiede la configurazione di un agente al di fuori di Workfront.
 
-Per istruzioni sulla configurazione di un coordinatore di progetto, vedere [Configurare un coordinatore di progetto](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) nell&#39;articolo Configurare i collaboratori di IA.
+Per istruzioni sulla configurazione di un coordinatore di progetto, vedere [Configurare un coordinatore di progetto](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) nell&#39;articolo Configurare i collaboratori di IA.
 
-Per informazioni sui collaboratori IA in genere, vedere [Configurare i collaboratori IA](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md).
+Per informazioni sui collaboratori IA in genere, vedere [Configurare i collaboratori IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md).
 
 ## Requisiti di accesso
 
@@ -30,7 +30,7 @@ Per informazioni sui collaboratori IA in genere, vedere [Configurare i collabora
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] pacchetto</td> 
-   <td><p>Seleziona, Prime o Ultimate</p></td> 
+   <td><p>Select, Prime o Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] licenza</td> 
@@ -76,7 +76,7 @@ Per assegnare un coordinatore di progetto a un progetto:
 
 1. Passare al progetto per il quale si desidera assegnare un coordinatore di progetto.
 1. Nell&#39;intestazione del progetto fare clic sul campo **Coordinatore progetto**.
-1. Selezionare il coordinatore del progetto che si desidera assegnare.
+1. Select il coordinatore del progetto che si desidera assegnare.
 
    Nella finestra viene visualizzata una descrizione del coordinatore di progetto selezionato, nonché le azioni eseguite dal coordinatore di progetto.
 1. Fai clic su **Applica**.
@@ -100,4 +100,4 @@ Per citare il coordinatore del progetto:
 
 ## Configurare il coordinatore del progetto
 
-Per istruzioni sulla configurazione di Project Coordinator, vedere [Configurare Project Coordinator](/help/quicksilver/administration-and-setup/set-up-workfront/configure-system-defaults/configure-ai-collaborators.md#configure-a-project-coordinator) nell&#39;articolo Configurare i collaboratori AI.
+Per istruzioni sulla configurazione di Project Coordinator, vedere [Configurare Project Coordinator](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-project-coordinator) nell&#39;articolo Configurare i collaboratori AI.

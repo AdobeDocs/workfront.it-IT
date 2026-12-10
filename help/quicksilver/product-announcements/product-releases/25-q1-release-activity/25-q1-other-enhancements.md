@@ -23,7 +23,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 10%
@@ -66,4 +66,4 @@ In precedenza, l’Assistente AI non era in grado di lavorare direttamente con p
 
 L’amministratore di Workfront può abilitare o disabilitare l’Assistente IA per la tua organizzazione. L’Assistente AI è disponibile per le istanze con piani Select, Prime e Ultimate.
 
-Per ulteriori informazioni, consulta [Utilizzare l’Assistente IA per lavorare su progetti, attività e problemi](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+Per ulteriori informazioni, consulta [Utilizzare l’Assistente IA per lavorare su progetti, attività e problemi](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).

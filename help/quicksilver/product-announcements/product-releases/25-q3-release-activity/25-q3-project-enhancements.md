@@ -19,7 +19,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '913'
 ht-degree: 1%
@@ -124,6 +124,6 @@ Per chiarire in che modo l’Assistente per l’intelligenza artificiale individ
 
 In precedenza, queste informazioni non erano disponibili nella risposta dell’Assistente IA.
 
-Per informazioni sull&#39;utilizzo dell&#39;Assistente IA per ottenere informazioni sugli elementi di Workfront, vedere [Utilizzare l&#39;Assistente IA per lavorare con progetti, attività e problemi](/help/quicksilver/workfront-basics/ai-assistant/work-with-pti-through-ai-assisant.md).
+Per informazioni sull&#39;utilizzo dell&#39;Assistente IA per ottenere informazioni sugli elementi di Workfront, vedere [Utilizzare l&#39;Assistente IA per lavorare con progetti, attività e problemi](/help/quicksilver/ai-in-workfront/ai-assistant/work-with-pti-through-ai-assisant.md).
 
 

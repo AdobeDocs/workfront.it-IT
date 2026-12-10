@@ -20,7 +20,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
 workflow-type: tm+mt
 source-wordcount: '329'
 ht-degree: 11%
@@ -43,7 +43,7 @@ In precedenza, gli utenti potevano aprire l’Assistente IA e digitare un messag
 
 L’amministratore di Workfront può abilitare o disabilitare l’Assistente IA per la tua organizzazione. L’Assistente AI è disponibile per le istanze con piani Select, Prime e Ultimate.
 
-Per ulteriori informazioni, consulta [Riepilogare utilizzando l’Assistente IA](/help/quicksilver/workfront-basics/ai-assistant/summarize-this.md).
+Per ulteriori informazioni, consulta [Riepilogare utilizzando l’Assistente IA](/help/quicksilver/ai-in-workfront/ai-assistant/summarize-this.md).
 
 ## Assistente Adobe AI disponibile in Workfront
 
@@ -59,4 +59,4 @@ Per facilitare l’esecuzione del tuo lavoro, abbiamo aggiunto l’Assistente di
 
 L’amministratore di Workfront può abilitare o disabilitare l’Assistente IA per la tua organizzazione. L’Assistente AI è disponibile per le istanze con piani Select, Prime e Ultimate.
 
-Per ulteriori informazioni sull&#39;Assistente IA in Workfront, vedere [Assistente IA: indice articolo](/help/quicksilver/workfront-basics/ai-assistant/ai-assistant.md).
+Per ulteriori informazioni sull&#39;Assistente IA in Workfront, vedere [Assistente IA: indice articolo](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant.md).

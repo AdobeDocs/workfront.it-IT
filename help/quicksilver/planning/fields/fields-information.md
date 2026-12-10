@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
 workflow-type: tm+mt
-source-wordcount: '107'
-ht-degree: 37%
+source-wordcount: '109'
+ht-degree: 36%
 ---
 # Campi: indice degli articoli
 
@@ -42,7 +42,7 @@ In qualità di responsabile delle operazioni di marketing, puoi utilizzare la Pi
 
 Gli articoli nelle sezioni seguenti descrivono come creare e configurare i campi di Workfront Planning:
 
-* [Panoramica campo](/help/quicksilver/planning/fields/fields-overview.md)
+* [Panoramica dei campi di Workfront Planning](/help/quicksilver/planning/fields/fields-overview.md)
 * [Creare campi](/help/quicksilver/planning/fields/create-fields.md)
 * [Importare campi da Adobe Workfront](/help/quicksilver/planning/fields/import-fields-from-workfront.md)
 * [Modificare le impostazioni dei campi](/help/quicksilver/planning/fields/edit-fields.md)
