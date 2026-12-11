@@ -95,7 +95,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
    >
    >Se a un’attività o a un problema è assegnato un team Agile e lo stato del progetto non è Corrente, il team non viene visualizzato nel backlog. Tuttavia, influiscono ancora sul conteggio del backlog nella colonna Ordine.
 
-1. Seleziona uno o più brani, quindi trascina i brani nell’ordine in cui desideri che vengano visualizzati nel backlog.
+1. Select uno o più brani, quindi trascinarli nell&#39;ordine in cui si desidera visualizzarli nel backlog.
    ![Trascina gli elementi del backlog](assets/agile-backlog-drag-and-drop.png)
 
 ### Suddividere storie {#break-down-stories}
@@ -113,7 +113,7 @@ Poiché le storie in un backlog hanno dimensioni diverse, gli utenti possono sud
 Per suddividere una storia:
 
 1. Vai al backlog contenente la storia che desideri scomporre.
-1. Seleziona la storia da scomporre, quindi fai clic su **[!UICONTROL Dettaglio]**.
+1. Select la storia che vuoi scomporre, quindi fai clic su **[!UICONTROL Dettaglio storia]**.
 Viene visualizzata la finestra di dialogo [!UICONTROL Breakdown Story].
    ![Finestra di dialogo Breakdown Story](assets/backlog-breakdown-dialog.png)
 
@@ -142,7 +142,7 @@ Per creare una storia dal backlog:
 
 1. (Facoltativo) Fai clic sull&#39;icona **[!UICONTROL Cambia team]** ![Cambia team](assets/switch-team-icon.png), quindi seleziona un nuovo team Scrum dal menu a discesa oppure cerca un team nella barra di ricerca e selezionalo quando viene visualizzato.
 
-1. Seleziona **[!UICONTROL Backlog]** dal pannello a sinistra.
+1. Select **[!UICONTROL Backlog]** dal pannello sinistro.
 1. Effettua una delle seguenti operazioni, a seconda che desideri creare un’attività o un problema:
 
    * **Per creare un&#39;attività:** Fai clic su **[!UICONTROL Storie]**.
@@ -167,14 +167,14 @@ Per creare una storia dal backlog:
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Pronto]</strong></td>
-      <td> Selezionate se il brano è pronto per essere aggiunto a un'iterazione. Questa impostazione è puramente informativa. Le storie possono essere aggiunte a un’iterazione indipendentemente dallo stato di questa impostazione.</td>
+      <td> Select indica se la storia è pronta per essere aggiunta a un’iterazione. Questa impostazione è puramente informativa. Le storie possono essere aggiunte a un’iterazione indipendentemente dallo stato di questa impostazione.</td>
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Stima]</strong></td>
       <td>Specificate un punto o una stima oraria per il brano. Le stime influiscono sul grafico a dispersione. Il grafico a burn-down per un'iterazione è accurato solo se ogni storia contiene una stima accurata. Se fornisci una stima puntuale, devi avere già indicato nelle impostazioni del team quante ore ogni punto rappresenta.</td>
      </tr>
      <tr>
-      <td role="rowheader"><strong>Progetto padre </strong></td>
+      <td role="rowheader"><strong>Progetto padre [!UICONTROL]</strong></td>
       <td>Inizia a digitare il nome del progetto in cui verrà creato il brano, quindi fai clic sul nome quando viene visualizzato nell’elenco a discesa.<br>Lo stato del progetto deve essere impostato su [!UICONTROL Current]. Se lo stato del progetto è diverso da [!UICONTROL Current], non viene visualizzato nel menu a discesa.</td>
      </tr>
      <tr>
@@ -183,7 +183,7 @@ Per creare una storia dal backlog:
      </tr>
      <tr>
       <td role="rowheader"><strong>[!UICONTROL Campi personalizzati]</strong></td>
-      <td> (Facoltativo) Seleziona i moduli personalizzati da aggiungere a questa storia.</td>
+      <td> (Facoltativo) Select qualsiasi modulo personalizzato che desideri aggiungere a questa storia.</td>
      </tr>
     </tbody>
    </table>
@@ -197,7 +197,7 @@ Puoi assegnare un’attività o un problema a un team Agile. Dopo l’assegnazio
 Per assegnare un’attività o un problema a un team Agile:
 
 1. Passare al progetto contenente l&#39;attività che si desidera assegnare.
-1. Seleziona l’attività o il problema nell’elenco.
+1. Select l’attività o il problema nell’elenco.
 1. Fai clic su **[!UICONTROL Modifica]**.
 1. Fai clic su **[!UICONTROL Assegnazioni]**.
 1. (Facoltativo) Elimina eventuali assegnatari esistenti.
@@ -215,16 +215,16 @@ L’attività o il problema è ora disponibile nel backlog del team.
 ### Spostare i brani dal backlog a un’iterazione o bacheca
 
 1. Vai al backlog del team Agile.
-1. Seleziona i brani da spostare in un&#39;iterazione o una bacheca Kanban, quindi fai clic su **[!UICONTROL Altro]** > **[!UICONTROL Sposta in]**.
+1. Select le storie che desideri spostare in un&#39;iterazione o bacheca Kanban, quindi fai clic su **[!UICONTROL Altro]** > **[!UICONTROL Sposta in]**.
 Se si sposta la storia in una bacheca [!UICONTROL Kanban], viene visualizzata la bacheca [!UICONTROL Move Story to the Kanban].
 Se si sposta il brano in un&#39;iterazione, viene visualizzata la finestra di dialogo [!UICONTROL Sposta brano in un&#39;iterazione].
    ![Finestra di dialogo Sposta storia](assets/agile-backlog-addtoiteration.png)
 
 1. Effettuare una delle seguenti operazioni:
 
-   * **Per i team Scrum:** Nel campo **[!UICONTROL Seleziona iterazione]**, selezionare l&#39;iterazione in cui si desidera spostare le storie.
+   * **Per i team Scrum:** Nel campo **[!UICONTROL Iterazione Select]**, selezionare l&#39;iterazione in cui si desidera spostare le storie.
 
-   * **Per i team Kanban:** Nel campo **[!UICONTROL Seleziona Kanban Board]**, seleziona il team [!UICONTROL Kanban]. I team Kanban possono avere una sola bacheca [!UICONTROL Kanban].
+   * **Per i team Kanban:** Nel campo **[!UICONTROL Bacheca Kanban di Select]**, seleziona la bacheca [!UICONTROL Kanban] del team. I team Kanban possono avere una sola bacheca [!UICONTROL Kanban].
 
 1. Fai clic su **[!UICONTROL Sposta storia]**.
 

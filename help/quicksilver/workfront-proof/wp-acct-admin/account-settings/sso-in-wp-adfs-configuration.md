@@ -55,7 +55,7 @@ Se si è un amministratore del server AD, è possibile installare e configurare 
 1. Per iniziare, fare clic su Configurazione guidata server federativo ADFS 2.0.
 In questo modo sarà possibile configurare ADFS e collegarlo a Internet tramite IIS e AD.
 1. Se si sta configurando un nuovo server AD FS, selezionare **[!UICONTROL Crea nuovo servizio federativo]**.
-1. Selezionare **[!UICONTROL Server federativo autonomo]** (a scopo di test e valutazione).
+1. Select **[!UICONTROL Server federativo autonomo]** (a scopo di test e valutazione).
 
 1. Per ottenere un&#39;elevata disponibilità e il bilanciamento del carico, fare clic su Nuova server farm federativa.
 1. Specificare il nome del servizio federativo.
@@ -108,7 +108,7 @@ Una volta completata la configurazione, è necessario utilizzare la sezione Trus
 
 1. Passa alla cartella **[!UICONTROL Relazioni di trust]** > **[!UICONTROL Trust relying party]**, quindi fai clic su **[!UICONTROL Aggiungi un trust relying party]** per avviare la configurazione guidata.
 
-1. Seleziona l’origine dati.
+1. Select l’origine dati.
 Tutti i metadati per l&#39;account [!DNL ProofHQ] si trovano in un collegamento simile al seguente:
 https://`<yoursubdomain*>`.proofhq.com/saml/module.php/saml/sp/metadata.php/phq
 In questo modo viene configurata la maggior parte dell&#39;attendibilità del componente.

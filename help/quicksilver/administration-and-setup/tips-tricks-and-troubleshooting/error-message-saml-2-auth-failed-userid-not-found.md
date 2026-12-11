@@ -73,7 +73,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 ## Soluzione
 
-1. Durante la modifica di **[!UICONTROL INFORMAZIONI ADFS]**, in **[!UICONTROL Trust relying party]** > Seleziona oggetto >**[!UICONTROL Modifica regole attestazione]**.
+1. Durante la modifica di **[!UICONTROL INFORMAZIONI ADFS]**, in **[!UICONTROL Trust relying party]** > Oggetto Select >**[!UICONTROL Modifica regole attestazione]**.
 
 1. L&#39;**[!UICONTROL attributo LDAP]** (colonna sinistra) deve avere **[!UICONTROL indirizzi di posta elettronica]** (o un identificatore univoco).
 
