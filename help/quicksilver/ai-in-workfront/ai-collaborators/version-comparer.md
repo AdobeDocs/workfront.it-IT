@@ -37,7 +37,7 @@ Per ulteriori informazioni sui collaboratori basati su IA predefiniti, vedere [C
   </tr> 
   <tr> 
    <td>Configurazioni del livello di accesso</td> 
-   <td><p>Per configurare il servizio di confronto versioni è necessario essere un amministratore di sistema o un amministratore di gruppo [!UICONTROL].</p><p>Per utilizzare il servizio di confronto delle versioni non è necessario alcun livello di accesso particolare.</p></td> 
+   <td><p>Per configurare il servizio di confronto versioni è necessario essere un amministratore di sistema o un amministratore di gruppo .</p><p>Per utilizzare il servizio di confronto delle versioni non è necessario alcun livello di accesso particolare.</p></td> 
   </tr> 
   </tbody> 
 </table>
