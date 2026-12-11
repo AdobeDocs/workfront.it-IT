@@ -28,7 +28,7 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
 source-wordcount: '973'
 ht-degree: 2%
@@ -51,9 +51,17 @@ Le gerarchie organizzano i tipi di record e di oggetti in relazioni padre-figlio
 
 Se non esiste già una connessione tra due tipi di record, è possibile crearla durante l&#39;impostazione della gerarchia. Una volta definita, la gerarchia stabilisce un percorso strutturato tra tipi di record correlati all’interno dell’area di lavoro.
 
-Le gerarchie generano breadcrumb per i rispettivi record visualizzati nelle intestazioni. In questo modo, gli utenti sanno dove si trovano nella gerarchia in qualsiasi fase del flusso di lavoro.
+Le gerarchie generano breadcrumb <!--<span class="preview"> and hierarchy maps </span>--> per i rispettivi record visualizzati nelle intestazioni. In questo modo, gli utenti sanno dove si trovano nella gerarchia in qualsiasi fase del flusso di lavoro.
 
 Per informazioni generali sulle gerarchie e sulle breadcrumb, vedere [Panoramica sulle gerarchie e sulle breadcrumb](/help/quicksilver/planning/architecture/hierarchy-and-breadcrumb-overview.md).
+
+<!--
+<div class="preview">
+
+For information about record hierarchies, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+-->
 
 ## Requisiti di accesso
 
@@ -122,7 +130,7 @@ Ogni tipo di oggetto aggiuntivo diventa figlio dei tipi di oggetto precedenti.
 
    ![Nuova casella della gerarchia senza campo selezionato](assets/new-hierarchy-modal-without-connecte-fielf-selected.png)
 
-1. Fare clic su **Seleziona campo connesso** per indicare quale campo connette i due oggetti.
+1. Fare clic su **Campo connesso a Select** per indicare quale campo connette i due oggetti.
 1. (Condizionale) Se sono presenti più campi di connessione, selezionane uno dall’elenco,
 
    Oppure
@@ -138,14 +146,14 @@ Ogni tipo di oggetto aggiuntivo diventa figlio dei tipi di oggetto precedenti.
 1. (Condizionale) Se stai aggiungendo una nuova connessione, effettua le seguenti operazioni:
 
    1. Aggiungi un nome per il campo connesso nella casella **Nome**.
-   1. Selezionare uno dei tipi di connessione seguenti:
+   1. Select dai seguenti tipi di connessione:
 
       * **Molti a molti**
       * **Uno a molti**
       * **Molti a uno**
       * **Uno a uno**
 
-   1. Selezionare uno dei tipi di aspetto dei record riportati di seguito.
+   1. Select uno dei seguenti tipi di aspetto dei record:
 
       * **Nome e immagine**
       * **Nome**
@@ -175,6 +183,14 @@ Ogni tipo di oggetto aggiuntivo diventa figlio dei tipi di oggetto precedenti.
 
    * La gerarchia viene aggiunta alla sezione **Gerarchie** dell&#39;area di lavoro.
    * I record che popolano i campi di connessione visualizzano tutte le connessioni nelle relative breadcrumb quando si passa alla pagina di un record.
+
+   <!--
+   <div class="preview">
+
+   * The hierarchy map is created for the record's Connections page. For information, see [Manage the record page layout](/help/quicksilver/planning/records/manage-the-record-page.md).
+   
+   </div>
+   -->
 
    >[!NOTE]
    >

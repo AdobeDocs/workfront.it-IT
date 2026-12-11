@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '6329'
+source-wordcount: '6351'
 ht-degree: 1%
 ---
 <!--
@@ -185,6 +185,7 @@ Old:
 * Nell’ambiente di produzione, i nuovi campi aggiunti vengono aggiunti e sono visibili da tutte le viste tabella.
 
   <span class="preview">Nell&#39;ambiente di anteprima i campi appena aggiunti vengono aggiunti come campi nascosti in tutte le visualizzazioni tabella che li contengono. I nuovi campi sono visibili nella visualizzazione utilizzata per aggiungerli. </span>
+* Per un elenco completo delle considerazioni sui campi record, vedere [Panoramica dei campi di Workfront Planning](/help/quicksilver/planning/fields/fields-overview.md).
 
 ## Creare i campi collegando i tipi di record
 
@@ -310,6 +311,10 @@ Per informazioni, vedere [Importare campi da Workfront](/help/quicksilver/planni
     -->
 
    >[!IMPORTANT]
+   >
+   >* I nomi dei campi devono essere univoci per tipo di record.
+   >
+   ><!--* <span class="preview">Field names cannot contain brackets, parentheses, colons, braces, or formula expressions.</span>-->
    >
    >* Non è possibile modificare il tipo di campo dopo averlo salvato.
    >
@@ -532,7 +537,7 @@ I tipi di campo numerico acquisiscono informazioni in formato numerico.
    * <span class="preview">**Rendere univoci i valori di questo campo per tutti i record**: attivare questa impostazione se si desidera che i valori dei campi per tutti i record di questo tipo siano univoci. Se, ad esempio, in questo campo viene memorizzato un identificatore numerico univoco, ad esempio Numero di serie, il numero deve essere univoco per ogni record. Se il campo viene importato in uno spazio record secondario di un tipo di record globale, la restrizione del campo viene applicata anche all&#39;area di lavoro secondaria. Tuttavia, i valori sono limitati solo per i record che appartengono allo stesso workspace. Quando si creano o si modificano record, gli eventuali valori duplicati vengono evidenziati con un avviso. L&#39;avviso viene applicato a tutti i record, indipendentemente dalla modalità di creazione o modifica, ovvero manualmente, tramite l&#39;importazione, l&#39;utilizzo di un modulo di richiesta o il server MCP di Workfront. </span>
 
    * **Precisione**: il numero di posizioni decimali che si desidera registrare per il campo. Puoi visualizzare fino a 6 posizioni decimali.
-   * **Consenti numeri negativi**: selezionare questa opzione se si desidera consentire i numeri negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
+   * **Consenti numeri negativi**: Select questa opzione se si desidera consentire i numeri negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
    * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
    >[!NOTE]
@@ -621,7 +626,7 @@ I tipi di campo Valuta acquisiscono le informazioni in un formato numerico prece
    ><span class="preview">Solo i campi di tipo Valuta richiedono autorizzazioni per i dati finanziari. Per informazioni, vedere [Concedere l&#39;accesso ai dati finanziari](/help/quicksilver/administration-and-setup/add-users/configure-and-grant-access/grant-access-financial.md).</span>
 
 
-   * **Consenti numeri negativi**: Select questa opzione per consentire valori di valuta negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
+   * **Consenti numeri negativi**: selezionare questa opzione se si desidera consentire valori di valuta negativi in questo campo. Questa opzione è deselezionata per impostazione predefinita.
    * **Accesso al campo**: indicare le autorizzazioni che si desidera concedere ad altri utenti per questo campo.
 
    >[!NOTE]
@@ -746,7 +751,7 @@ Per ulteriori informazioni, vedere [Panoramica dei campi formula](/help/quicksil
 1. Aggiungi le seguenti informazioni nella scheda **Nuovo campo**:
    * **Nome**: il nome del campo, come verrà visualizzato in una tabella o nella pagina record.
    * **Descrizione**: informazioni aggiuntive sul campo. La descrizione di un campo viene visualizzata quando si passa il puntatore del mouse sulla colonna del campo in una tabella o quando si fa clic sull&#39;icona delle informazioni accanto al nome del campo nella pagina dei dettagli del record.
-   * **Consenti più valori**: Select questa opzione se si desidera consentire agli utenti di aggiungere più utenti in questo campo. Questa opzione è deselezionata per impostazione predefinita.
+   * **Consenti più valori**: selezionare questa opzione se si desidera consentire agli utenti di aggiungere più utenti in questo campo. Questa opzione è deselezionata per impostazione predefinita.
 
    >[!NOTE]
    >

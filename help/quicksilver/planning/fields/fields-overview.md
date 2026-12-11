@@ -23,10 +23,10 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '485'
-ht-degree: 4%
+source-wordcount: '542'
+ht-degree: 3%
 ---
 # Panoramica dei campi di Workfront Planning
 
@@ -53,9 +53,30 @@ In Adobe Workfront Planning è possibile aggiungere nuovi campi che riflettono i
   * [Modificare le impostazioni dei campi](/help/quicksilver/planning/fields/edit-fields.md)
   * [Elimina campi](/help/quicksilver/planning/fields/delete-fields.md)
 
+* I nomi dei campi sono univoci per un tipo di record.
+
+<!--
+<div class="preview">
+
+* Field names have the following restrictions: 
+
+    * They cannot contain brackets, parentheses, colons, braces.
+    * They cannot contain formula expressions. For information, see [Formula fields](/help/quicksilver/planning/fields/formula-fields.md).
+
+</div>
+-->
+
 * I campi associati a un tipo di record sono disponibili per essere associati a tutti i record di quel tipo. <!--will this change and will the fields be available for other record types, too?! Also, the next bullet might need to change too if this one changes -->
 
 * Impossibile aggiungere campi associati a un tipo di record a un altro tipo di record. <!-- this will change when they open the Field library tab when creating a field-->
+
+* I campi aggiunti a un tipo di record globale vengono aggiunti automaticamente a un&#39;area di lavoro secondaria in cui il tipo di record è stato importato in precedenza.
+
+<div class="preview">
+
+* I campi aggiunti all&#39;area di lavoro secondaria di un tipo di record esistono solo nell&#39;area di lavoro secondaria. Non vengono aggiunti all&#39;area di lavoro principale del tipo di record globale.
+
+</div>
 
 * Puoi creare i campi manualmente o automaticamente nei seguenti modi:
 
@@ -101,7 +122,7 @@ In Adobe Workfront Planning è possibile aggiungere nuovi campi che riflettono i
 
 * I campi di Workfront Planning non sono accessibili da Workfront.
 
-* I campi di Workfront sono accessibili da Workfront Planning solo quando si collegano tipi di record a tipi di oggetti di Workfront e si aggiungono campi collegati o di ricerca da oggetti di Workfront. Per informazioni, vedere [Tipi di record di connessione](/help/quicksilver/planning/architecture/connect-record-types.md).
+* I campi degli oggetti Workfront sono accessibili da Workfront Planning solo quando si connettono tipi di record con tipi di oggetti Workfront e si aggiungono campi collegati o di ricerca da oggetti Workfront. Per informazioni, vedere [Tipi di record di connessione](/help/quicksilver/planning/architecture/connect-record-types.md).
 
 * Se disponi delle autorizzazioni di gestione per l’area di lavoro e il tipo di record a cui appartiene il campo, puoi visualizzare e aggiornare le impostazioni per i campi creati da te o da qualsiasi altro utente.
 

@@ -103,7 +103,7 @@ Una volta abilitata questa opzione, gli account utente verranno creati automatic
 
 Quando disponi di account satellite connessi al tuo account hub, puoi amministrarli dal livello dell’account hub.
 
-Single Sign-On è una funzionalità Select e Premium, pertanto è possibile abilitare il Single Sign-On solo sui satelliti inclusi nei piani Select e Premium.
+Il Single Sign-On è una funzionalità di Select e Premium, pertanto può essere abilitato solo sui satelliti che si trovano su piani Select e Premium.
 
 1. Fare clic su **[!UICONTROL Impostazioni]** > **[!UICONTROL Impostazioni account]** (1).
 

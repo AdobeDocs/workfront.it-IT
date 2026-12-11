@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '380'
-ht-degree: 11%
+source-wordcount: '453'
+ht-degree: 9%
 ---
 # Visualizzare i documenti in anteprima
 
@@ -81,6 +81,8 @@ Per visualizzare l&#39;anteprima di un documento:
    * Se il documento non è stato preparato per la revisione, verrà visualizzato in una nuova scheda del browser.
    * Se il documento è stato preparato per la revisione, verrà aperto il visualizzatore di bozze per visualizzarlo.
 
+   Puoi visualizzare in anteprima i file .pdf che non sono stati preparati per la revisione in una nuova scheda del browser. Le impostazioni PDF del browser potrebbero invece scaricare il file.
+
    Nella finestra di anteprima non è possibile visualizzare i seguenti formati di file:
 
    * .mp4
@@ -89,13 +91,15 @@ Per visualizzare l&#39;anteprima di un documento:
    * .png
    * .tiff
    * .normale
-   * .pdf
+     <!--* .pdf - this Hub request asked for this to be removed: 29778450-->
 
 ## Visualizzare in anteprima un documento nell&#39;area Nuovi documenti
 
 Se la tua organizzazione utilizza l’archiviazione cloud Adobe, quando accedi ai documenti in Workfront visualizzerai la nuova area Documenti. Per ulteriori informazioni sull&#39;archiviazione cloud Adobe, consulta [Panoramica sull&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
 
-Impossibile visualizzare in anteprima alcuni formati di file.
+&lt;!—! - Non è possibile visualizzare in anteprima alcuni formati di file. — questa richiesta Hub ha richiesto la rimozione di questo elemento: 29778450 — ha richiesto la sostituzione con l&#39;istruzione seguente—>
+
+Alcuni formati di file non possono essere visualizzati nella finestra di anteprima nella nuova area Documenti. Queste limitazioni sono distinte dall&#39;apertura di un documento in una scheda del browser tramite Anteprima.
 
 +++Espandere per visualizzare i formati di file non supportati per l&#39;anteprima dei documenti.
 

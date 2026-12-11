@@ -37,11 +37,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 1676
+source-wordcount: '1676'
 ht-degree: 0%
-
 ---
-
 # Panoramica sulla pianificazione di un progetto
 
 <!--Audited: 12/2025-->
@@ -104,8 +102,8 @@ Una pianificazione definisce il tempo a disposizione degli utenti per lavorare a
 
 Valuta di definire quanto segue in una pianificazione:
 
-* Vacanze
-* Indisponibilità
+* Festività
+* Permesso o ferie
 * Numero di ore disponibili per il lavoro durante un giorno o una settimana
 
 È importante sapere quando gli utenti sono disponibili a lavorare per comprendere lo stato di avanzamento delle attività sul progetto.
@@ -175,11 +173,11 @@ Quando definisci le attività, considera quanto segue:
 * Assegna ogni attività a un utente o a un team responsabile del completamento.
 * Verificare la disponibilità degli utenti che si stanno assegnando alle attività. Assicurati che siano libere di lavorare e non sovrassegnate in modo che possano completare le attività assegnate. Se gli utenti sono sovrassegnati o hanno indisponibilità nelle loro pianificazioni, considera una delle seguenti opzioni:
 
-   * Riduci le ore pianificate per ogni attività.
-   * Aggiungi altri utenti a un&#39;attività per assicurarti che possa essere completata entro il tempo assegnato.
-   * Riassegna le attività a utenti disponibili senza altri vincoli.\
-     Per ulteriori informazioni sulla pianificazione delle risorse del progetto, vedere l&#39;articolo [Pianificazione risorse: indice articolo](../../../resource-mgmt/resource-planning/resource-planning-overview.md).\
-     Per ulteriori informazioni sulla pianificazione delle risorse per eseguire il lavoro su un progetto, consulta [Panoramica sul Bilanciatore dei carichi di lavoro](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
+  * Riduci le ore pianificate per ogni attività.
+  * Aggiungi altri utenti a un&#39;attività per assicurarti che possa essere completata entro il tempo assegnato.
+  * Riassegna le attività a utenti disponibili senza altri vincoli.\
+    Per ulteriori informazioni sulla pianificazione delle risorse del progetto, vedere l&#39;articolo [Pianificazione risorse: indice articolo](../../../resource-mgmt/resource-planning/resource-planning-overview.md).\
+    Per ulteriori informazioni sulla pianificazione delle risorse per eseguire il lavoro su un progetto, consulta [Panoramica sul Bilanciatore dei carichi di lavoro](../../../resource-mgmt/workload-balancer/overview-workload-balancer.md).
 
 ## Gestire le informazioni aggiuntive necessarie per la pianificazione del progetto {#manage-additional-information-needed-for-planning-the-project}
 
@@ -206,6 +204,6 @@ Considera di porre le seguenti domande:
 
   Per ulteriori informazioni sulle approvazioni, consulta i seguenti articoli:
 
-   * [Creare un processo di approvazione per gli elementi di lavoro](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
-   * [Rivedere e approvare il lavoro](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
-   * [Funzionalità disponibile per le approvazioni dei documenti](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)
+  * [Creare un processo di approvazione per gli elementi di lavoro](../../../administration-and-setup/customize-workfront/configure-approval-milestone-processes/create-approval-processes.md)
+  * [Rivedere e approvare il lavoro](/help/quicksilver/review-and-approve-work/review-and-approve-work.md)
+  * [Funzionalità disponibile per le approvazioni dei documenti](/help/quicksilver/review-and-approve-work/document-reviews-and-approvals/asset-review-and-approval.md)

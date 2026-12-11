@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 7f8e35111021c1bddf42537607f83b39f6f2c28c
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1479'
+source-wordcount: '1587'
 ht-degree: 5%
 ---
 <!--over time, this article should look like this one does: https://eperienceleague.adobe.com/docs/workfront/using/basics/grant-request-object-permissions/sharing-permissions-on-objects-overview.html?lang=en-->
@@ -78,28 +78,15 @@ In Workfront Planning è possibile condividere manualmente i seguenti oggetti:
 
   Per ulteriori informazioni, vedere [Condividi record](/help/quicksilver/planning/access/share-records.md).
 
-<!--
-* Fields
+* Campi
 
-    * In the Production environment, field permissions are inherited from record types. 
+  * Puoi condividere i campi all’interno della tua organizzazione con utenti, gruppi, team, aziende e mansioni.
+  * L’accesso a un campo proviene dalla combinazione delle seguenti impostazioni:
 
-    * Field permissions grant access to field values, and not to field settings. 
-    * You must have both permissions to a record and to a field to see the values of that field for a record. 
+    * **Autorizzazioni ereditate**: per impostazione predefinita, un campo eredita lo stesso accesso di un utente sul tipo di record. È possibile disattivare le autorizzazioni ereditate e concedere agli utenti un accesso al campo inferiore a quello di cui dispongono per il tipo di record.
+    * **Tutti gli utenti con accesso al tipo di record possono visualizzare** o **Solo gli utenti invitati possono accedere alla selezione**. Puoi consentire a tutti coloro che dispongono delle autorizzazioni per l’area di lavoro di visualizzare il campo o concedere le autorizzazioni solo a singole entità.
 
-    <div class="preview">
-
-    * In the Preview environment, consider the following: 
-
-        * You can share fields inside your organization, with users, groups, teams, companies, and job roles. 
-        * Access to a field comes from combining the following settings:
-
-            * **Inherited permissions**: By default, a field inherits the same access someone has on the record type. You can turn off Inherited permissions and give users a lower access to the field than they have for the record type. 
-            * The **Everyone with access to the record type can view** or **Only invited people can access** selection. You can either allow everyone with permissions to the workspace to view the field or give permissions only to individual entities. 
-    
-    For more information, see [Share fields](/help/quicksilver/planning/access/share-fields.md). 
-
-    </div>
--->
+  Per ulteriori informazioni, vedere [Condividi campi](/help/quicksilver/planning/access/share-fields.md).
 
 * Viste
 
@@ -204,9 +191,10 @@ Tuttavia, non è possibile effettuare le seguenti operazioni:
 
 * Concedere autorizzazioni più elevate per il tipo di record rispetto a quelle disponibili per gli utenti nell&#39;area di lavoro.
 * Concedere ai responsabili dell&#39;area di lavoro autorizzazioni inferiori per un tipo di record.
-* Rimuovere le autorizzazioni di visualizzazione al tipo di record o all&#39;area di lavoro rimuovendo gli utenti dalle autorizzazioni del tipo di record.
+* Rimuovere le autorizzazioni di visualizzazione al tipo di record o all&#39;area di lavoro rimuovendo gli utenti dalle autorizzazioni del tipo di record.\
+  <!--* <span class="preview">In the Preview environment, you can give specific users permissions to a record type, regardless of their permission to the workspace. They would be able to access the record type directly from a link or through the API.</span>-->
 
-Esistono i seguenti scenari:
+Sono presenti i seguenti scenari: <!--will this table change with manual permissions to "only invited users"??-->
 
 | Autorizzazioni Workspace | Autorizzazioni ereditate automaticamente per un tipo di record | Autorizzazioni possibili per il tipo di record quando le autorizzazioni ereditate sono disattivate (concesse manualmente) |
 |--------|--------|-------------|
@@ -216,7 +204,7 @@ Esistono i seguenti scenari:
 
 >[!NOTE]
 >
->Quando si rimuovono le autorizzazioni da un tipo di record, gli utenti conservano comunque le autorizzazioni di visualizzazione per l&#39;area di lavoro e per tutti i tipi di record, a meno che non si rimuovano le relative autorizzazioni dall&#39;area di lavoro.
+>*Quando si rimuovono le autorizzazioni da un tipo di record, gli utenti conservano comunque le autorizzazioni di visualizzazione per l&#39;area di lavoro e per tutti i tipi di record, a meno che non si rimuovano le relative autorizzazioni dall&#39;area di lavoro.
 
 ### Autorizzazioni per i record
 

@@ -28,11 +28,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 55a9d9feae8cc1128e3427a8874414ba734dd467
 workflow-type: tm+mt
-source-wordcount: 913
+source-wordcount: '913'
 ht-degree: 8%
-
 ---
-
 # Rivedere grafici per comprendere le tendenze di avanzamento degli obiettivi in Obiettivi di Adobe Workfront
 
 <!--Audited for P&P only: 4/2025-->
@@ -195,7 +193,7 @@ Verrà aperta l&#39;area Obiettivi Workfront.
    * Filtri applicati all&#39;area Grafici.
    * Obiettivi con stato Attivo e Bozza.
 
-1. (Facoltativo) Seleziona il tipo di informazioni da visualizzare aggiornando i filtri nell’angolo superiore destro della sezione Grafici.
+1. (Facoltativo) Select il tipo di informazioni che desideri visualizzare aggiornando i filtri nell’angolo superiore destro della sezione Grafici.
 
    Per ulteriori informazioni sul filtro degli obiettivi, vedere [Filtrare le informazioni negli Obiettivi di Adobe Workfront](../../workfront-goals/goal-management/filter-information-wf-goals.md).
 

@@ -82,7 +82,7 @@ Sul server ADFS verificare che sia presente una richiesta per l&#39;ID nome:
 1. In Windows, fare clic su **[!UICONTROL Avvia]** > **[!UICONTROL Amministrazione]** > **[!UICONTROL Gestione ADFS 2.0]**.\
    Viene visualizzata la finestra di dialogo Gestione ADFS 2.0.
 
-1. Selezionare **[!UICONTROL Relazione di trust]** > **[!UICONTROL Trust tra relatori]** nel riquadro di sinistra.
+1. Select **[!UICONTROL Relazione di trust]** > **[!UICONTROL Trust tra relatori]** nel riquadro a sinistra.
 
 1. Fare clic con il pulsante destro del mouse sull&#39;attendibilità del componente correlata ad Adobe Workfront e selezionare **[!UICONTROL Modifica regole attestazione]**.
 1. Verificare che l&#39;attestazione contenga un **[!UICONTROL Tipo di attestazione in uscita]** di **[!UICONTROL ID nome]**.

@@ -38,11 +38,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: 1e6380b0422efdd98449ab1e74cadb4f330917f1
 workflow-type: tm+mt
-source-wordcount: 3361
+source-wordcount: '3507'
 ht-degree: 1%
-
 ---
-
 # Creare assegnazioni avanzate
 
 <!-- Audited: 11/2025-->
@@ -160,7 +158,7 @@ Questo layout di Assegnazioni avanzate si applica solo alle attività. Per i pro
    >
    >Se una colonna di dati che desideri visualizzare non è visualizzata, puoi aggiungerla. Vedere [Aggiungi e rimuovi colonne nell&#39;elenco Assegnazioni avanzate](#add-and-remove-columns-on-the-advanced-assignments-list), di seguito.
 
-1. (Facoltativo) Seleziona **Ore**, **FTE** o **Percentuale** per visualizzare le allocazioni.
+1. (Facoltativo) Select **Ore**, **FTE** o **Percentuale** per la visualizzazione delle allocazioni.
 
    Puoi vedere quanto un utente viene assegnato nelle ore pianificate, come percentuale della sua capacità, o in FTE (equivalente a tempo pieno, scala 0-1). L&#39;impostazione predefinita è Ore.
 
@@ -247,7 +245,7 @@ Questo layout di Assegnazioni avanzate si applica solo alle attività. Per i pro
 
    * (Facoltativo) **Tariffa di fatturazione**: la tariffa di fatturazione può provenire da altre aree del sistema, ad esempio schede di tariffa. Per ulteriori informazioni, vedere [Panoramica sulla gerarchia dei ricavi e dei costi](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md). È possibile sostituire manualmente la tariffa di fatturazione per questa assegnazione specifica in questo campo e sostituirà tutte le altre tariffe per l&#39;utente nei calcoli dei ricavi.
    * (Facoltativo) **Tariffa di costo**: la tariffa di costo può provenire da altre aree del sistema. Per ulteriori informazioni, vedere [Panoramica sulla gerarchia dei ricavi e dei costi](/help/quicksilver/manage-work/projects/project-finances/overview-revenue-cost-hierarchy.md). È possibile sostituire manualmente la tariffa per questa specifica assegnazione in questo campo e sostituirà tutte le altre tariffe per l&#39;utente nei calcoli dei costi.
-   * **Fatturabile**: selezionare questa opzione per includere l&#39;assegnazione nei calcoli finanziari. Deselezionare questa opzione per escludere l&#39;assegnazione dai calcoli finanziari.
+   * **Fatturabile**: Select questa opzione per includere l&#39;assegnazione nei calcoli finanziari. Deselezionare questa opzione per escludere l&#39;assegnazione dai calcoli finanziari.
 
      Questo campo è attivato per impostazione predefinita per tutte le assegnazioni quando l&#39;attività ha un tipo di ricavo.
 
@@ -263,7 +261,7 @@ I campi devono esistere prima di poterli aggiungere all&#39;elenco.
 
    ![Gestione colonna assegnazioni avanzate](assets/aa-column-manager.png)
 
-1. Seleziona la scheda **Proprietà** o **KPI** per scegliere il tipo di campo da aggiungere.
+1. Select la scheda **Proprietà** o la scheda **Indicatori prestazioni chiave** per scegliere il tipo di campo da aggiungere.
 
    Proprietà come ubicazione o centro di costo forniscono informazioni contestuali. KPI basati sulla tempistica, ad esempio i ricavi o i valori di suddivisione dei costi tra periodi di tempo.
 
@@ -294,16 +292,16 @@ La ricerca avanzata consente di individuare l&#39;utente o la mansione corretta 
 1. Per aprire la finestra di ricerca avanzata, effettuare una delle seguenti operazioni:
 
    * Fai clic su **Ricerca avanzata** in alto a destra nella finestra Assegnazioni avanzate.
-   * Selezionare una riga di assegnazione e fare clic su **Ricerca avanzata** nella barra delle azioni nella parte inferiore della finestra Assegnazioni avanzate. Verrà aperta la ricerca avanzata con i filtri applicati automaticamente per l&#39;assegnazione specifica.
+   * Select una riga di assegnazione e fare clic su **Ricerca avanzata** nella barra delle azioni nella parte inferiore della finestra Assegnazioni avanzate. Verrà aperta la ricerca avanzata con i filtri applicati automaticamente per l&#39;assegnazione specifica.
 
-1. Selezionare la scheda Utenti o Ruoli nella finestra di ricerca avanzata.
+1. Select la scheda Utenti o Ruoli nella finestra di ricerca avanzata.
 1. Applica i filtri come necessario:
 
    1. Fai clic su **Filtro** sopra l&#39;elenco.
    1. Nella casella Filtro fare clic su **Aggiungi condizione**.
    1. Seleziona un campo in base al quale filtrare.
-   1. Seleziona un modificatore di filtro, ad esempio &quot;Ha uno di&quot;, &quot;Non ha nessuno di&quot;, &quot;È prima&quot; o &quot;È dopo&quot;. Le opzioni del modificatore variano a seconda del tipo di campo in base al quale si sta filtrando.
-   1. Seleziona il valore o i valori del campo. A seconda del tipo di campo in base al quale si sta filtrando, è possibile che venga richiesto di selezionare l&#39;elemento da un elenco, cercarlo o utilizzare un calendario per selezionare un intervallo di date.
+   1. Select è un modificatore di filtro, ad esempio &quot;Ha uno di&quot;, &quot;Non ha nessuno di&quot;, &quot;È prima&quot; o &quot;È dopo&quot;. Le opzioni del modificatore variano a seconda del tipo di campo in base al quale si sta filtrando.
+   1. Select il valore o i valori del campo. A seconda del tipo di campo in base al quale si sta filtrando, è possibile che venga richiesto di selezionare l&#39;elemento da un elenco, cercarlo o utilizzare un calendario per selezionare un intervallo di date.
 
    Il filtro viene applicato automaticamente all’elenco. Per ulteriori informazioni sui filtri, vedere [Utilizzare elenchi avanzati](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
@@ -312,7 +310,7 @@ La ricerca avanzata consente di individuare l&#39;utente o la mansione corretta 
    Quando si cerca un utente che corrisponde a un’assegnazione di un ruolo, vengono visualizzate solo le corrispondenze complete (ruolo e tutti gli attributi).
 
 1. Fare clic su **+** per aggiungere colonne alla tabella. Per ulteriori informazioni, vedere [Aggiungere e rimuovere colonne nell&#39;elenco Assegnazioni avanzate](#add-and-remove-columns-on-the-advanced-assignments-list).
-1. Seleziona uno o più utenti o ruoli e fai clic su **Aggiungi utenti** o **Aggiungi ruoli** nella barra delle azioni nella parte inferiore della finestra.
+1. Select ha uno o più utenti o mansioni, quindi fai clic su **Aggiungi utenti** o **Aggiungi ruoli** nella barra delle azioni nella parte inferiore della finestra.
 
    Le assegnazioni vengono aggiunte alla finestra Assegnazioni avanzate.
 
@@ -334,7 +332,7 @@ Si noti che non si tratta di un elenco completo e che il campo modificato non vi
 
 È possibile visualizzare i dati di assegnazione solo in base alle date per un singolo utente o ruolo.
 
-1. Selezionare la riga della tabella per un utente o un ruolo e fare clic su **Visualizza per date** nella barra delle azioni nella parte inferiore della finestra Assegnazioni avanzate.
+1. Select la riga della tabella per un utente o un ruolo e fare clic su **Visualizza per date** nella barra delle azioni nella parte inferiore della finestra Assegnazioni avanzate.
 
    Viene visualizzata la finestra **Visualizza per date**. Dati di sola lettura.
 
@@ -405,7 +403,7 @@ Questo layout di Assegnazioni avanzate si applica sia alle attività che ai prob
      >   * Non è possibile modificare manualmente le allocazioni di assegnazione in caso di problemi.
      >   * Non è possibile modificare manualmente le allocazioni per i team assegnati alle attività.
 
-   * **Ruolo dell&#39;assegnatario:** Selezionare il ruolo che l&#39;utente deve utilizzare per l&#39;esecuzione di questa assegnazione.  Il Ruolo principale dell’utente viene visualizzato per impostazione predefinita. Fai clic nella casella **Ruolo dell&#39;assegnatario** per selezionare un altro ruolo. Quando prima assegni l’attività o il problema a un ruolo e poi aggiungi un utente che può svolgere quel ruolo come seconda assegnazione, l’elenco degli utenti suggeriti viene filtrato per gli utenti che possono adempiere ai ruoli già assegnati all’attività e al problema.
+   * **Ruolo dell&#39;assegnatario:** Select il ruolo che l&#39;utente deve utilizzare per eseguire questa assegnazione.  Il Ruolo principale dell’utente viene visualizzato per impostazione predefinita. Fai clic nella casella **Ruolo dell&#39;assegnatario** per selezionare un altro ruolo. Quando prima assegni l’attività o il problema a un ruolo e poi aggiungi un utente che può svolgere quel ruolo come seconda assegnazione, l’elenco degli utenti suggeriti viene filtrato per gli utenti che possono adempiere ai ruoli già assegnati all’attività e al problema.
 
      ![Ruolo dell&#39;assegnatario](assets/advanced-assignments-select-role.png)
 

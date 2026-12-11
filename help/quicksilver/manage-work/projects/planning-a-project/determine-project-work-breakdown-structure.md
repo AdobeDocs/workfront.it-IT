@@ -34,11 +34,9 @@ topic_v2:
     internal-label: Administration
 source-git-commit: e458b7274f0f80c8be395bdc8ad91eaf6cfd0876
 workflow-type: tm+mt
-source-wordcount: 1755
+source-wordcount: '1755'
 ht-degree: 1%
-
 ---
-
 # Determinare la struttura dettaglio lavoro in un progetto
 
 La definizione di una WBS (Work Breakdown Structure) per un progetto è un insieme di attività che alla fine delinea il piano del progetto. Il WBS divide il risultato del progetto in elementi di lavoro gestibili, che possono essere utilizzati per definire le attività cardine e organizzare le assegnazioni di lavoro.
@@ -167,8 +165,8 @@ Una volta completato il WBS, è possibile visualizzarlo in un elenco di attivit�
 È possibile visualizzare l&#39;elenco delle attività a livello di progetto.
 
 1. Passare al progetto per il quale si desidera visualizzare la struttura funzionale.
-1. Selezionare la scheda **Attività**.
-1. (Facoltativo) Seleziona **Niente** nel menu a discesa **Raggruppamento**.
+1. Select la scheda **Attività**.
+1. (Facoltativo) Select **Nothing** nel menu a discesa **Grouping**.
 
    Nella struttura Work Breakdown Structure (Suddivisione lavoro) non viene visualizzato il rientro delle attività nel WBS.
 
