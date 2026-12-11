@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: e294106ce40569ba99d04596b0141215d1683bd0
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1791'
+source-wordcount: '1792'
 ht-degree: 2%
 ---
 
@@ -342,7 +342,7 @@ Si verificano le seguenti situazioni:
 
 
 1. Per visualizzare tutti i campi, espandi il menu a discesa della visualizzazione della pagina, quindi seleziona **Tutti i campi**.
-1. (Facoltativo) Fai clic su **Nuovi dettagli** per aggiungere una nuova pagina e personalizzarla, quindi effettua le seguenti operazioni:
+1. (Facoltativo) Fai clic su **Nuovi dettagli** per aggiungere una nuova pagina di dettagli e personalizzarla, quindi effettua le seguenti operazioni:
 
    1. Nella casella **Crea visualizzazione**, aggiungi un nome per la nuova visualizzazione della pagina dei dettagli, quindi fai clic su **Crea**.
    1. Passa il puntatore del mouse sui campi nella visualizzazione e fai clic sull&#39;icona **Nascondi campo** ![Nascondi icona campo](assets/hide-field-in-details-page-icon.png) a sinistra dei campi, per nascondere il campo.
@@ -440,9 +440,8 @@ To view connected records in the record hierarchy map:
 
 1. (Optional) Save or share the exported file.
 
--->
-
 </div>
+-->
 
 <!--
 

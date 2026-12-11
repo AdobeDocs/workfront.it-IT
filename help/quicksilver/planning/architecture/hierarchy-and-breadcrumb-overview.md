@@ -23,9 +23,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
 workflow-type: tm+mt
-source-wordcount: '1108'
+source-wordcount: '1130'
 ht-degree: 0%
 ---
 # Panoramica della gerarchia e delle breadcrumb
@@ -55,6 +55,7 @@ Di seguito sono riportati i vantaggi dell’utilizzo delle gerarchie nelle aree 
 
 * Puoi creare fino a 5 gerarchie per un’area di lavoro.
 * In una gerarchia è possibile connettere fino a 4 tipi di record e di oggetti.
+* Le connessioni tra tipi di record vengono ulteriormente trasferite alle connessioni tra i record di tali tipi. È possibile visualizzare le connessioni record nelle relative breadcrumb <!--<span class="preview">or the hierarchy map tab</span>-->.
 * In una gerarchia di workspace è possibile connettere solo i seguenti tipi di oggetto:
   * Tipi di record che appartengono all&#39;area di lavoro in cui si stanno creando le gerarchie.
   * Progetti Workfront. I progetti Workfront non possono essere aggiunti come elementi padre di altri tipi di record. Sono sempre l&#39;ultimo tipo di oggetto in una gerarchia.
@@ -106,6 +107,15 @@ Quando si creano gerarchie tra tipi di record, vengono generate breadcrumb per i
 Ad esempio, se crei una gerarchia e colleghi Campagne con Tattiche, quindi con Attività, quando passi a un record di qualsiasi tipo connesso nella gerarchia, puoi visualizzare la posizione nella gerarchia in cui si trova il record. Se il record viene visualizzato in più aree di lavoro, è possibile visualizzare i percorsi in ogni area di lavoro a partire dal nome dell’area di lavoro nella breadcrumb.
 
 ![Breadcrumb](assets/breadcrumbs-on-activities-planning-only.png)
+
+<!--
+<div class="preview">
+
+In addition, you can view connections between records in the hierarchy map on the Connections tab of a record. For information, see [Manage the record page](/help/quicksilver/planning/records/manage-the-record-page.md). 
+
+</div>
+
+-->
 
 Considera i seguenti aspetti:
 
