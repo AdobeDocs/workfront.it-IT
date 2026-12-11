@@ -30,9 +30,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '3769'
+source-wordcount: '3784'
 ht-degree: 1%
 ---
 # Creare record
@@ -605,7 +605,7 @@ Per informazioni, vedere [Creare record importando informazioni da un file CSV o
 
 È inoltre possibile utilizzare la funzionalità **Allega file** di Workfront CX Enterprise Coworker per caricare un numero elevato di record alla volta. È possibile importare 10.000 o più record utilizzando questo metodo.
 
-CX Enterprise Coworker non è attualmente disponibile per le organizzazioni del settore sanitario, finanziario o di altri settori con dati sensibili. L’Assistente AI è disponibile per queste organizzazioni.
+CX Enterprise Coworker non è attualmente disponibile per le organizzazioni del settore sanitario, finanziario o di altri settori con dati sensibili. L’Assistente AI è disponibile per queste organizzazioni, se ne hanno attivato le funzionalità prima del lancio di CX Coworker, a settembre 2026.
 
 Per informazioni, vedere [Utilizzare CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/use-coworker-in-workfront.md).
 

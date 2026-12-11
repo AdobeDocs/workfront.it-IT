@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1464'
+source-wordcount: '1494'
 ht-degree: 3%
 ---
 # Panoramica sulla sezione Aggiornamenti
@@ -166,7 +166,9 @@ La sezione Aggiornamenti visualizza le informazioni nelle seguenti schede:
 
   >[!NOTE]
   >
-  >Per utilizzare la scheda **Riepiloga commenti**, è necessario firmare il contratto di AI Assistant o abilitare le preferenze di Collaboratore e MCP nella propria area di configurazione. La tua organizzazione potrebbe disporre dell’Assistente AI o di CX Enterprise Coworker per Workfront.
+  >Per utilizzare la scheda **Riepiloga commenti**, è necessario disporre di un contratto per l&#39;Assistente AI firmato o abilitare le preferenze di Collaboratore e MCP nella propria area di configurazione. La tua organizzazione potrebbe disporre dell’Assistente AI o di CX Enterprise Coworker per Workfront.
+  >
+  >A partire da settembre 2026, IA Assistant passerà a CX Enterprise Coworker, un’interfaccia di conversazione per il lavoro svolto. L’Assistente IA non sarà disponibile dopo il 15 aprile 2027.
   >
   >Per informazioni, vedere [Assistente AI in Workfront](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md) e [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-in-workfront.md).
 

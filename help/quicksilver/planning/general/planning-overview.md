@@ -38,10 +38,10 @@ topic_v2:
     internal-label: Reporting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: c7c74fdba29c4c6d28d12447459c5903a34c7856
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '1300'
-ht-degree: 64%
+source-wordcount: '1347'
+ht-degree: 62%
 ---
 # Introduzione alla Pianificazione di Adobe Workfront
 
@@ -195,7 +195,8 @@ Per individuare la Pianificazione di Workfront:
 
 * [Introduzione all’integrazione della Pianificazione di Adobe Workfront e Adobe GenStudio for Performance Marketing](/help/quicksilver/planning/planning-and-genstudio-integration/get-started-with-workfront-planning-and-genstudio-integration.md): puoi gestire i record da GenStudio for Performance Marketing nell’area di lavoro di GenStudio nella Pianificazione di Workfront. È necessario acquistare una licenza GenStudio for Performance Marketing.
 
-* [Panoramica dei dashboard di Canvas](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md): è possibile visualizzare le informazioni di Workfront Planning in un report in Workfront utilizzando il dashboard di Workfront Canvas. Per poter accedere al dashboard Canvas, è necessario acquistare una licenza Workfront Workflow.
+* [Panoramica dei dashboard di Canvas](/help/quicksilver/reports-and-dashboards/canvas-dashboards/canvas-dashboards-overview.md) (Beta): è possibile visualizzare le informazioni di Workfront Planning in un report in Workfront utilizzando Workfront Canvas Dashboard. Per poter accedere al dashboard Canvas, è necessario acquistare una licenza Workfront Workflow.
+* [Spazio ideazione per Workfront Planning](/help/quicksilver/planning/ideation/get-started-with-planning-ideation.md) (Beta): funzionalità di ideazione strategica basata sull&#39;intelligenza artificiale di Adobe incorporata direttamente in Workfront Planning. Offre ai team di marketing un punto di partenza strutturato e informato sui dati per la strategia delle campagne, sostituendo la ricerca manuale e le ipotesi con descrizioni generate dall’intelligenza artificiale basate sulla reale cronologia delle prestazioni di un’organizzazione.
 
 
 <!--

@@ -21,14 +21,25 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 189336e0527f37073aecb00b07df5708974a7d46
 workflow-type: tm+mt
-source-wordcount: '357'
-ht-degree: 13%
+source-wordcount: '484'
+ht-degree: 9%
 ---
 # Riepilogare i progetti con l’Assistente AI
 
 L&#39;Assistente AI di Workfront è in grado di riepilogare i progetti, consentendo di comprendere rapidamente le informazioni sul progetto, quali lo scopo e lo stato del progetto, fornisce esempi di attività completate e ancora in sospeso e fornisce alcuni dettagli e note aggiuntivi.
+
+>[!IMPORTANT]
+>
+>A partire da settembre 2026, IA Assistant passerà a CX Enterprise Coworker, un’interfaccia di conversazione per il lavoro svolto.
+>Attualmente coworking non è disponibile per le organizzazioni del settore sanitario, finanziario o di altri settori con dati sensibili.
+>
+>L’Assistente IA è disponibile per queste organizzazioni, se hanno accettato il contratto di intelligenza artificiale prima del lancio di CX Enterprise Coworker.
+>
+>L’Assistente IA non sarà disponibile dopo il 15 aprile 2027.
+>Per informazioni su Coworker, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
+
 
 È possibile utilizzare il pulsante Riepilogo progetto per generare un riepilogo oppure immettere una richiesta in Assistente IA.
 
@@ -68,13 +79,14 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 
 ## Prerequisiti
 
+Le seguenti impostazioni devono essere state abilitate prima del lancio di CX Coworker nel settembre 2026. Le impostazioni seguenti non sono più disponibili. Se desideri abilitarli per la tua organizzazione, contatta il rappresentante del tuo account Workfront:
+
 * L’amministratore di Workfront deve aver abilitato l’Assistente AI per la tua organizzazione.
 
   Per ulteriori informazioni, vedere [Prerequisiti per l&#39;Assistente IA](/help/quicksilver/ai-in-workfront/ai-assistant/ai-assistant-overview.md#prerequisites-to-ai-assistant) nell&#39;articolo Panoramica dell&#39;Assistente IA.
 * L&#39;amministratore di Workfront deve aver abilitato l&#39;Assistente AI per il proprio livello di accesso.
 
   Per ulteriori informazioni, consulta [Abilitare o disabilitare l’Assistente IA](/help/quicksilver/ai-in-workfront/ai-assistant/enable-or-disable-assistant.md).
-
 
 
 ## Pulsante Riepiloga con riepilogo progetto
