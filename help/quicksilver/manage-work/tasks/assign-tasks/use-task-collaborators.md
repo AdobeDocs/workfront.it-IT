@@ -16,7 +16,7 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '1249'
 ht-degree: 2%
@@ -27,7 +27,7 @@ ht-degree: 2%
 
 Gli agenti di lavoro sono collaboratori AI che possono essere assegnati direttamente ad attività, problemi e richieste di Workfront. Come altri collaboratori AI, gli agenti di lavoro sono configurati nell’area Configura e assegnati agli elementi di lavoro proprio come un utente.
 
-È possibile utilizzare un Adobe Native Work Agent pronto all&#39;uso, ad esempio CX Enterprise Coworker Collaborator o un AI Collaborator predefinito come Intake Coordinator (per ulteriori informazioni, vedere [Configurare i collaboratori AI predefiniti](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)), oppure un Work Agent connesso a una piattaforma esterna. Le funzionalità disponibili e i requisiti di configurazione dipendono dall’origine dell’agente.
+È possibile utilizzare un Adobe Native Work Agent pronto all&#39;uso, ad esempio CX Enterprise Coworker Collaborator o un Collaboratore AI predefinito come Request Reviewer (per ulteriori informazioni, vedere [Configurare i collaboratori AI predefiniti](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)), oppure un Work Agent connesso a una piattaforma esterna. Le funzionalità disponibili e i requisiti di configurazione dipendono dall’origine dell’agente.
 
 <!-- BECKY CHECK ME: Why this changed: we added the Adobe Native origin to the usage article and need product confirmation on the final naming and on any @mention or follow-up reply trigger behavior that differs from the current external-agent guidance. -->
 
@@ -49,7 +49,7 @@ Per informazioni e istruzioni sulla creazione di un agente di lavoro in Workfron
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] pacchetto</td> 
-   <td><p>Seleziona, Prime o Ultimate</p></td> 
+   <td><p>Select, Prime o Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] licenza</td> 
