@@ -16,7 +16,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '153'
 ht-degree: 2%
@@ -27,7 +27,7 @@ I collaboratori IA sono agenti di IA che puoi assegnare alle attività nello ste
 
 I tipi di collaboratori IA disponibili includono Revisore IA, Agenti di lavoro e Coordinatori progetto.
 
-Per gli agenti di lavoro, è possibile collegare un agente da una piattaforma esterna supportata, da un collaboratore AI predefinito, ad esempio il coordinatore dell’acquisizione, oppure, se nell’organizzazione è abilitato Adobe CX Coworker, dal collaboratore CX Enterprise Coworker. L’opzione Adobe Native non richiede credenziali di piattaforma esterna. Per un elenco delle opzioni, vedere [Configurare i collaboratori di IA predefiniti](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
+Per gli agenti di lavoro, puoi collegare un agente da una piattaforma esterna supportata, da un collaboratore AI predefinito, come ad esempio Request Reviewer (Richiedi revisore), oppure, se nell’organizzazione è abilitato Adobe CX Coworker, dal collaboratore CX Enterprise Coworker. L’opzione Adobe Native non richiede credenziali di piattaforma esterna. Per un elenco delle opzioni, vedere [Configurare i collaboratori di IA predefiniti](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
 ## Collaboratori di IA al lavoro
 

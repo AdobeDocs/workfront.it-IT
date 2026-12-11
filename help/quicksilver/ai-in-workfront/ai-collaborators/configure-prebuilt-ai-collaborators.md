@@ -2,20 +2,16 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Configurare i collaboratori IA predefiniti
-description: In qualità di amministratore di Adobe Workfront, puoi configurare i collaboratori basati su IA predefiniti di Adobe, come ad esempio il coordinatore dell’acquisizione, come agenti di lavoro che gli utenti possono assegnare ad attività e problemi.
+description: In qualità di amministratore di Adobe Workfront, puoi configurare i collaboratori basati su IA pregenerati da Adobe, come ad esempio il Request Reviewer (Richiedi revisore), come agenti di lavoro che gli utenti possono assegnare ad attività e problemi.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
 workflow-type: tm+mt
-source-wordcount: '721'
+source-wordcount: '746'
 ht-degree: 4%
 ---
 # Configurare i collaboratori IA predefiniti
-
-<!--
-becky check me: Added the Preview notice because this article now has highlighted content for the new Add Collaborator page. Remove the notice and the highlighting when the feature is GA.
--->
 
 <div class="preview">Le informazioni evidenziate in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti.</div>
 
@@ -74,7 +70,7 @@ Per i passaggi completi, vedere [Configurare un agente di lavoro nell&#39;ambien
 
 <div class="preview">
 
-È possibile attivare un collaboratore AI predefinito dalla pagina **Aggiungi collaboratore**. In **Adobe Native Collaborators**, fare clic sul collaboratore che si desidera configurare, ad esempio **Intake coordinator** o **CX Coworker**. Alcuni collaboratori predefiniti sono elencati in **Pronti per l&#39;uso**, in cui è possibile attivarli tramite un interruttore.
+È possibile attivare un collaboratore AI predefinito dalla pagina **Aggiungi collaboratore**. In **Adobe Native Collaborators**, fare clic sul collaboratore che si desidera configurare, ad esempio **Richiedi revisore** o **CX Coworker**. Alcuni collaboratori predefiniti sono elencati in **Pronti per l&#39;uso**, in cui è possibile attivarli tramite un interruttore.
 
 Per i passaggi per le aree Dettagli e Attivatori, vedere [Configurare un collaboratore nell&#39;ambiente di anteprima](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -90,13 +86,15 @@ Agente CX Enterprise Coworker basato su Adobe Agent Orchestrator.
 
 Per ulteriori informazioni, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
-### Coordinatore acquisizione {#intake-coordinator}
+### Richiedi revisore {#request-reviewer}
 
-Il coordinatore dell’acquisizione controlla i dettagli, i moduli personalizzati e gli allegati delle richieste di informazioni mancanti, non chiare o incoerenti. Pubblica feedback o apporta modifiche con l’approvazione dell’utente.
+Il Revisore richieste controlla i dettagli, i moduli personalizzati e gli allegati delle richieste per informazioni mancanti, non chiare o incoerenti. Pubblica feedback o apporta modifiche con l’approvazione dell’utente.
+
+Per ulteriori informazioni, vedere [Richiedi revisore](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
 
 >[!NOTE]
 >
->È possibile assegnare il coordinatore di assunzione a una regola di instradamento quando la regola viene creata, ma non è possibile assegnarlo in un secondo momento.
+>È possibile assegnare il revisore richieste a una regola di instradamento al momento della creazione della regola, ma non in seguito.
 
 <!--
 becky check me: Added the next section for the Ready to use collaborators, which are in Preview. Please check:
@@ -119,11 +117,15 @@ Il Generatore riepilogo contesto riepiloga una campagna e pubblica il riepilogo 
 
 Requisiti: un progetto Workfront e un progetto Workfront Planning devono essere collegati a un record Planning. Per poter essere eseguito, è necessario attivare il Generatore riepilogo contesto.
 
+Per ulteriori informazioni, vedere [Generatore riepilogo contesto](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md).
+
 ### Specialista di produzione {#production-specialist}
 
-Lo specialista della produzione produce immagini di tutte le dimensioni, evitando di ridimensionarle manualmente. Crea versioni ridimensionate nelle dimensioni degli elenchi di attività e richiede conferma prima di caricarle.
+Lo specialista della produzione produce immagini di tutte le dimensioni, evitando di ridimensionarle manualmente. Vengono create versioni ridimensionate nelle dimensioni degli elenchi di attività.
 
 Requisito: gli utenti devono assegnare lo specialista di produzione a un’attività o a un problema.
+
+Per ulteriori informazioni, vedere [Specialista produzione](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md).
 
 ### Confronto versioni {#version-comparer}
 
@@ -131,11 +133,15 @@ Il servizio di confronto delle versioni confronta due versioni di un documento i
 
 Requisito: il documento deve avere più di una versione.
 
+Per ulteriori informazioni, vedere [Confronto versioni](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md).
+
 ### Gestione metadati {#metadata-manager}
 
 La funzione di gestione dei metadati aiuta i team di marketing a trovare, assegnare tag ed etichettare i documenti mentre il lavoro è in corso, anziché in una fase successiva. Suggerisce metadati di immagini ricercabili e richiede prima di applicarli.
 
 Requisito: quando carichi un documento, è disponibile Gestione metadati. Gli utenti devono attivarla dalla barra degli strumenti.
+
+Per ulteriori informazioni, vedere [Gestione metadati](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md).
 
 </div>
 

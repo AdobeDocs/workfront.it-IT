@@ -5,7 +5,7 @@ author: Courtney
 draft: Probably
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
 source-wordcount: '2796'
 ht-degree: 8%
@@ -238,9 +238,9 @@ I miglioramenti in questa pagina sono disponibili nell’ambiente di anteprima. 
         </tr>
         <tr>
             <td>
-                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configurare il coordinatore acquisizione Collaboratore IA predefinito</a></p>
+                <p><a href="/help/quicksilver/product-announcements/product-releases/27-q1-release-activity/27-q1-ai.md">Configurare Request Reviewer precompilato AI Collaborator</a></p>
                 <p>[!BADGE Versione concorrente]{type=Neutral}</p>
-                <p>Gli amministratori possono ora configurare il coordinatore dell’acquisizione, un collaboratore AI predefinito, come agente di lavoro che controlla i problemi relativi a informazioni mancanti, non chiare o incoerenti.</p>
+                <p>Gli amministratori ora possono configurare Request Reviewer (Richiedi revisore), un collaboratore AI predefinito, come agente di lavoro che controlla i problemi relativi a informazioni mancanti, non chiare o incoerenti.</p>
             </td>
             <td><p>12 novembre 2026</p></td>
             <td><p>12 novembre 2026</p></td>

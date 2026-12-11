@@ -3,9 +3,9 @@ user-guide-title: Guida di Workfront
 user-guide-description: Utilizza documenti, tutorial e risorse aggiuntive per scoprire come implementare e utilizzare in modo efficace Adobe Workfront nella tua organizzazione.
 role: User
 feature-set: Workfront
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 5076ab49c07124326cb1cdb9894dd44bc2189ff5
 workflow-type: tm+mt
-source-wordcount: '14823'
+source-wordcount: '14833'
 ht-degree: 90%
 ---
 # Guida di Workfront {#using}
@@ -1111,6 +1111,11 @@ ht-degree: 90%
     * [Collaboratori IA](/help/quicksilver/ai-in-workfront/ai-collaborators/ai-collaborators-overview.md)
     * [Configurare i collaboratori IA](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md)
     * [Configurare i collaboratori IA predefiniti](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md)
+    * [Richiedi revisore](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md)
+    * [Assistente di riepilogo del contesto](/help/quicksilver/ai-in-workfront/ai-collaborators/context-summarizer.md)
+    * [Specialista di produzione](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md)
+    * [Confronto versioni](/help/quicksilver/ai-in-workfront/ai-collaborators/version-comparer.md)
+    * [Gestione metadati](/help/quicksilver/ai-in-workfront/ai-collaborators/metadata-manager.md)
 * Agile {#agile}
   * [Agile](agile/agile.md)
   * [Panoramica delle bacheche](agile/boards-overview.md)
