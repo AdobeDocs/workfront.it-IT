@@ -6,9 +6,9 @@ description: Scopri in che modo il Generatore riepilogo contesto, un Collaborato
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 2f1e9a1823031be4ff7fb630c4855fe297a74214
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '369'
+source-wordcount: '388'
 ht-degree: 7%
 ---
 # Assistente di riepilogo del contesto
@@ -52,6 +52,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
   Per istruzioni, vedere [Connetti record](/help/quicksilver/planning/records/connect-records.md)
 * Un oggetto Workfront deve essere connesso a un record di Workfront Planning prima che il generatore riepilogo di contesto possa aggiornare tale oggetto con le modifiche apportate al record.
+* La tua organizzazione deve avere Adobe CX Coworker abilitato. Per ulteriori informazioni, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * È necessario disporre di crediti CX Enterprise Coworker sufficienti per eseguire le operazioni utilizzate dal generatore riepilogo di contesto.
 
 ## Abilitare il generatore riepilogo contesto

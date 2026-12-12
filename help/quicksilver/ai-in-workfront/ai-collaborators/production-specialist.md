@@ -6,9 +6,9 @@ description: Scopri in che modo lo specialista della produzione, un collaborator
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '430'
+source-wordcount: '453'
 ht-degree: 7%
 ---
 # Specialista di produzione
@@ -48,8 +48,14 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 ## Prerequisiti
 
+<!--
+becky check me: Added the Firefly entitlement and credits and Coworker prerequisites from the Slack thread in #ai-collaborators (Dec 11). Confirm the wording of "Firefly entitlement and credits", which is not used elsewhere in the docs.
+-->
+
 * Prima di poter essere utilizzato, lo specialista della produzione deve essere abilitato da un amministratore Workfront.
 * La tua organizzazione deve utilizzare la nuova esperienza Documenti. Per ulteriori informazioni, consulta [Panoramica sull&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+* La tua organizzazione deve disporre di un diritto Adobe Firefly e di crediti Adobe Firefly.
+* La tua organizzazione deve avere Adobe CX Coworker abilitato. Per ulteriori informazioni, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * È necessario disporre di crediti CX Enterprise Coworker sufficienti per eseguire le operazioni utilizzate dallo specialista della produzione.
 
 ## Configurare lo specialista della produzione

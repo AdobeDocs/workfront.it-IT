@@ -6,10 +6,10 @@ description: Scopri in che modo Version Comparer, un collaboratore di IA predefi
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
 workflow-type: tm+mt
-source-wordcount: '347'
-ht-degree: 7%
+source-wordcount: '366'
+ht-degree: 6%
 ---
 # Confronto versioni
 
@@ -29,7 +29,7 @@ Per ulteriori informazioni sui collaboratori basati su IA predefiniti, vedere [C
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] pacchetto</td> 
-   <td><p>Seleziona, Prime o Ultimate</p></td> 
+   <td><p>Select, Prime o Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] licenza</td> 
@@ -50,6 +50,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 * Per poter essere utilizzato, il servizio di confronto delle versioni deve essere attivato da un amministratore di Workfront.
 * La tua organizzazione deve utilizzare la nuova esperienza Documenti. Per ulteriori informazioni, consulta [Panoramica sull&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+* La tua organizzazione deve avere Adobe CX Coworker abilitato. Per ulteriori informazioni, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 * È necessario disporre di crediti CX Enterprise Coworker sufficienti per eseguire le operazioni utilizzate dal servizio di confronto versioni.
 
 ## Configurare il servizio di confronto delle versioni
