@@ -70,7 +70,7 @@ Priorities è destinato a sostituire la Home legacy e le nuove funzionalità ver
 
 Per ulteriori informazioni, vedere [Introduzione alle priorità](/help/quicksilver/workfront-basics/priorities/get-started-with-priorities.md)
 
-[Visualizza una dimostrazione video di questa funzione](https://video.tv.adobe.com/v/3434848/){target=_blank}
+[Visualizza una dimostrazione video di questa funzione](https://video.tv.adobe.com/v/3510321?captions=ita){target=_blank}
 
 ## Obsolescenza dell’esperienza Home legacy con 24.10
 
