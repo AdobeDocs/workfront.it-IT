@@ -22,13 +22,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dbb2e1aee18e6435a79ee2071f0bd5ba84ce2af3
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 405
-ht-degree: 9%
-
+source-wordcount: '370'
+ht-degree: 10%
 ---
-
 # Generare manualmente schede orario
 
 Per consentire alle modifiche apportate ai profili delle schede orario di essere visibili nelle schede orario correnti, devi prima eliminare le schede orario esistenti e quindi generarne manualmente di nuove. È possibile generare manualmente le schede orario dall’area Schede orario o Diagnostica in Configurazione, come spiegato in questo articolo.
@@ -83,10 +81,7 @@ Puoi generare manualmente schede orario a livello di sistema o di gruppo dall’
 
    Se stai generando schede orario utilizzate da un gruppo specifico, fai clic su **Gruppi**, quindi fai clic sul nome del gruppo.
 
-1. Fare clic su **Profili scheda orario**.
-1. Fai clic sull&#39;icona **Altro** ![Altro icona](assets/more-icon.png), quindi **Genera schede orario**.
-
-1. Nella parte superiore dell&#39;elenco dei profili della scheda orario, fare clic sull&#39;icona **Altro** ![Altro icona](assets/more-icon.png) per i profili della scheda orario a livello di sistema oppure **Altro** per i profili della scheda orario di gruppo, quindi fare clic su **Genera schede orario**.
+1. Fai clic su **Profili scheda orario**, quindi su **Genera schede orario**.
 
    Le nuove schede orario vengono create per un massimo di due periodi di tempo per gli utenti associati ai profili delle schede orario.
 

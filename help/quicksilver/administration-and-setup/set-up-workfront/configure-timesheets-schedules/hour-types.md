@@ -29,9 +29,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '1150'
+source-wordcount: '1134'
 ht-degree: 4%
 ---
 # Gestire tipi di ora
@@ -145,11 +145,11 @@ Per creare i tipi di lavoro:
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Ambito]</td> 
-      <td> <p>Nel menu a discesa <strong>Ambito</strong>, selezionare se il tipo di ora è generale o specifico del progetto.</p> <p>I tipi di lavoro generali sono visibili solo nelle schede orario e non possono essere associati a progetti, attività o problemi.</p> <p><b>IMPORTANTE</b></p><p> Se si dispone di un Tipo di Ora personalizzato che è [!UICONTROL Specifico Progetto] e si modifica tale Tipo in [!UICONTROL Generale], tutte le Attività, i Problemi e le Ore di Progetto esistenti vengono impostate sui relativi tipi predefiniti di sistema.</p> </td> 
+      <td> <p>Select indica se il tipo di ora è generale o specifico per il progetto nel menu a discesa <strong>Ambito</strong>.</p> <p>I tipi di lavoro generali sono visibili solo nelle schede orario e non possono essere associati a progetti, attività o problemi.</p> <p><b>IMPORTANTE</b></p><p> Se si dispone di un Tipo di Ora personalizzato che è [!UICONTROL Specifico Progetto] e si modifica tale Tipo in [!UICONTROL Generale], tutte le Attività, i Problemi e le Ore di Progetto esistenti vengono impostate sui relativi tipi predefiniti di sistema.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Count as Revenue]</td> 
-      <td><p>Selezionare questa opzione se si desidera che la voce relativa alle ore associata a questo tipo di ore influisca sui calcoli dei ricavi.</p>
+      <td><p>Select questa opzione se si desidera che la voce relativa alle ore associata a questo tipo di ore influisca sui calcoli dei ricavi.</p>
       <p>Il tempo di malattia e il tempo di vacanza non possono essere conteggiati come ricavi.</p>
       <p><b>NOTA</b></p>
       <p>Quando i tipi di ore generali vengono conteggiati come ricavi, la tariffa di costo associata al profilo dell’utente che registra l’ora viene associata al costo orario.  
@@ -175,7 +175,7 @@ In qualità di amministratore [!DNL Workfront], puoi modificare i tipi di lavoro
 
 1. Nel pannello a sinistra, fai clic su **Scheda orario e ore**, quindi fai clic su **Tipi di ore**.
 
-1. Fai clic sul nome di un tipo di ora o seleziona il tipo di ora, quindi fai clic sull&#39;icona **Modifica** ![Modifica icona](assets/edit-icon.png) nella parte superiore dell&#39;elenco.
+1. Fare clic sul nome di un tipo di ora o selezionarlo, quindi fare clic su **Modifica**.
 1. Nella finestra di dialogo **Modifica tipi di lavoro** specificare le informazioni seguenti:
 
    <table style="table-layout:auto"> 
@@ -192,11 +192,11 @@ In qualità di amministratore [!DNL Workfront], puoi modificare i tipi di lavoro
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Ambito]</td> 
-      <td> <p>Nel menu a discesa <strong>Ambito</strong>, selezionare se il tipo di ora è generale o specifico del progetto.</p> <p>I tipi di lavoro generali sono visibili solo nelle schede orario e non possono essere associati a progetti, attività o problemi.</p> <p><b>IMPORTANTE</b></p> <p>Se si dispone di un Tipo di Ora personalizzato che è [!UICONTROL Specifico Progetto] e si modifica tale Tipo in [!UICONTROL Generale], tutte le Attività, i Problemi e le Ore di Progetto esistenti vengono impostate sui relativi tipi predefiniti di sistema.</p> </td> 
+      <td> <p>Select indica se il tipo di ora è generale o specifico per il progetto nel menu a discesa <strong>Ambito</strong>.</p> <p>I tipi di lavoro generali sono visibili solo nelle schede orario e non possono essere associati a progetti, attività o problemi.</p> <p><b>IMPORTANTE</b></p> <p>Se si dispone di un Tipo di Ora personalizzato che è [!UICONTROL Specifico Progetto] e si modifica tale Tipo in [!UICONTROL Generale], tutte le Attività, i Problemi e le Ore di Progetto esistenti vengono impostate sui relativi tipi predefiniti di sistema.</p> </td> 
      </tr> 
      <tr> 
       <td role="rowheader">[!UICONTROL Count as Revenue]</td> 
-      <td><p>Selezionare questa opzione se si desidera che la voce relativa alle ore associata a questo tipo di ore influisca sui calcoli dei ricavi.</p>
+      <td><p>Select questa opzione se si desidera che la voce relativa alle ore associata a questo tipo di ore influisca sui calcoli dei ricavi.</p>
       <p>Il tempo di malattia e il tempo di vacanza non possono essere conteggiati come ricavi.</p>
       <p><b>NOTA</b></p>
       <p>Quando i tipi di ore generali vengono conteggiati come ricavi, la tariffa di costo associata al profilo dell’utente che registra l’ora viene associata al costo orario.  
@@ -229,13 +229,13 @@ Per disattivare un tipo di ora:
 
 1. Nel pannello a sinistra, fai clic su **[!UICONTROL Scheda orario e ore]**, quindi fai clic su **[!UICONTROL Tipi di ore]**.
 
-1. Selezionare il tipo di ora che si desidera disattivare. È possibile selezionare più tipi di ore.
+1. Select il tipo di ora che desideri disattivare. È possibile selezionare più tipi di ore.
 
-1. Fai clic su **Altro**, quindi su **Disattiva**.
+1. Fare clic su **Disattiva**.
 
-   ![Attiva e disattiva collegamenti di tipo ora](assets/activate-and-deactivate-hour-type-links.png)
+   ![Disattiva tipo di ora](assets/activate-and-deactivate-hour-type-links.png)
 
    Il tipo di ora è disattivato e gli utenti non possono più trovarlo durante la registrazione delle ore.
 
-1. (Facoltativo) Per riattivare un tipo di ora, selezionalo nell&#39;elenco **Tipi di ora**, quindi fai clic su **Altro** > **Attiva**.
+1. (Facoltativo) Per riattivare un tipo di ora, selezionalo nell&#39;elenco **Tipi di ora**, quindi fai clic su **Attiva**.
 
