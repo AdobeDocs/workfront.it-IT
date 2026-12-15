@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '259'
+source-wordcount: '244'
 ht-degree: 18%
 ---
 # Eliminare profili di timesheet
@@ -72,14 +72,10 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
    Se si sta eliminando un profilo di scheda orario per un gruppo, fare clic su **Gruppi** > fare clic sul nome del gruppo, quindi fare clic su **Profili scheda orario**.
 
-1. Per il livello di sistema, seleziona almeno un profilo di scheda orario da eliminare, quindi fai clic sull&#39;icona **Altro** ![Altro](assets/more-icon.png) > **Elimina**.
-
-   Oppure
-
-   Fai clic su **Altro** > **Elimina** per il profilo della scheda orario a livello di gruppo.
+1. Per il livello di sistema, seleziona almeno un profilo di scheda orario da eliminare, quindi fai clic su **Elimina**.
 
 1. (Condizionale) Se il profilo scheda orario è già assegnato agli utenti, viene visualizzata la casella **Profilo scheda orario sostitutivo**. Effettua le seguenti operazioni:
-   1. Seleziona un altro profilo di scheda orario dall’elenco a discesa. Il profilo della scheda orario che stai eliminando verrà sostituito dal profilo della scheda orario con cui lo sostituisci per tutti gli utenti assegnati. Le schede orario verranno generate in base al nuovo profilo assegnato nel seguente ciclo di generazione della scheda orario.
+   1. Select: altro profilo scheda orario dall’elenco a discesa. Il profilo della scheda orario che stai eliminando verrà sostituito dal profilo della scheda orario con cui lo sostituisci per tutti gli utenti assegnati. Le schede orario verranno generate in base al nuovo profilo assegnato nel seguente ciclo di generazione della scheda orario.
    1. Fai clic su **Elimina** per confermare l&#39;eliminazione.
 
 1. (Condizionale) Se il profilo della scheda orario non è assegnato agli utenti, viene visualizzata la casella **Elimina scheda orario**.

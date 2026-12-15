@@ -25,9 +25,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0019ae4d6ee6cb5679c78285bd905e5007d6fa45
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: '4276'
+source-wordcount: '4295'
 ht-degree: 1%
 ---
 # Utilizzare gli elenchi avanzati
@@ -99,6 +99,7 @@ Di seguito sono riportati alcuni tipi di elenchi di oggetti di Workfront che uti
 | Visualizzazione amministrazione bacheche | Bacheche > Visualizzazione amministratore |
 | Documenti sull’archiviazione cloud di Adobe | Progetto, attività, problema, portfolio, programma, modello, attività modello > Documenti |
 | Elenchi di piani scenario <!--and initiatives--> | Menu principale > Scenari |
+| Elenchi di profili di schede orario e tipi di ore | <ul><li>Configurazione > Schede orario e ore > Profili scheda orario</li><li>Configurazione > Schede orario e ore > Tipi di ore</li></ul> |
 
 <!--
 | Lists of goals and progress indicators | <ul><li>Main Menu > Goals</li><li>Main Menu > Goals > Progress Indicators</li></ul> |
@@ -189,7 +190,7 @@ Nell&#39;elenco:
 
 È possibile utilizzare la barra delle azioni di un elenco avanzato per modificare gli elementi dell&#39;elenco. Non tutte le barre delle azioni includono le stesse opzioni. Inoltre, alcuni elenchi potrebbero non consentirti di selezionare elementi e la barra delle azioni non è disponibile.
 
-1. Selezionare la casella di controllo accanto a un elemento in un elenco avanzato.
+1. Select la casella di controllo accanto a un elemento in un elenco avanzato.
 
    La barra delle azioni viene visualizzata nella parte inferiore dello schermo.
 
@@ -550,8 +551,8 @@ I filtri consentono di ridurre la quantità di informazioni visualizzate nell’
 
 1. Fai clic su **Filtro** sopra l&#39;elenco.
 1. Nella casella Filtro fare clic su **Aggiungi condizione**.
-1. Select un campo in base al quale filtrare.
-1. Select è un modificatore di filtro, ad esempio &quot;Is any of&quot; (È uno di), &quot;Is none of&quot; (Non è nessuno di), &quot;Is before&quot; (È prima) o &quot;Is after&quot; (È dopo). Le opzioni del modificatore variano a seconda del tipo di campo in base al quale si sta filtrando.
+1. Seleziona un campo in base al quale filtrare.
+1. Seleziona un modificatore di filtro, ad esempio &quot;Is any of&quot; (È uno di), &quot;Is none of&quot; (È prima), &quot;Is before&quot; (È prima) o &quot;Is after&quot; (È dopo). Le opzioni del modificatore variano a seconda del tipo di campo in base al quale si sta filtrando.
 
    <!--
 

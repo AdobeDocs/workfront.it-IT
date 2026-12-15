@@ -26,13 +26,11 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 77620c1b76d92d401efcf3d8c0ed311b0d6b1e04
+source-git-commit: 0765c0f585fe3ac1f055d601ce2aa21fbe2da3d1
 workflow-type: tm+mt
-source-wordcount: 1597
+source-wordcount: '1593'
 ht-degree: 4%
-
 ---
-
 # Creare, modificare e assegnare profili della scheda orario
 
 <!--Audited: 06/2025-->
@@ -114,7 +112,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
      >
      >Quando utenti esterni al gruppo allegano profili di schede orario ad altri utenti, non potranno vedere o allegare questo profilo di schede orario.
 
-   * **Crea schede orario**: specifica quando il profilo della scheda orario deve generare le schede orario. Una scheda orario può essere impostata per essere generata automaticamente su base settimanale, bisettimanale, semestrale o mensile. Seleziona il giorno della settimana in cui desideri che venga prodotta la scheda orario.
+   * **Crea schede orario**: specifica quando il profilo della scheda orario deve generare le schede orario. Una scheda orario può essere impostata per essere generata automaticamente su base settimanale, bisettimanale, semestrale o mensile. Select il giorno della settimana in cui desideri che venga prodotta la scheda orario.
 
      Una scheda orario settimanale inizia nella data in cui viene generata. Ad esempio, se crei schede orario settimanali ogni giovedì, il primo giorno della settimana nella scheda orario è giovedì.
 
@@ -132,7 +130,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
      * **Responsabile**: è l&#39;approvatore predefinito, impostato dal sistema. In questo caso, l’utente designato come proprio manager approva la scheda orario quando questa viene inviata per l’approvazione.
      * **Persone specifiche**: è possibile designare utenti specifici, per nome, come approvatori della scheda orario. In una scheda orario possono essere presenti più approvatori. In questo caso, dopo che uno degli approvatori ha approvato la scheda orario, la scheda viene contrassegnata come **Chiusa** e scompare dall&#39;elenco delle approvazioni della scheda orario di tutti gli approvatori rimanenti.
 
-   * **Può modificare l&#39;ora**: selezionare questa opzione per consentire agli approvatori di modificare le ore nella scheda orario.
+   * **Può modificare l&#39;ora**: Select questa opzione per consentire agli approvatori di modificare le ore nella scheda orario.
 
      Questa opzione funziona con l&#39;impostazione **Limita la modifica della scheda orario a proprietari e amministratori** nell&#39;area Configurazione > Scheda orario e ore > Preferenze. Per ulteriori informazioni, consulta [Configurare le preferenze di orario e scheda orario](/help/quicksilver/administration-and-setup/set-up-workfront/configure-timesheets-schedules/timesheet-and-hour-preferences.md).
 
@@ -153,7 +151,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
      >
      >Dopo aver inviato una scheda orario per l&#39;approvazione, non è più possibile modificare le ore. Per ripristinare lo stato modificabile di una scheda orario inviata, richiamarla o richiedere all&#39;approvatore di rifiutarla. Per ulteriori informazioni, vedere [Inviare una scheda orario per l&#39;approvazione](/help/quicksilver/timesheets/create-and-manage-timesheets/submit-timesheet-for-approval.md) e [Approvare una scheda orario](/help/quicksilver/timesheets/create-and-manage-timesheets/timesheet-approvals.md).
 
-   * **Straordinari**: puoi scegliere di nascondere la casella Straordinari nelle schede orario. Questa opzione è disabilitata per impostazione predefinita.
+   * **Nascondi lavoro straordinario**: è possibile scegliere di nascondere la casella Lavoro straordinario nelle schede orario. Questa opzione è disabilitata per impostazione predefinita.
    * **Tipi di lavoro disponibili**: questa impostazione fa riferimento solo ai tipi di lavoro generali e non ai tipi di lavoro specifici del progetto.
 
      Per impostazione predefinita, gli utenti visualizzano tutte le ore generali su una scheda orario. Tuttavia, se la tua organizzazione desidera che vengano visualizzate solo ore generali specifiche per un particolare gruppo di utenti, puoi selezionare le ore generali da visualizzare nelle schede orario selezionandole nel loro profilo Scheda orario in questo campo. Se vuoi disattivare tutte le ore generali, deseleziona tutti i tipi di ore per generare la scheda orario senza una sezione per le ore generali.
@@ -176,7 +174,7 @@ Per informazioni, consulta [Requisiti di accesso nella documentazione di Workfro
 
 1. Fai clic su **Salva**.
 
-1. Nella parte superiore dell&#39;elenco dei profili della scheda orario, fai clic sull&#39;icona **Altro** ![Altro](assets/more-icon.png), quindi fai clic su **Genera schede orario**.
+1. Select uno o più profili di schede orario nell&#39;elenco, quindi fare clic su **Genera schede orario**.
 
    Nella parte inferiore della schermata viene visualizzata una conferma che le schede orario sono state generate correttamente. Le nuove schede orario vengono generate in base ai nuovi profili creati.
 
