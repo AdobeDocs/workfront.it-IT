@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 0fb59b076246dd328033f7e30c33249676749018
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '4450'
+source-wordcount: '4451'
 ht-degree: 2%
 ---
 # Gestire la vista tabella
@@ -362,7 +362,7 @@ L&#39;aggiunta di colonne a una visualizzazione è identica all&#39;aggiunta di 
      * Ultima modifica eseguita da
      * ID record
    * I campi formula e i campi di ricerca hanno gli aggregatori che corrispondono al loro formato di campo.
-   * <span class="preview"> Dopo aver applicato un aggregatore nella parte inferiore di una colonna, l&#39;aggregatore viene applicato per tutti i valori di colonna (nella parte inferiore della tabella) e nella parte inferiore di ogni raggruppamento, se è stato applicato un raggruppamento. </span>
+   * <span class="preview"> Dopo aver applicato un aggregatore nella parte inferiore di una colonna, l&#39;aggregatore viene applicato per tutti i valori di colonna (nella parte inferiore della tabella) e nella stessa riga del raggruppamento, se viene applicato un raggruppamento. </span>
    * Gli aggregatori a livello di colonna <span class="preview">o di gruppo</span> visualizzano i risultati del calcolo di tutti i record caricati sullo schermo e non di tutti i record disponibili.
 
 
@@ -464,12 +464,12 @@ Quando si lavora con i filtri nella vista a tabella, considera quanto segue:
 Per aggiungere un filtro a una vista tabella:
 
 1. Creare una visualizzazione tabella per una pagina del tipo di record, come descritto nell&#39;articolo [Gestione visualizzazioni record](/help/quicksilver/planning/views/manage-record-views.md).
-1. Select è una vista tabella, quindi fai clic su **Filtri** nell&#39;angolo superiore destro della tabella.
+1. Seleziona una vista tabella, quindi fai clic su **Filtri** nell&#39;angolo superiore destro della tabella.
 1. Fai clic su **Aggiungi condizione** e aggiungi le seguenti informazioni:
 
    * Cerca un campo e selezionalo quando viene visualizzato nell’elenco.
 
-   * **Select un&#39;opzione** (o un modificatore di filtro) per definire il tipo di condizione che il campo deve soddisfare
+   * **Seleziona un&#39;opzione** (o un modificatore di filtro) per definire il tipo di condizione che il campo deve soddisfare
 
      Nella tabella seguente vengono visualizzati i modificatori disponibili per ogni tipo di campo.
 
@@ -649,7 +649,7 @@ Considera i seguenti aspetti:
 
 * Potete applicare i raggruppamenti sia nella vista tabella che nella vista timeline. I raggruppamenti della vista tabella sono indipendenti da quelli della vista timeline dello stesso tipo di record.
 * È possibile applicare 3 livelli di raggruppamento in una visualizzazione. I record vengono raggruppati in base all&#39;ordine dei raggruppamenti selezionati.
-&lt;!—!—**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;*** * È possibile applicare fino a 4 livelli di raggruppamento quando si utilizza l’API. —controllare questo per il momento &#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**&#x200B;**—>
+&lt;!—!—*************** * È possibile applicare fino a 4 livelli di raggruppamento quando si utilizza l’API. —controllare questo per il momento ******************—>
 * I raggruppamenti sono univoci per la vista selezionata. A due visualizzazioni tabella dello stesso tipo di record possono essere applicati raggruppamenti diversi. Due utenti che visualizzano la stessa vista tabella visualizzano lo stesso raggruppamento attualmente applicato.
 * Non è possibile denominare i raggruppamenti creati per una vista tabella.
 * Se si rimuovono i raggruppamenti, questi verranno rimossi da tutti coloro che accedono allo stesso tipo di record e che visualizzano la stessa visualizzazione.
