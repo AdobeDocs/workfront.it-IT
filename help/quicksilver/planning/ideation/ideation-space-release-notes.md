@@ -12,9 +12,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ea962a3458b52b2bd7f18f5922930b4929dd9440
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '239'
+source-wordcount: '377'
 ht-degree: 0%
 ---
 
@@ -27,6 +27,23 @@ ht-degree: 0%
 Questo articolo descrive le funzionalità rilasciate per lo spazio ideazione per Workfront Planning durante il periodo **Spazio ideazione Beta**. L’evento Open Beta for Ideation è previsto per il periodo dal 12 novembre 2026 al 1 febbraio 2027.
 
 Per le versioni di Adobe Workfront Planning, vedere [Attività di Adobe Workfront Planning: indice articolo](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+## Home page di Ideation space riprogettata
+
+>[!NOTE]
+>
+>Disponibile per gli ambienti di anteprima e produzione per i clienti Ideation space beta: 16 dicembre 2026
+
+La pagina Home di Ideation space ha un nuovo layout. Sono inclusi i seguenti aggiornamenti:
+
+* Viene riprodotto un video con una breve dimostrazione dell’utilizzo dello spazio ideazione durante la creazione di un’area di lavoro.
+* A sinistra delle aree di lavoro Recenti viene ora visualizzata una sezione &quot;Crea nuova area di lavoro&quot;, che sostituisce il pulsante &quot;Avvia una nuova area di lavoro&quot; centrato.
+* Il titolo e la descrizione della pagina sono ora allineati a sinistra.
+* Nell’elenco Tutte le aree di lavoro viene inoltre visualizzato il conteggio degli elementi e viene aggiunta un’opzione di filtro. È dotato di nuove colonne Connesso e Condiviso con, che consentono di vedere quali aree di disegno sono collegate ai record e con chi sono condivise.
+* La colonna Dimensione è stata rimossa dall’elenco Tutte le aree di lavoro.
+
+Per informazioni, consulta [Creare resoconti nello spazio ideazione](/help/quicksilver/planning/ideation/create-briefs-in-ideation-space.md).
+
 
 ## Nuova area Home per spazio ideazione in Adobe Workfront Planning
 
