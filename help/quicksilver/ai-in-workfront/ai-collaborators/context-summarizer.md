@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Assistente di riepilogo del contesto
-description: Scopri in che modo il Generatore riepilogo contesto, un Collaboratore IA predefinito, riepiloga un record di Workfront Planning e pubblica il riepilogo come aggiornamento sui relativi oggetti Workfront connessi.
+description: Scopri in che modo il Generatore riepilogo contesto, un Collaboratore IA predefinito, riepiloga le modifiche apportate a un record di Workfront Planning e pubblica il riepilogo nei progetti collegati di tale record.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '388'
+source-wordcount: '386'
 ht-degree: 7%
 ---
 # Assistente di riepilogo del contesto
 
 <div class="preview">Le informazioni contenute in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti.</div>
 
-Il Generatore riepilogo contesto è un Collaboratore IA predefinito che riepiloga un record di Workfront Planning e pubblica il riepilogo come aggiornamento sui relativi oggetti Workfront connessi. Ogni volta che si riepiloga il record Planning, l&#39;oggetto connesso riceve un aggiornamento sulle modifiche. In questo modo le informazioni brevi scorrono a valle in modo che il contesto non vada perduto tra Workfront Planning e Workfront.
+Il Generatore riepilogo contesto è un Collaboratore IA predefinito che riepiloga le modifiche apportate a un record di Workfront Planning e invia il riepilogo ai progetti collegati di tale record. Ogni volta che si riepiloga il record Planning, l&#39;oggetto connesso riceve un aggiornamento sulle modifiche. In questo modo le informazioni brevi scorrono a valle in modo che il contesto non vada perduto tra Workfront Planning e Workfront.
 
 Per ulteriori informazioni sui collaboratori basati su IA predefiniti, vedere [Configurare i collaboratori basati su IA predefiniti](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
@@ -37,7 +37,7 @@ Per ulteriori informazioni sui collaboratori basati su IA predefiniti, vedere [C
   </tr> 
   <tr> 
    <td>Configurazioni del livello di accesso</td> 
-   <td><p>Per abilitare il generatore di riepilogo di contesto, è necessario essere un amministratore di sistema o un amministratore di gruppo di .</p></td> 
+   <td><p>Per abilitare il generatore di riepilogo di contesto, è necessario essere un amministratore di sistema o un amministratore di gruppo di [!UICONTROL].</p></td> 
   </tr> 
   </tbody> 
 </table>
