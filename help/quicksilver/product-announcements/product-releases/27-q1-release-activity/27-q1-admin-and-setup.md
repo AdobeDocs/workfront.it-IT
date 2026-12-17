@@ -4,9 +4,9 @@ description: Miglioramenti per gli amministratori del primo trimestre 2027
 author: Becky
 feature: Product Announcements
 recommendations: noDisplay, noCatalog
-source-git-commit: a4449aa9bb4f50e8bb84d12d8ff79b0bed36a141
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1179'
 ht-degree: 2%
 ---
 
@@ -129,6 +129,19 @@ Per ulteriori informazioni, vedere [Configurare trimestri, date ed eventi person
 Gli amministratori ora possono creare costanti formula: espressioni riutilizzabili definite a livello globale a cui è possibile fare riferimento nei campi calcolati. Definisci un&#39;espressione una volta in **Configurazione** > **Forms** personalizzato > **Costanti di formula**, quindi fai riferimento a essa con la sintassi {CONST:constantName} nei campi calcolati in più moduli personalizzati senza duplicare la logica di calcolo. Le costanti formula possono fare riferimento anche ad altre costanti formula.
 
 <!-- NEEDS HELP LINK: the CSV release note has an empty link "For more information, see []()." Add the article before publishing. -->
+
+## Aggiornamento dell’interfaccia per gli elenchi Profili scheda orario e Tipi di ore
+
+>[!NOTE]
+>
+>Anteprima: 19 novembre 2026
+>Versione rapida di produzione: 19 novembre 2026
+>Produzione per tutti: 19 novembre 2026
+>[!BADGE Fuori pianificazione]{type=Neutral}
+
+Abbiamo aggiornato l’aspetto degli elenchi Timesheet Profiles (Profili scheda orario) e Hour Types (Tipi di ore) nella sezione Setup (Configurazione) e li abbiamo convertiti in elenchi avanzati.
+
+Per informazioni, vedere [Utilizzare elenchi avanzati](/help/quicksilver/workfront-basics/navigate-workfront/use-lists/enhanced-lists.md).
 
 ## Promozione dell&#39;ambiente disponibile per Workfront Planning
 

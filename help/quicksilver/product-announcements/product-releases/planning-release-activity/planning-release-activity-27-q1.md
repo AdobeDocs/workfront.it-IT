@@ -18,9 +18,9 @@ subfeature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 9a6ee6e2dfdb3de09092fffd8b4575e093c80703
+source-git-commit: 19024c853245ac50d6935ecb999ba611ee5db091
 workflow-type: tm+mt
-source-wordcount: '4014'
+source-wordcount: '4108'
 ht-degree: 1%
 ---
 # Attività della versione del primo trimestre 2027 per Adobe Workfront Planning
@@ -28,6 +28,18 @@ ht-degree: 1%
 Questo articolo descrive le funzioni rilasciate per Workfront Planning durante la versione del primo trimestre 2027.
 
 Per un elenco di tutte le funzionalità rilasciate per Adobe Workfront Planning, vedere [Attività di rilascio di Adobe Workfront Planning: indice articolo](/help/quicksilver/product-announcements/product-releases/planning-release-activity/planning-release-activity-article-index.md).
+
+## Fissare e risolvere i thread di commenti dei record
+
+>[!NOTE]
+>
+>Anteprima: 16 dicembre 2026
+>Versione rapida di produzione: 20 gennaio 2027
+>Produzione per tutti: 21 gennaio 2027
+
+È ora possibile fissare e risolvere i thread di commenti in Planning. Aggiungi un thread per mantenerlo nella parte superiore dell’area Aggiornamenti oppure risolvilo dal menu Altro del messaggio superiore per nasconderlo dal flusso di commenti per tutti i visualizzatori. I thread risolti sono di sola lettura finché non vengono risolti e puoi utilizzare un filtro nella scheda Aggiornamenti per visualizzarli.
+
+Per informazioni, vedere [Gestire i commenti dei record](/help/quicksilver/planning/records/manage-record-comments.md).
 
 ## Modifica il titolo e il diritto alla descrizione del modulo di richiesta nel generatore di moduli
 
