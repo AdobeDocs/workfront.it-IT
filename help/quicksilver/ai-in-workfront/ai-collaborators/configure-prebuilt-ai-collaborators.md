@@ -6,9 +6,9 @@ description: In qualità di amministratore di Adobe Workfront, puoi configurare 
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 8efc808098eab9ae86e792dbbac00430121616d8
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '746'
+source-wordcount: '756'
 ht-degree: 4%
 ---
 # Configurare i collaboratori IA predefiniti
@@ -70,7 +70,7 @@ Per i passaggi completi, vedere [Configurare un agente di lavoro nell&#39;ambien
 
 <div class="preview">
 
-È possibile attivare un collaboratore AI predefinito dalla pagina **Aggiungi collaboratore**. In **Adobe Native Collaborators**, fare clic sul collaboratore che si desidera configurare, ad esempio **Richiedi revisore** o **CX Coworker**. Alcuni collaboratori predefiniti sono elencati in **Pronti per l&#39;uso**, in cui è possibile attivarli tramite un interruttore.
+È possibile attivare un collaboratore AI predefinito dalla pagina **Aggiungi collaboratore**. In **Adobe Native Collaborators**, fare clic sul collaboratore che si desidera configurare, ad esempio **Richiedi revisore** o **CX Enterprise Coworker**. Alcuni collaboratori predefiniti sono elencati in **Pronti per l&#39;uso**, in cui è possibile attivarli tramite un interruttore.
 
 Per i passaggi per le aree Dettagli e Attivatori, vedere [Configurare un collaboratore nell&#39;ambiente di anteprima](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-ai-collaborators.md#configure-a-collaborator-in-the-preview-environment).
 
@@ -82,13 +82,13 @@ Dopo aver configurato Collaborator, gli utenti possono assegnarlo ad attività o
 
 ### CX Enterprise Coworker {#cx-enterprise-coworker}
 
-Agente CX Enterprise Coworker basato su Adobe Agent Orchestrator.
+Utilizza Adobe CX Enterprise Coworker per soddisfare le richieste di lavoro.
 
 Per ulteriori informazioni, vedere [Panoramica di CX Enterprise Coworker in Workfront](/help/quicksilver/ai-in-workfront/coworker-in-workfront/coworker-overview.md).
 
 ### Richiedi revisore {#request-reviewer}
 
-Il Revisore richieste controlla i dettagli, i moduli personalizzati e gli allegati delle richieste per informazioni mancanti, non chiare o incoerenti. Pubblica feedback o apporta modifiche con l’approvazione dell’utente.
+Il Revisore richieste controlla i dettagli, i moduli personalizzati e gli allegati delle richieste di informazioni mancanti o incoerenti. Pubblica feedback o apporta modifiche con l’approvazione dell’utente.
 
 Per ulteriori informazioni, vedere [Richiedi revisore](/help/quicksilver/ai-in-workfront/ai-collaborators/request-reviewer.md).
 
@@ -113,7 +113,7 @@ I seguenti collaboratori IA sono pronti per l’utilizzo. Nella pagina **Aggiung
 
 ### Assistente di riepilogo del contesto {#context-summarizer}
 
-Il Generatore riepilogo contesto riepiloga una campagna e pubblica il riepilogo come aggiornamento dei relativi progetti collegati. Mantiene brevi informazioni che scorrono a valle in modo che il contesto non venga sparso. Aiuta i responsabili delle campagne e i project manager a mantenere aggiornato il team di progetto senza scrivere report.
+Il Generatore riepilogo contesto riepiloga le modifiche apportate a un record di Workfront Planning e inserisce il riepilogo nei progetti collegati di tale record. Mantiene brevi informazioni che scorrono a valle in modo che il contesto non venga sparso. Consente ai responsabili della registrazione e ai project manager di mantenere aggiornato il team di progetto senza scrivere report.
 
 Requisiti: un progetto Workfront e un progetto Workfront Planning devono essere collegati a un record Planning. Per poter essere eseguito, è necessario attivare il Generatore riepilogo contesto.
 
@@ -121,15 +121,15 @@ Per ulteriori informazioni, vedere [Generatore riepilogo contesto](/help/quicksi
 
 ### Specialista di produzione {#production-specialist}
 
-Lo specialista della produzione produce immagini di tutte le dimensioni, evitando di ridimensionarle manualmente. Vengono create versioni ridimensionate nelle dimensioni degli elenchi di attività.
+Lo specialista della produzione produce immagini di tutte le dimensioni, evitando di ridimensionarle manualmente. Le immagini caricate vengono ridimensionate in base alle specifiche della descrizione dell’attività.
 
 Requisito: gli utenti devono assegnare lo specialista di produzione a un’attività o a un problema.
 
 Per ulteriori informazioni, vedere [Specialista produzione](/help/quicksilver/ai-in-workfront/ai-collaborators/production-specialist.md).
 
-### Confronto versioni {#version-comparer}
+### Confronto delle versioni {#version-comparer}
 
-Il servizio di confronto delle versioni confronta due versioni di un documento in modo che i team di progetto possano spostare il contenuto più rapidamente anziché individuare manualmente le differenze. Essa commenta con una breve sintesi di ciò che è cambiato.
+Il servizio di confronto delle versioni confronta due versioni di un documento in modo che i team di progetto possano spostare il contenuto più rapidamente anziché individuare manualmente le differenze. Viene confrontata la versione più recente del documento con la versione precedente e i commenti con un riepilogo delle modifiche.
 
 Requisito: il documento deve avere più di una versione.
 
@@ -137,7 +137,7 @@ Per ulteriori informazioni, vedere [Confronto versioni](/help/quicksilver/ai-in-
 
 ### Gestione metadati {#metadata-manager}
 
-La funzione di gestione dei metadati aiuta i team di marketing a trovare, assegnare tag ed etichettare i documenti mentre il lavoro è in corso, anziché in una fase successiva. Suggerisce metadati di immagini ricercabili e richiede prima di applicarli.
+La funzione di gestione dei metadati aiuta i team di marketing a trovare, assegnare tag ed etichettare i documenti mentre il lavoro è in corso, anziché in una fase successiva. Suggerisce metadati di immagini ricercabili, quindi li applica dopo l’approvazione dell’utente.
 
 Requisito: quando carichi un documento, è disponibile Gestione metadati. Gli utenti devono attivarla dalla barra degli strumenti.
 

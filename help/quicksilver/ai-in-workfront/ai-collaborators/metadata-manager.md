@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Gestione metadati
-description: Scopri in che modo Metadata Manager, un collaboratore AI predefinito, suggerisce metadati ricercabili per immagini e attività prima di applicarli.
+description: Scopri in che modo Metadata Manager, un collaboratore AI predefinito, suggerisce i metadati delle immagini ricercabili e quindi li applica dopo l’approvazione dell’utente.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 391526087eb10492afff0d4e9e329533fb98a9c7
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '458'
+source-wordcount: '448'
 ht-degree: 6%
 ---
 # Gestione metadati
 
 <div class="preview">Le informazioni contenute in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti.</div>
 
-Il Gestore metadati è un Collaboratore IA predefinito che aiuta i team di marketing a trovare, assegnare tag ed etichettare i documenti mentre il lavoro è in corso, anziché in una fase successiva del processo. Suggerisce metadati di immagini ricercabili e richiede prima di applicarli.
+Il Gestore metadati è un Collaboratore IA predefinito che aiuta i team di marketing a trovare, assegnare tag ed etichettare i documenti mentre il lavoro è in corso, anziché in una fase successiva del processo. Suggerisce metadati di immagini ricercabili, quindi li applica dopo l’approvazione dell’utente.
 
 Per ulteriori informazioni sui collaboratori basati su IA predefiniti, vedere [Configurare i collaboratori basati su IA predefiniti](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
@@ -29,7 +29,7 @@ Per ulteriori informazioni sui collaboratori basati su IA predefiniti, vedere [C
  <tbody> 
   <tr> 
    <td>[!DNL Adobe Workfront] pacchetto</td> 
-   <td><p>Select, Prime o Ultimate</p></td> 
+   <td><p>Seleziona, Prime o Ultimate</p></td> 
   </tr> 
   <tr> 
    <td>[!DNL Adobe Workfront] licenza</td> 

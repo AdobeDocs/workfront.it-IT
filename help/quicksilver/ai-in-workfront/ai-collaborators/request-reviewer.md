@@ -2,20 +2,20 @@
 user-type: administrator
 product-area: system-administration;setup
 title: Richiedi revisore
-description: Scopri in che modo Request Reviewer, un collaboratore AI predefinito, controlla le richieste di informazioni mancanti, non chiare o incoerenti.
+description: Scopri in che modo Request Reviewer, un collaboratore AI predefinito, controlla le richieste di informazioni mancanti o incoerenti.
 author: Becky
 feature: System Setup and Administration
 role: Admin
-source-git-commit: 4122da6486db9acb0d3cddb9b6bd39cbc6fd8198
+source-git-commit: cff3c02a978a15bb3f9e9ec2f2b70ac847fd7a34
 workflow-type: tm+mt
-source-wordcount: '529'
+source-wordcount: '527'
 ht-degree: 5%
 ---
 # Richiedi revisore
 
 <div class="preview">Le informazioni contenute in questa pagina si riferiscono a funzionalità non ancora generalmente disponibili. È disponibile solo nell’ambiente di anteprima per tutti i clienti.</div>
 
-Request Reviewer è un collaboratore AI predefinito che controlla i dettagli, i moduli personalizzati e gli allegati delle richieste per informazioni mancanti, non chiare o incoerenti. Pubblica feedback o apporta modifiche con l’approvazione dell’utente.
+Request Reviewer è un collaboratore AI predefinito che controlla i dettagli, i moduli personalizzati e gli allegati delle richieste per informazioni mancanti o incoerenti. Pubblica feedback o apporta modifiche con l’approvazione dell’utente.
 
 Per ulteriori informazioni sui collaboratori basati su IA predefiniti, vedere [Configurare i collaboratori basati su IA predefiniti](/help/quicksilver/ai-in-workfront/ai-collaborators/configure-prebuilt-ai-collaborators.md).
 
