@@ -26,9 +26,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 4ba3c56fa21597952e3b9a13afa373e51b659772
 workflow-type: tm+mt
-source-wordcount: '504'
+source-wordcount: '506'
 ht-degree: 10%
 ---
 # Gestire i modelli di approvazione
@@ -70,7 +70,7 @@ Per ulteriori dettagli sulle informazioni contenute in questa tabella, consulta 
 Per modificare un modello:
 
 1. Nel pannello a sinistra, fai clic su **Revisione e approvazione** > **Modelli di approvazione**.
-1. Seleziona la casella di controllo accanto al modello da modificare. Nella parte inferiore della pagina viene visualizzata una barra.
+1. Select la casella di controllo accanto al modello da modificare. Nella parte inferiore della pagina viene visualizzata una barra.
 1. Nella barra, fai clic su **Modifica**.
 1. Aggiorna il modello in base alle esigenze.
 1. Fai clic su **Salva**.
@@ -79,12 +79,12 @@ Puoi modificare i modelli creati. Gli amministratori di sistema possono modifica
 
 ## Condividere un modello
 
-Per impostazione predefinita, un modello è visibile solo a te, il creatore. Puoi condividerlo con utenti specifici o con tutti gli utenti dell’organizzazione, in modo che possano visualizzarlo e utilizzarlo quando viene richiesta un’approvazione.
+Per impostazione predefinita, un modello è visibile solo a te, il creatore. Puoi condividerlo con utenti specifici o con tutti gli utenti dell’organizzazione, in modo che possano visualizzarlo, modificarlo e utilizzarlo quando richiedono un’approvazione.
 
 Per condividere un modello:
 
 1. Nel pannello a sinistra, fai clic su **Revisione e approvazione** > **Modelli di approvazione**.
-1. Seleziona la casella di controllo accanto al modello da condividere. Nella parte inferiore della pagina viene visualizzata una barra.
+1. Select la casella di controllo accanto al modello da condividere. Nella parte inferiore della pagina viene visualizzata una barra.
 1. Nella barra, fai clic su **Condividi**. Viene visualizzata la finestra di dialogo **Condividi modello di approvazione**.
 1. Fai clic sull’elenco a discesa Condivisione, quindi seleziona una delle opzioni seguenti:
 
@@ -95,7 +95,7 @@ Per condividere un modello:
    </tr>
    <tr>
    <td><strong>Possono accedere solo le persone invitate</strong></td>
-   <td>Solo tu e gli utenti che aggiungi potete visualizzare e utilizzare il modello. Questa è l'impostazione predefinita per i nuovi modelli.</td>
+   <td>Solo tu e gli utenti che aggiungi potete visualizzare, modificare e utilizzare il modello. Questa è l'impostazione predefinita per i nuovi modelli.</td>
    </tr>
    </table>
 
@@ -111,7 +111,7 @@ Puoi eliminare un modello creato. Gli amministratori di sistema possono eliminar
 Per eliminare uno o più modelli:
 
 1. Nel pannello a sinistra, fai clic su **Revisione e approvazione** > **Modelli di approvazione**.
-1. Seleziona la casella di controllo accanto a uno o più modelli.
+1. Select la casella di controllo accanto a uno o più modelli.
 1. Nella barra nella parte inferiore della pagina, fai clic su **Elimina**, quindi conferma l&#39;eliminazione.
 
 >[!WARNING]
