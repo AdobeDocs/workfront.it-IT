@@ -19,9 +19,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '835'
+source-wordcount: '850'
 ht-degree: 1%
 ---
 
@@ -80,10 +80,27 @@ Per ulteriori informazioni sulle funzionalità incluse in ogni accesso, vedere [
 
 Quando si utilizzano i livelli di accesso in Workfront Planning come prodotto standalone, tenere presente quanto segue:
 
+<!--* In the Production environment: modify indent here*******-->
+
 * Non è possibile creare o modificare livelli di accesso in Workfront Planning. Sono preconfigurati.
 
-* Dopo aver aggiunto un utente a Adobe Admin Console come amministratore per il prodotto Workfront, questi vengono automaticamente assegnati a questo livello di accesso in Workfront Planning e non possono essere modificati in Planning.
-* È possibile assegnare un livello di accesso Planning Standard solo agli utenti di Planning, dopo aver aggiunto gli utenti a Admin Console. Questo è l’unico livello di accesso che puoi assegnare manualmente a un utente.
+* Dopo aver aggiunto un utente a Adobe Admin Console, questi vengono automaticamente assegnati a questo livello di accesso in Workfront Planning e non possono essere modificati in Planning. Quando si aggiunge un utente a Adobe Admin Console come amministratore, questi vengono automaticamente assegnati come amministratore di sistema in Planning.
+* È possibile assegnare un livello di accesso Planning Standard solo agli utenti di Planning, dopo averli aggiunti a Admin Console. Questo è l’unico livello di accesso che puoi assegnare manualmente a un utente.
+
+<!--
+<div class="preview">
+
+* In the Preview environment:
+
+    * You can configure and assign custom access levels in Workfront Planning. 
+
+    * After you add a user to the Adobe Admin Console, you can assign them a custom access level in Planning. 
+    * You can only assign a Planning Standard license to an access level in Planning. This is the only license available to assign to an access level in Planning when purchased as a standalone product. 
+
+        For information, see [Manage your instance of Adobe Workfront Planning as a standalone product](/help/quicksilver/planning/planning-sta/manage-planning-sta-instance.md). 
+
+</div>
+-->
 
 ## Gestione degli utenti in Workfront Planning come prodotto standalone
 
@@ -113,7 +130,7 @@ Quando si utilizzano i livelli di accesso in Workfront Planning come prodotto st
    * **Cognome**: lo stesso nome aggiunto all&#39;Admin Console.
    * **Indirizzo di posta elettronica (nome utente)**: stesso indirizzo di posta elettronica aggiunto all&#39;Admin Console.
    * **L&#39;utente è attivo**: per indicare che l&#39;utente è attivo, può accedere a Workfront Planning e può essere assegnato a record, attivare l&#39;impostazione.
-   * **Livello di accesso**: selezionare Planning Standard per un utente non amministratore. È l&#39;unica opzione.
+   * **Livello di accesso**: Select Planning Standard per un utente non amministratore. È l&#39;unica opzione.
 
      >[!TIP]
      >
@@ -131,16 +148,16 @@ Quando si utilizzano i livelli di accesso in Workfront Planning come prodotto st
 1. (Facoltativo) Per modificare un utente esistente, effettuate una delle seguenti operazioni:
 
    * Passa il mouse sul nome dell&#39;utente nell&#39;elenco, quindi fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) > **Modifica utente**
-   * Selezionare l&#39;utente nell&#39;elenco, quindi fare clic su **Modifica utente** sulla barra degli strumenti blu nella parte inferiore della pagina.
+   * Select l&#39;utente nell&#39;elenco, quindi fare clic su **Modifica utente** sulla barra degli strumenti blu nella parte inferiore della pagina.
 1. (Facoltativo) Per eliminare un utente, effettuare una delle seguenti operazioni:
 
    * Passa il mouse sul nome dell&#39;utente nell&#39;elenco, quindi fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) > **Elimina utente**
-   * Seleziona il team nell&#39;elenco, quindi fai clic su **Elimina utente** nella barra degli strumenti blu nella parte inferiore della pagina
+   * Select il team nell&#39;elenco, quindi fare clic su **Elimina utente** sulla barra degli strumenti blu nella parte inferiore della pagina
 1. Fai clic su **Elimina** per confermare.
 1. (Facoltativo) Per disattivare un utente, effettuare una delle seguenti operazioni:
 
    * Passa il mouse sul nome dell&#39;utente nell&#39;elenco, quindi fai clic sul menu **Altro** ![Altro menu](assets/more-menu.png) > **Disattiva**
-   * Seleziona il team nell&#39;elenco, quindi fai clic su **Disattiva** nella barra degli strumenti blu nella parte inferiore della pagina
+   * Select il team nell&#39;elenco, quindi fare clic su **Disattiva** sulla barra degli strumenti blu nella parte inferiore della pagina
 1. Fai clic su **Disattiva** per confermare.
 
    Per conservare i record cronologici del tuo lavoro, ti consigliamo di disattivare gli utenti, invece di eliminarli.

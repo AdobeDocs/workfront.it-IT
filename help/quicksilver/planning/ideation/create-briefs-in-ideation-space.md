@@ -18,9 +18,9 @@ role_v2:
     internal-label: User
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: f826fcc29be7293fe13b40d8e55e2d412341b615
+source-git-commit: 794654629c4ae17208182ce05ff7a1211bf9ec64
 workflow-type: tm+mt
-source-wordcount: '2386'
+source-wordcount: '2414'
 ht-degree: 1%
 ---
 
@@ -159,7 +159,7 @@ Or
     <td role="rowheader"><p>Adobe GenStudio for Performance Marketing user roles</p></td> 
     <td><p><ul><li>Any GenStudio user role to access Campaigns, Products, and Personas</li>
     <li>GenStudio System Manager to access Activations and Events</li></ul>
-    For information, see <a href="https://experienceleague.adobe.com/it/docs/genstudio-for-performance-marketing/user-guide/intro/user-roles">User roles and permissions</a>. 
+    For information, see <a href="https://experienceleague.adobe.com/en/docs/genstudio-for-performance-marketing/user-guide/intro/user-roles">User roles and permissions</a>. 
     </p>
     </td> 
     </tr> 
@@ -179,7 +179,7 @@ Per ulteriori informazioni sui requisiti di accesso a Workfront, vedere [Requisi
 
    * Vai al **menu principale** ![menu principale](assets/main-menu-lines.png) > fai clic su **spazio ideazione**
 
-     Verrà aperta l&#39;area **Home** dello spazio ideazioni.
+     Viene aperta l&#39;area principale **Spazio ideazione**.
 
      ![Spazio ideazione nel menu principale](assets/ideation-space-area-icon-in-main-menu.png)
 
@@ -208,10 +208,10 @@ Per ulteriori informazioni sui requisiti di accesso a Workfront, vedere [Requisi
      >* Quando la avvii dal menu principale di Workfront, la descrizione contiene campi e informazioni provenienti dai file caricati nell’area di lavoro.
 
 1. Leggere il contratto beta e fare clic su **Accetto**. È necessario firmare il contratto per utilizzare lo spazio ideazione.
-1. (Condizionale) Se si è effettuato l&#39;accesso allo spazio ideazione dal **menu principale** e si è aperta l&#39;area **Home** dello spazio ideazione, eseguire una delle operazioni seguenti per aprire un&#39;area di lavoro ideazione:
+1. (Condizionale) Se si è effettuato l&#39;accesso allo spazio ideazione da **Main Menu**, eseguire una delle operazioni seguenti per aprire un&#39;area di lavoro ideazione:
 
-   * Fai clic su un’area di lavoro aperta di recente nella parte superiore della pagina per aprirla
-   * Fai clic su **Avvia una nuova area di lavoro** per aprirne una nuova e iniziare a creare una descrizione
+   * Fare clic su un&#39;area di lavoro aperta di recente.
+   * Fai clic su **Crea nuova area di lavoro** per aprirne una nuova e iniziare a creare una descrizione.
 
      Viene aperta l’area di lavoro Spazio ideazione (Ideation space) e la nuova ideazione viene automaticamente denominata dopo il seguente formato:
 
@@ -228,10 +228,14 @@ Per ulteriori informazioni sui requisiti di accesso a Workfront, vedere [Requisi
 
 1. (Facoltativo) Nell&#39;area **Tutte le aree di lavoro** eseguire una delle operazioni seguenti:
 
+   * Fai clic sull&#39;icona **Filtro** ![Icona Filtro](assets/filter-icon.png) per applicare un filtro all&#39;elenco di tele. Puoi filtrare in base ai seguenti criteri:
+
+     * Tipi di record connessi a un&#39;area di lavoro dello spazio delle ideazioni
+     * Data dell’ultima modifica o creazione per l’ultima modifica o creazione dell’area di lavoro.
    * Fai clic su **Aggiorna** ![Icona Aggiorna](assets/refresh-icon.png) per rinnovare l&#39;elenco di tutte le aree di lavoro disponibili.
    * Fai clic sull&#39;icona **scheda** ![Scheda](assets/card-icon.png) per visualizzare le tele disponibili come schede.
    * Fai clic sull&#39;icona **elenco** ![Elenco](assets/list-icon.png) per visualizzare le tele disponibili in una vista a elenco.
-1. (Facoltativo) Da un&#39;area di lavoro aperta, fai clic sull&#39;icona **Home** ![Icona Home dello spazio ideazione](assets/ideation-space-home-icon.png) nell&#39;area superiore sinistra dello schermo per tornare all&#39;area **Home dello spazio ideazione**.
+1. (Facoltativo) Da un&#39;area di lavoro aperta, fai clic sull&#39;icona **Home** ![Icona Home dello spazio ideazione](assets/ideation-space-home-icon.png) nell&#39;area superiore sinistra dello schermo per tornare all&#39;area principale **Spazio ideazione**.
 
    >[!TIP]
    >
@@ -250,7 +254,7 @@ Per ulteriori informazioni sui requisiti di accesso a Workfront, vedere [Requisi
    * **Allega file**: allega un file alla casella di richiesta per aggiungerlo o le relative informazioni all&#39;area di lavoro dell&#39;ideazione. Devi chiedere a Collaboratore di creare schede in base al file per inviare successivamente le schede alla descrizione.
    * **Fai riferimento a un oggetto**: seleziona un oggetto dall&#39;elenco per farvi riferimento nell&#39;ideazione. L&#39;oggetto deve esistere in Workfront.
 
-1. Fai clic su Invio.
+1. Premere Invio.
 
 1. Rispondi alle domande di Collaboratore per continuare l&#39;ideazione, quindi fai clic su **Invia**
 
@@ -268,7 +272,7 @@ Per ulteriori informazioni sui requisiti di accesso a Workfront, vedere [Requisi
 
 1. (Facoltativo) Fai clic sull&#39;icona **Chat** ![Chat](assets/chats-icon-coworker.png) nell&#39;angolo superiore destro del pannello Collaboratore, quindi fai clic su **Nuova chat** per aprire un nuovo prompt o su una delle chat precedenti nell&#39;elenco per tornare a una precedente.
 
-   Per informazioni dettagliate sulle chat, consulta [Gestire le chat](https://experienceleague.adobe.com/it/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) nella documentazione di Adobe CX Enterprise Coworker.
+   Per informazioni dettagliate sulle chat, consulta [Gestire le chat](https://experienceleague.adobe.com/en/docs/cx-enterprise-ai/experience-cloud-ai/coworker/chat/ui-guide#manage-your-chats) nella documentazione di Adobe CX Enterprise Coworker.
 
 1. Fai clic sull&#39;icona **Ricerca** ![Icona Ricerca](assets/search-icon.png) per cercare gli elementi nell&#39;area di lavoro di ideazione, quindi fai clic su quando viene visualizzato nell&#39;elenco per passare a tale area.
 
