@@ -37,7 +37,7 @@ Per ulteriori informazioni sui collaboratori basati su IA predefiniti, vedere [C
   </tr> 
   <tr> 
    <td>Configurazioni del livello di accesso</td> 
-   <td><p>Per abilitare il generatore di riepilogo di contesto, è necessario essere un amministratore di sistema o un amministratore di gruppo di [!UICONTROL].</p></td> 
+   <td><p>Per abilitare il generatore di riepilogo di contesto, è necessario essere un amministratore di sistema o un amministratore di gruppo di .</p></td> 
   </tr> 
   </tbody> 
 </table>
