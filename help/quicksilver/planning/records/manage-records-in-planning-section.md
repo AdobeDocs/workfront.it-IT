@@ -28,9 +28,9 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 4c642a8ef31f3b9a03288f2d74e704be6ee86c55
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '1788'
+source-wordcount: '1790'
 ht-degree: 2%
 ---
 <!--add also Group and Company when they are available-->
@@ -346,7 +346,7 @@ Quando si visualizzano i record di Workfront Planning da un campo di connessione
 Viene visualizzata la casella di anteprima dei dettagli dei record di Workfront Planning.
 1. Rivedi o modifica le informazioni sul record oppure fai clic sull&#39;icona **Apri in una nuova scheda** ![Apri record in una nuova scheda](assets/open-details-in-a-new-tab-icon.png) per aprire la pagina dei dettagli del record.
 
-1. (Facoltativo) Dal modulo personalizzato in Workfront, fare clic sull&#39;icona **Rimuovi** ![Rimuovi icona](assets/remove-icon.png) su un record per rimuoverlo dal campo di connessione di Planning e disconnetterlo dall&#39;oggetto Workfront.
+1. (Facoltativo) Dal modulo personalizzato in Workfront, fare clic sull&#39;icona **Rimuovi** ![Rimuovi icona](assets/remove-icon.png) accanto al nome del record per rimuoverlo dal campo di connessione di Planning e disconnetterlo dall&#39;oggetto Workfront.
 L&#39;oggetto Workfront viene disconnesso dal record Planning e tutte le informazioni di ricerca provenienti da Workfront vengono rimosse dal record.
 
 1. Fai clic su **Salva modifiche** per salvare il modulo personalizzato e tutte le altre modifiche apportate all&#39;oggetto Workfront.

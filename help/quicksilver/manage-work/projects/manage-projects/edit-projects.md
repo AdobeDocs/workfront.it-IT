@@ -35,9 +35,9 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 473ca817dc86415a268b95428abe20f34539c8c9
+source-git-commit: d6b8847675bdda4450ffbd635019881090626e4c
 workflow-type: tm+mt
-source-wordcount: '8298'
+source-wordcount: '8290'
 ht-degree: 2%
 ---
 # Modificare progetti
@@ -205,7 +205,7 @@ Per informazioni sulla creazione di un progetto da un modello, vedere [Creare un
 
    Oppure
 
-   Da un elenco di progetti, seleziona uno o più progetti, quindi fai clic sull&#39;icona **Modifica** ![Modifica icona](assets/edit-icon.png) nella parte superiore dell&#39;elenco.
+   Da un elenco di progetti, seleziona uno o più progetti, quindi fai clic su **Modifica** ![Icona Modifica](assets/edit-icon.png).
 
    Per ulteriori informazioni sulla modifica di progetti in blocco, vedere la sezione [Modifica progetti in blocco](#edit-projects-in-bulk) in questo articolo.
 
