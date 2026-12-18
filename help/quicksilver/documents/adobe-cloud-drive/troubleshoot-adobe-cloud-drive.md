@@ -22,9 +22,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 96f041052606397bfb36b715ee358a66671d74b8
 workflow-type: tm+mt
-source-wordcount: '1073'
+source-wordcount: '1169'
 ht-degree: 0%
 ---
 # Risolvere i problemi relativi a Adobe Cloud Drive
@@ -85,6 +85,22 @@ Per informazioni sull&#39;utilizzo di Adobe Cloud Drive, vedi [Utilizzare Adobe 
 
 * **Mac:** tieni premuto Cmd e trascina le icone della barra dei menu esistenti per ridisporle o rimuoverle, creando spazio per l&#39;icona di Adobe Cloud Drive.
 * **Windows:** Fare clic sulla freccia su (**Mostra icone nascoste**) nella barra delle applicazioni per trovare l&#39;icona di Adobe Cloud Drive, quindi trascinarla nell&#39;area visibile.
+
+### Adobe Cloud Drive non è visibile in Percorsi nel Finder (solo Mac)
+
+**Possibili cause:**
+
+* **Rimuovi da Sidebar** è stato selezionato per Adobe Cloud Drive.
+* **L&#39;archiviazione cloud** è deselezionata nelle impostazioni della barra laterale del Finder.
+
+**Soluzioni:**
+
+1. Apri una finestra di **Finder**, quindi seleziona **Finder > Impostazioni...** (o **Preferenze...** nelle versioni precedenti di macOS) dalla barra dei menu.
+1. Select la scheda **Barra laterale**.
+1. In **Percorsi**, seleziona la casella accanto a **Archiviazione cloud**.
+1. Se **Archiviazione cloud** è già selezionato, deselezionarlo, attendere alcuni secondi, quindi verificarlo di nuovo per aggiornare la barra laterale.
+1. Apri una nuova finestra del Finder e verifica se **Adobe Cloud Drive** è presente in **Percorsi**.
+
 
 ### I progetti non vengono visualizzati o mancano alcuni progetti
 

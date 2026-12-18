@@ -21,9 +21,9 @@ subfeature_v2:
 role_v2:
   - id: b69b2659-1057-424e-8fc5-ed9e016dc554
     internal-label: User
-source-git-commit: 19e1a78a32429ddba173583bf56af8acc5d72eb0
+source-git-commit: 973e66b9cc729b72980b3dacef52fc0ee38dc898
 workflow-type: tm+mt
-source-wordcount: '3955'
+source-wordcount: '3968'
 ht-degree: 1%
 ---
 # Usa Adobe Cloud Drive
@@ -314,7 +314,10 @@ Ogni azione è disponibile solo quando applicabile.
 1. Fare clic con il pulsante destro del mouse sul file e selezionare **Cronologia versioni**.
 1. Seleziona una versione per visualizzarne i dettagli e la miniatura disponibili.
 
-   Se il file non contiene versioni precedenti, **Non sono presenti versioni precedenti**. Le miniature potrebbero non essere disponibili per tutti i file o le versioni.
+>[!TIP]
+>
+>Fare clic sul pulsante Aggiorna ![Icona pulsante Aggiorna](assets/refresh-icon.png) nella parte superiore del pannello Cronologia versioni per visualizzare gli ultimi aggiornamenti.
+
 
 ### Modifica informazioni versione
 
@@ -324,7 +327,11 @@ Ogni azione è disponibile solo quando applicabile.
 1. Immettere un nome di **versione** o una **descrizione**.
 1. Seleziona **Salva**.
 
-   Le informazioni aggiornate vengono salvate e visualizzate quando si riapre Cronologia versioni.
+>[!TIP]
+>
+>Fai clic sull&#39;icona del segnalibro ![icona del segnalibro](assets/bookmark-icon.png) per contrassegnare una versione. Il nome del file viene utilizzato come nome della versione, che può essere modificato in seguito utilizzando **Modifica informazioni versione**.
+
+
 
 ### Ripristina una versione precedente
 
@@ -351,7 +358,7 @@ Ogni azione è disponibile solo quando applicabile.
 
 1. Apri **Gestisci archiviazione locale** dal menu delle opzioni di Adobe Cloud Drive.
 1. Immetti il limite di archiviazione desiderato.
-1. Seleziona **Salva** per applicare la modifica.
+1. Select **Salva** per applicare la modifica.
 
 >[!NOTE]
 >
@@ -366,7 +373,7 @@ L’attività di sincronizzazione mostra un’attività recente tra la cartella 
 1. Seleziona l’icona Adobe Cloud Drive nella barra dei menu (Mac) o nell’area di notifica (Windows).
 1. Espandi la sezione dell’attività di sincronizzazione utilizzando la freccia accanto al riepilogo dello stato.
 1. Esamina le voci elencate e i relativi indicatori di stato. Passa il puntatore del mouse su un indicatore di stato per visualizzare l’avanzamento del trasferimento, l’operazione completata o un messaggio di errore.
-1. Seleziona il menu Azioni accanto a un elemento per visualizzare le azioni disponibili per tale elemento.
+1. Select il menu altre azioni accanto a un elemento per visualizzare le azioni disponibili per tale elemento.
 
 ### Informazioni sull’attività di sincronizzazione
 
