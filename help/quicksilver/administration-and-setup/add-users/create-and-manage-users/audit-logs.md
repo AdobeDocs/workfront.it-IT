@@ -26,10 +26,10 @@ role_v2:
 topic_v2:
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: aaad328c8406796392e77f8434f3b85f55bfbe2c
+source-git-commit: 4957f3f7f5c299a052244809ed80d805a24c2a99
 workflow-type: tm+mt
-source-wordcount: '1589'
-ht-degree: 3%
+source-wordcount: '1661'
+ht-degree: 4%
 ---
 # Panoramica dei registri di controllo
 
@@ -92,10 +92,13 @@ In ogni voce del registro di controllo vengono registrati i campi riportati di s
 * [Tasso di cambio](#exchange-rate)
 * [Gruppo](#group)
 * [Mansione](#job-role)
+* [Conversione Portfolio](#portfolio-conversion)
+* [Cartella primaria](#primary-folder)
 * [Priorità](#priority)
 * [Preferenza progetto](#project-preference)
 * [Gravità](#severity)
 * [Stato](#status)
+* [Aggiornamento sandbox](#sandbox-refresh)
 * [Preferenze attività e problemi](#tasks-issues-preferences)
 * [Utente](#user)
   <!--* [Login Attempt](#login-attempt)-->
@@ -292,6 +295,17 @@ Il sistema genera una voce del registro di controllo Ruoli processo quando un ut
 
 Per ulteriori informazioni sulla configurazione dei ruoli, vedere [Creare e gestire i ruoli](../../../administration-and-setup/set-up-workfront/organizational-setup/create-manage-job-roles.md).
 
+### Conversione portfolio
+
+Registra quando un portfolio viene convertito per utilizzare lo storage aziendale.
+
+Per informazioni, consulta [Panoramica sull&#39;archiviazione cloud Adobe](/help/quicksilver/review-and-approve-work/esm-overview.md).
+
+### Cartella primaria
+
+Registra le modifiche apportate alla creazione, alla ridenominazione, allo spostamento, all’eliminazione e alla condivisione della cartella principale dei documenti associata a un’attività e a un progetto di problema in cui sono archiviati i documenti di Adobe Cloud Storage.
+
+
 <!--
 
 ### Login Attempt {#login-attempt}
@@ -391,6 +405,10 @@ Il sistema genera una voce del registro di controllo Gravità quando un utente e
 * Elimina la gravità di un problema
 
 Per ulteriori informazioni sulla configurazione delle mansioni, vedere [Creare o personalizzare le gravità dei problemi](../../../administration-and-setup/customize-workfront/creating-custom-status-and-priority-labels/create-customize-issue-severities.md).
+
+### Aggiornamento sandbox
+
+Registra la pianificazione e l’annullamento di un aggiornamento Sandbox. Non registra il completamento dell’aggiornamento.
 
 ### Stato {#status}
 
